@@ -1,10 +1,10 @@
 {
   "run_id": 1,
   "status": "success",
-  "finished_at": "2026-11-29T05:51:07Z",
+  "finished_at": "2026-11-29T15:09:57Z",
   "sources": 9,
   "raw_items": 80,
-  "stories": 79,
+  "stories": 80,
   "database": "/home/runner/work/my-ai-news/my-ai-news/data/app.db",
   "publish_dir": "/home/runner/work/my-ai-news/my-ai-news/public/data",
   "status_path": "/home/runner/work/my-ai-news/my-ai-news/public/data/status.json",
@@ -36,7 +36,7 @@
         "attempted_urls": [
           "https://rsshub-boost.23751.net/twitter/user/elonmusk"
         ],
-        "error_message": "<unknown>:2:0: syntax error"
+        "error_message": "empty feed"
       },
       {
         "account_id": "realdonaldtrump",
@@ -48,7 +48,7 @@
         "attempted_urls": [
           "https://rsshub-boost.23751.net/twitter/user/realDonaldTrump"
         ],
-        "error_message": "<unknown>:2:0: syntax error"
+        "error_message": "empty feed"
       },
       {
         "account_id": "sama",
@@ -60,7 +60,7 @@
         "attempted_urls": [
           "https://rsshub-boost.23751.net/twitter/user/sama"
         ],
-        "error_message": "<unknown>:2:0: syntax error"
+        "error_message": "empty feed"
       },
       {
         "account_id": "gdb",
@@ -72,7 +72,7 @@
         "attempted_urls": [
           "https://rsshub-boost.23751.net/twitter/user/gdb"
         ],
-        "error_message": "<unknown>:2:0: syntax error"
+        "error_message": "empty feed"
       },
       {
         "account_id": "openai",
@@ -84,7 +84,7 @@
         "attempted_urls": [
           "https://rsshub-boost.23751.net/twitter/user/OpenAI"
         ],
-        "error_message": "<unknown>:2:0: syntax error"
+        "error_message": "empty feed"
       },
       {
         "account_id": "karpathy",
@@ -96,7 +96,7 @@
         "attempted_urls": [
           "https://rsshub-boost.23751.net/twitter/user/karpathy"
         ],
-        "error_message": "<unknown>:2:0: syntax error"
+        "error_message": "empty feed"
       },
       {
         "account_id": "anthropicai",
@@ -108,7 +108,7 @@
         "attempted_urls": [
           "https://rsshub-boost.23751.net/twitter/user/AnthropicAI"
         ],
-        "error_message": "<unknown>:2:0: syntax error"
+        "error_message": "empty feed"
       },
       {
         "account_id": "googledeepmind",
@@ -120,7 +120,7 @@
         "attempted_urls": [
           "https://rsshub-boost.23751.net/twitter/user/GoogleDeepMind"
         ],
-        "error_message": "<unknown>:2:0: syntax error"
+        "error_message": "empty feed"
       },
       {
         "account_id": "ylecun",
@@ -132,7 +132,7 @@
         "attempted_urls": [
           "https://rsshub-boost.23751.net/twitter/user/ylecun"
         ],
-        "error_message": "<unknown>:2:0: syntax error"
+        "error_message": "empty feed"
       },
       {
         "account_id": "demishassabis",
@@ -144,7 +144,7 @@
         "attempted_urls": [
           "https://rsshub-boost.23751.net/twitter/user/demishassabis"
         ],
-        "error_message": "<unknown>:2:0: syntax error"
+        "error_message": "empty feed"
       },
       {
         "account_id": "satyanadella",
@@ -156,7 +156,7 @@
         "attempted_urls": [
           "https://rsshub-boost.23751.net/twitter/user/satyanadella"
         ],
-        "error_message": "<unknown>:2:0: syntax error"
+        "error_message": "empty feed"
       },
       {
         "account_id": "pmarca",
@@ -168,7 +168,7 @@
         "attempted_urls": [
           "https://rsshub-boost.23751.net/twitter/user/pmarca"
         ],
-        "error_message": "<unknown>:2:0: syntax error"
+        "error_message": "empty feed"
       },
       {
         "account_id": "bindureddy",
@@ -180,7 +180,7 @@
         "attempted_urls": [
           "https://rsshub-boost.23751.net/twitter/user/bindureddy"
         ],
-        "error_message": "<unknown>:2:0: syntax error"
+        "error_message": "empty feed"
       },
       {
         "account_id": "rauchg",
@@ -192,7 +192,7 @@
         "attempted_urls": [
           "https://rsshub-boost.23751.net/twitter/user/rauchg"
         ],
-        "error_message": "<unknown>:2:0: syntax error"
+        "error_message": "empty feed"
       },
       {
         "account_id": "perplexity_ai",
@@ -204,12 +204,12 @@
         "attempted_urls": [
           "https://rsshub-boost.23751.net/twitter/user/perplexity_ai"
         ],
-        "error_message": "<unknown>:2:0: syntax error"
+        "error_message": "empty feed"
       }
     ],
     "stale": true,
     "stale_reason": "X feeds returned no new items; preserved previous digest.",
-    "generated_at": "2026-11-29T05:51:07Z",
+    "generated_at": "2026-11-29T15:09:57Z",
     "last_success_at": "2026-05-17T08:25:41Z"
   },
   "source_statuses": [
