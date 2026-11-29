@@ -4,11 +4,11 @@
     "articles": [
       {
         "category": "人工智能",
-        "tag": "对抗蒸馏",
-        "title": "OpenAI发布对抗蒸馏防护分层方案",
+        "tag": "OpenAI",
+        "title": "OpenAI 多层防御对抗蒸馏，防止能力被提取",
         "link": "https://openai.com/index/combatting-adversarial-distillation",
-        "summary": "OpenAI提出对抗蒸馏的分层防护方法，结合模型训练、安全措施、检测与执法，防止模型能力被非法提取。",
-        "comment": "能力保护正从模型内建转向训练、检测与执法协同。",
+        "summary": "OpenAI 介绍对抗蒸馏的分层防御：结合模型训练、安全防护、检测与执法，阻止外部提取模型能力。",
+        "comment": "模型能力外泄成新攻防焦点，防御需工程与执法并重。",
         "image": "",
         "score": 100
       }
