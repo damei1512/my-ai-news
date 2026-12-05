@@ -4,71 +4,221 @@
     "articles": [
       {
         "category": "人工智能",
+        "tag": "OpenAI",
+        "title": "OpenAI连发6篇论文补齐庞加莱猜想最后拼图",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-05-9",
+        "summary": "OpenAI一次性发布6篇论文，宣称补齐庞加莱猜想证明的最后一块拼图，引发数学与AI交叉领域关注。",
+        "comment": "AI介入顶级数学证明，象征意义大于定论。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/cf9994b3-2ee5-4c71-af36-68688ca25601/0__52_(2).jpg?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "人工智能",
+        "title": "亚马逊1亿美元押注Lila Sciences，用AI寻找下一代新材料",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-05-7",
+        "summary": "亚马逊向Lila Sciences投资1亿美元，借助AI加速新材料发现，瞄准下一代材料研发。",
+        "comment": "大厂押注AI科研，材料发现或成新战场。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/c02824dd-48b2-4358-8d0c-37435b08c3f7/0__50_(2).jpg?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "人工智能",
+        "title": "P=BQP传言引爆全网，OpenAI科学家紧急辟谣",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-05-5",
+        "summary": "网络流传P=BQP相关传言引发热议，OpenAI科学家出面紧急辟谣，澄清不实信息，事件凸显AI领域谣言传播速度与辟谣紧迫性。",
+        "comment": "AI圈谣言易发酵，权威辟谣须更快更透明。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/dd7cd90f-faec-435f-9a63-8a2ebde0c78c/0__48_(2).jpg?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "DeepMind",
+        "title": "DeepMind新论文反击AI末日论",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-05-4",
+        "summary": "DeepMind发表新论文，反驳将AI视为外星威胁的末日论调，主张更理性看待人工智能风险与能力。",
+        "comment": "给AI祛魅比制造恐慌更有助于治理。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/bed8b8c4-948e-41e4-87de-7d8d1d674463/0__47_(2).jpg?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "Anthropic",
+        "title": "Anthropic罕见公开损失曲线，曝光3代超强内部模型",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-05-2",
+        "summary": "Anthropic罕见公开模型训练损失曲线，并曝光三代内部超强模型，展示其在模型能力与训练效率上的进展。",
+        "comment": "公开损失曲线罕见，既秀实力也释放透明度信号。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/50815346-f672-4d7e-aa78-986d28866a64/0__45_(2).jpg?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
         "tag": "英伟达",
-        "title": "英伟达SEC文件承认高层基调问题，黄仁勋调查持续",
+        "title": "英伟达SEC文件承认高管基调问题，黄仁勋调查持续",
         "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-        "summary": "英伟达在SEC文件中解释季报延迟原因，称问题出在高层基调，同时黄仁勋相关调查仍在进行。",
-        "comment": "自曝高层问题，治理风险值得警惕。",
+        "summary": "英伟达在SEC文件中解释季报延迟原因，指出公司存在“高层基调”问题，同时针对黄仁勋的调查仍在进行中。",
+        "comment": "高管基调问题叠加调查，英伟达治理风险值得关注。",
         "image": "",
         "score": 100
       },
       {
         "category": "人工智能",
         "tag": "OpenAI",
-        "title": "OpenAI年化收入据称约500亿美元",
+        "title": "OpenAI年化收入据报约500亿美元",
         "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-        "summary": "据报道，OpenAI年化收入约500亿美元，本季度收入停滞，但公司称两款新前沿模型出现计费问题，广告收入可能改善。",
-        "comment": "收入停滞叠加计费故障，OpenAI增长承压。",
+        "summary": "据报道，OpenAI年化收入约500亿美元，本季度收入停滞，两款新前沿模型出现计费问题，广告收入可能改善。",
+        "comment": "高估值下收入停滞，商业化压力显现。",
         "image": "",
         "score": 100
       },
       {
+        "category": "人工智能",
+        "tag": "后量子加密",
+        "title": "OpenAI与Anthropic联合声明：呼吁加快采用后量子加密标准",
+        "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "summary": "OpenAI与Anthropic指出部分在线加密存在弱点，呼吁加快采用不受影响的NIST后量子标准。",
+        "comment": "AI巨头联手预警加密风险，后量子迁移已刻不容缓。",
+        "image": "",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "YouTube",
+        "title": "YouTube切断全AI音乐订阅分成",
+        "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "summary": "YouTube宣布将完全由AI生成的音乐排除在订阅分成之外，但未下架或全面取消其变现资格，政策边界仍待明确。",
+        "comment": "平台开始划清AI内容分成边界，但执行标准仍是关键。",
+        "image": "",
+        "score": 99
+      },
+      {
+        "category": "人工智能",
+        "tag": "英伟达",
+        "title": "黄仁勋闭门作证：138次称不记得",
+        "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+        "summary": "英伟达CEO黄仁勋在闭门国会作证中138次表示“不记得”、122次表示“不知道”，引发外界对其证词完整性的关注。",
+        "comment": "高频回避式回答，难消监管疑虑。",
+        "image": "",
+        "score": 99
+      },
+      {
+        "category": "游戏影视",
+        "tag": "堡垒之夜",
+        "title": "《堡垒之夜：无限》发布预告，玩法迎来重大变革",
+        "link": "https://www.ign.com/articles/fortnite-infinite-kicks-off-new-era-with-major-gameplay-changes-in-launch-trailer",
+        "summary": "Epic Games公布《堡垒之夜：无限》，作为这款热门多人游戏的新阶段，将于今日晚些时候上线多年来最大规模的玩法改动。",
+        "comment": "大改版是续命关键，成败看落地体验。",
+        "image": "https://assets-prd.ignimgs.com/2026/12/05/fortnite-infinite-launch-trailer-1796488219074.png",
+        "score": 95
+      },
+      {
         "category": "游戏影视",
         "tag": "GTA 6",
-        "title": "GTA 6配音演员录制1.5万句台词",
+        "title": "IGN再列《GTA 6》99个惊人细节",
+        "link": "https://www.ign.com/articles/another-99-incredible-details-in-gta-6",
+        "summary": "IGN在首轮《GTA 6》细节盘点后，又整理出99个体现游戏高关注度的新例子，涵盖场景与互动表现。",
+        "comment": "细节堆料是Rockstar的强项，但成品体验仍待验证。",
+        "image": "https://assets-prd.ignimgs.com/2026/12/04/gta6-another99details-blogroll3-1796352206911.jpg",
+        "score": 94
+      },
+      {
+        "category": "游戏影视",
+        "tag": "GTA 6",
+        "title": "GTA 6 演员为角色录制1.5万句台词",
         "link": "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
-        "summary": "艾美奖得主Stephen Root透露，他为《GTA 6》中的角色Brian Heder录制了约1.5万句ADR台词，凸显Rockstar这款游戏的庞大内容规模。",
-        "comment": "台词量惊人，足见GTA 6内容体量之大。",
+        "summary": "艾美奖得主斯蒂芬·鲁特透露，他在《GTA 6》中为布莱恩·赫德录制了约1.5万句ADR台词，凸显Rockstar这款游戏的庞大体量。",
+        "comment": "台词量惊人，足见GTA 6内容规模之大。",
         "image": "https://assets-prd.ignimgs.com/2026/12/05/stephen-root-brian-gta-6-voice-actor-1796429022223.jpg",
         "score": 94
       },
       {
         "category": "游戏影视",
-        "tag": "Level-5",
+        "tag": "雷顿教授",
         "title": "Level-5承诺放宽《雷顿教授》新作直播限制",
         "link": "https://www.ign.com/articles/level-5-boss-promises-to-relax-professor-layton-and-the-new-world-of-steam-streaming-restrictions-over-time-amid-backlash",
-        "summary": "Level-5因对《雷顿教授与蒸汽新世界》设严格剧透直播限制遭批评，公司负责人回应称将随时间放宽限制。",
-        "comment": "先严后松，难平玩家不满。",
+        "summary": "Level-5因对《雷顿教授与蒸汽新世界》设严格剧透直播限制遭批评，公司负责人回应称将随时间逐步放宽。",
+        "comment": "先限后松，公关补救难掩发行策略失当。",
         "image": "https://assets-prd.ignimgs.com/2026/12/05/professorlaytonandthenewworldofsteam-gben-02-1796429714612.jpg",
         "score": 92
       },
       {
         "category": "数码科技",
         "tag": "云端电脑",
-        "title": "中国电信推出云端AI电脑，每天不到一元",
+        "title": "中国电信推出云端AI电脑，每人独享工位",
         "link": "https://www.ifanr.com/1698821?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "中国电信推出云端真电脑Agent服务，每天不到一元即可为AI单独开个工位，用户无需再与AI抢鼠标，被认为是国内最像Muse的产品。",
-        "comment": "低价云端AI工位是算力普惠的务实尝试。",
+        "summary": "爱范儿介绍中国电信的Agent产品，为每个用户配置云端真电脑，让AI独立运行，用户不再需要和AI抢鼠标，每天成本不到一元。",
+        "comment": "云端AI工位思路务实，电信做Agent有基础设施优势。",
         "image": "",
         "score": 91
       },
       {
         "category": "数码科技",
         "tag": "人形机器人",
-        "title": "马斯克称人形机器人明年底量产，五月天演唱会登Vision Pro",
+        "title": "马斯克称人形机器人明年底量产",
         "link": "https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "马斯克宣布人形机器人明年底量产；五月天演唱会登陆Vision Pro；《旅行青蛙·中国之旅》撤回停运安排并保留玩家记录；一汽-大众确认大众CC停产。",
-        "comment": "机器人量产承诺与Vision Pro内容落地，科技娱乐加速交汇。",
+        "summary": "爱范儿早报：马斯克宣布人形机器人明年底量产，五月天演唱会登陆Vision Pro，《旅行青蛙·中国之旅》撤回停运安排并保留玩家记录。",
+        "comment": "机器人量产承诺频出，落地仍需观察。",
         "image": "",
         "score": 91
+      },
+      {
+        "category": "游戏影视",
+        "tag": "仙剑奇侠传四",
+        "title": "《仙剑奇侠传四》重制版定档2027年5月28日",
+        "link": "https://www.gcores.com/articles/223186",
+        "summary": "《仙剑奇侠传四》重制版由UP software研发、方块游戏发行，基于虚幻引擎5完全重制，定于2027年5月28日发售。数字版与精装实体版均198元，豪华收藏版560元。",
+        "comment": "经典重制加UE5，情怀与画面双押注，定价克制。",
+        "image": "",
+        "score": 91
+      },
+      {
+        "category": "游戏影视",
+        "tag": "游戏",
+        "title": "《白银之城》12月14日全球公测，预约破3000万",
+        "link": "https://www.gcores.com/articles/223185",
+        "summary": "《白银之城》公测前瞻节目公布1.0版本内容与福利，确认12月14日全球公测，登陆PC、PS5、iOS和Android，官网预约量已破3000万。",
+        "comment": "预约量亮眼，跨端同步公测是诚意也是考验。",
+        "image": "",
+        "score": 91
+      },
+      {
+        "category": "游戏影视",
+        "tag": "流媒体",
+        "title": "IGN推荐12月最值得期待的10部流媒体影视",
+        "link": "https://www.ign.com/articles/ray-gunn-pride-and-prejudice-and-8-more-of-our-most-anticipated-tv-shows-and-movies-streaming-in-december",
+        "summary": "IGN盘点12月流媒体看点，涵盖动画黑色冒险、真实犯罪纪录剧和新版《傲慢与偏见》等10部影视作品。",
+        "comment": "片单兼顾类型多样，但推荐偏欧美口味。",
+        "image": "https://assets-prd.ignimgs.com/2026/11/20/themanwiththebagbagwasstolenclip-ign-blogroll-1795190323069.jpg",
+        "score": 91
+      },
+      {
+        "category": "数码科技",
+        "tag": "鸿蒙",
+        "title": "鸿蒙星光盛典聚焦生态伙伴",
+        "link": "https://www.ifanr.com/1698898?utm_source=rss&utm_medium=rss&utm_campaign",
+        "summary": "鸿蒙星光盛典将焦点放在生态伙伴身上，强调好底座托举好应用、好伙伴成就好生态，众多共建者共同奔赴鸿蒙新世界。",
+        "comment": "鸿蒙生态进入伙伴共建阶段，排面背后是生态战。",
+        "image": "",
+        "score": 90
       },
       {
         "category": "数码科技",
         "tag": "AI",
         "title": "用了AI之后，我变得不幸福了",
         "link": "https://www.ifanr.com/1698631?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "爱范儿文章探讨年轻人使用AI后的心理困境，反思效率提升背后可能带来的幸福感下降与依赖问题。",
-        "comment": "AI提效不等于幸福，工具反噬值得警惕。",
+        "summary": "爱范儿关注年轻人使用AI后的心理困境，讨论效率提升背后可能伴随的不幸福感与依赖问题。",
+        "comment": "AI提效不等于幸福感提升，值得警惕。",
+        "image": "",
+        "score": 90
+      },
+      {
+        "category": "游戏影视",
+        "tag": "游戏资讯",
+        "title": "机核周报：库洛新作公布与GTA6原声登顶",
+        "link": "https://www.gcores.com/radios/222861",
+        "summary": "本期要闻包括库洛新作《不完全燃烧》公布、《烽火十四》实机演示、EA《漫威钢铁侠》预告、GTA6原声登顶Billboard、Valve取消2027年2月Steam新品节及微软拟出售Arkane Lyon等。",
+        "comment": "一周游戏资讯密集，库洛新作与微软出售工作室值得关注。",
         "image": "",
         "score": 90
       },
@@ -77,20 +227,80 @@
         "tag": "怪物猎人",
         "title": "《怪物猎人 荒野》NS2版评测：迟到一年多的掌机狩猎",
         "link": "https://www.gcores.com/articles/222977",
-        "summary": "《怪物猎人 荒野》发售一年多后于12月4日登陆NS2，评测回顾掌机狩猎传统，探讨该版本能否重现PSP时代的便携联机体验。",
-        "comment": "迟到登陆NS2，掌机狩猎情怀能否弥补时间差，值得观察。",
+        "summary": "《怪物猎人 荒野》发售一年多后于12月4日登陆NS2，评测回顾掌机狩猎传统，探讨该版本的实际表现与体验。",
+        "comment": "迟到登陆NS2，掌机狩猎情怀能否弥补性能妥协，值得观察。",
         "image": "",
         "score": 90
       },
       {
+        "category": "游戏影视",
+        "tag": "GTA 6",
+        "title": "GTA 6 玩家恶搞角色 Leonida Man 引热议",
+        "link": "https://www.gamespot.com/articles/meet-leonida-man-the-worst-thing-to-happen-to-gta-6/",
+        "summary": "GameSpot 视频团队延续《荒野大镖客2》恶搞风格，在《GTA 6》中塑造了名为 Leonida Man 的粗俗角色，相关视频引发关注。",
+        "comment": "恶搞传统延续，为GTA6预热添话题。",
+        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI_20261121192159.jpg?w=300",
+        "score": 89
+      },
+      {
         "category": "时事热点",
         "tag": "霍尔木兹海峡",
-        "title": "美军战机在霍尔木兹海峡被击落 飞行员获救",
+        "title": "美军战机在霍尔木兹海峡被击落，飞行员获救",
         "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-        "summary": "特朗普称被击落战机的飞行员状态良好，但未说明战机坠毁原因。事件发生在霍尔木兹海峡，具体细节仍不清楚。",
-        "comment": "海峡敏感地带再出事，美方说法含糊，后续恐有博弈。",
+        "summary": "特朗普称被击落战机的飞行员状态良好，但未说明战机坠毁原因，事件细节仍不清楚。",
+        "comment": "关键细节缺失，美伊敏感海域再添紧张因素。",
+        "image": "",
+        "score": 88
+      },
+      {
+        "category": "时事热点",
+        "tag": "交通事故",
+        "title": "中国南方高速公路隧道货车起火致26人死亡",
+        "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+        "summary": "据官方媒体报道，中国南方某省一条高速公路隧道内一辆货车起火，造成26人死亡，事故原因和伤亡细节仍在核实。",
+        "comment": "隧道火灾逃生难，伤亡惨重，需追问安全管理漏洞。",
+        "image": "",
+        "score": 88
+      },
+      {
+        "category": "时事热点",
+        "tag": "巴基斯坦",
+        "title": "巴基斯坦俾路支省矿场遭袭致8死，含3名外国人",
+        "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+        "summary": "武装分子袭击俾路支省Reko Diq采矿项目，造成8人死亡，其中包括3名外国人，另有数十人被扣为人质。",
+        "comment": "中资项目密集区安全风险再度凸显，俾路支分离势力威胁未减。",
         "image": "",
         "score": 87
+      },
+      {
+        "category": "时事热点",
+        "tag": "美军",
+        "title": "美军枪决胡德堡枪击案凶手，系1961年来首次",
+        "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+        "summary": "美国军方对胡德堡枪击案凶手执行枪决，这是美军自1961年以来首次执行死刑，此前经历多年法律诉讼。",
+        "comment": "时隔六十余年重启军事死刑，法律争议难消。",
+        "image": "",
+        "score": 86
+      },
+      {
+        "category": "时事热点",
+        "tag": "死刑",
+        "title": "美国时隔80年将首次执行军事枪决",
+        "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+        "summary": "胡德堡枪击案凶手定于周六被行刑队处决，为1945年以来美军首次执行枪决，目击者称无法做好准备。",
+        "comment": "死刑方式争议再起，军事司法透明度受关注。",
+        "image": "",
+        "score": 86
+      },
+      {
+        "category": "时事热点",
+        "tag": "黎巴嫩",
+        "title": "真主党宣布发起政治运动捍卫自身存续",
+        "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+        "summary": "真主党称将发起政治运动以捍卫自身存在，此前其支持者已连续多日抗议，黎巴嫩政治紧张显著升级。",
+        "comment": "从街头抗议转向政治动员，黎巴嫩教派博弈进入新阶段。",
+        "image": "",
+        "score": 86
       },
       {
         "category": "时事热点",
@@ -98,49 +308,39 @@
         "title": "特朗普前顾问博尔顿因不当处理机密材料获刑",
         "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
         "summary": "特朗普前国家安全顾问博尔顿因与家人分享涉及高层简报和会议的日记内容，被判处六个月监禁。",
-        "comment": "机密管理失范再敲警钟，高层圈亦难例外。",
+        "comment": "机密管理失范再敲警钟，政治人物亦难例外。",
         "image": "",
-        "score": 87
+        "score": 86
       },
       {
         "category": "时事热点",
         "tag": "黄仁勋",
-        "title": "黄仁勋闭门作证138次称不记得",
+        "title": "黄仁勋闭门作证超250次称不记得或不知道",
         "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-        "summary": "新公布的笔录显示，英伟达CEO黄仁勋在近12小时闭门作证中138次说“我不记得”，122次说“我不知道”。",
-        "comment": "高频失忆式回答，难消外界对关键问题的疑虑。",
+        "summary": "新公布的笔录显示，英伟达CEO黄仁勋在近12小时闭门作证中138次称“不记得”、122次称“不知道”，累计超250次。",
+        "comment": "高频回避式回答，或削弱证词可信度。",
         "image": "",
         "score": 86
       },
       {
         "category": "时事热点",
-        "tag": "英伟达",
-        "title": "英伟达CEO黄仁勋华盛顿之行最大爆料",
-        "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-        "summary": "英伟达CEO黄仁勋在华盛顿接受议员数小时公开及闭门质询，涉及芯片出口管制等议题。",
-        "comment": "黄仁勋国会山受审，芯片管制博弈升温。",
+        "tag": "古巴",
+        "title": "古巴谴责飞机投放传单侵犯领空",
+        "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+        "summary": "古巴总统迪亚斯-卡内尔称，一架飞机在哈瓦那上空投放传单，是“明确的反革命挑衅”，并谴责其侵犯古巴领空。",
+        "comment": "领空投放传单，象征性挑衅背后是美古对峙升温。",
         "image": "",
-        "score": 86
+        "score": 85
       },
       {
         "category": "时事热点",
-        "tag": "南非",
-        "title": "南非选民求变，非国大回归引发不满",
-        "link": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
-        "summary": "南非经济核心豪登省，民主联盟虽获最多选票，却被非国大排除在权力之外，部分选民认为不公平。",
-        "comment": "胜选却无权，南非联合政治暴露代表性裂痕。",
+        "tag": "特朗普",
+        "title": "特朗普新发言人沃尔兹：从“信号门”到白宫新闻秘书",
+        "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+        "summary": "沃尔兹将于明年1月接任白宫新闻秘书。此前该职位在凯蒂·扎卡里亚于10月任职五天后空缺。",
+        "comment": "人事更迭频繁，白宫新闻团队稳定性堪忧。",
         "image": "",
-        "score": 86
-      },
-      {
-        "category": "时事热点",
-        "tag": "美国",
-        "title": "美最高法院拒绝叫停胡德堡枪击案凶手死刑",
-        "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-        "summary": "2009年得州胡德堡基地枪击案凶手哈桑杀害13名士兵，定于周六行刑，其最后时刻的暂缓执行请求被最高法院驳回。",
-        "comment": "死刑执行进入倒计时，司法程序已近终点。",
-        "image": "",
-        "score": 86
+        "score": 84
       }
     ]
   }
