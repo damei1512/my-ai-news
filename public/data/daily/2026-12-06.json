@@ -3,44 +3,194 @@
     "week": "周日",
     "articles": [
       {
+        "category": "人工智能",
+        "tag": "人工智能",
+        "title": "删掉Linux和CUDA！纯汇编让RTX 3090裸机跑35B大模型",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-06-9",
+        "summary": "机器之心报道，有开发者绕过Linux与CUDA，用纯汇编在RTX 3090上裸机运行35B大模型，展示极端底层优化路径。",
+        "comment": "极限工程秀，实用价值有限但技术启发强。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/12c6d638-7d29-4ae2-b486-66fe66001d92/0__61_(2).jpg?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "大模型",
+        "title": "央企大模型新玩法：全栈国产、开源与训练直播",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-06-8",
+        "summary": "一家央企发布全栈国产大模型，采用开源策略并直播训练过程，展示国产算力与模型协同的新路径。",
+        "comment": "央企开源加直播，国产大模型透明度与生态建设并进。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/4901fca0-8130-4325-91f4-e81483ff4d4d/0__60_(2).jpg?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "GPT-6",
+        "title": "GPT-6 Astra在3D视觉测试中16项赢15项",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-06-7",
+        "summary": "机器之心报道，GPT-6 Astra挑战3D视觉最强方法，在16项测试中赢下15项，展现通用模型在三维视觉任务上的竞争力。",
+        "comment": "通用模型正加速侵入3D视觉专用领域。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/fd9763cd-520e-4a98-af4b-caf70af2d6c1/0__59_(2).jpg?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "人工智能",
+        "title": "岚明科技用模型矩阵打通企业智能",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-06-5",
+        "summary": "岚明科技以模型矩阵打通企业智能，强调数据留得住、推理跟得上，面向企业落地数据与推理能力。",
+        "comment": "企业智能关键在数据与推理闭环，模型矩阵是务实路径。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/93d6a839-7e59-4437-8137-0ebcc0fd29ae/0__57_(2).jpg?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "谷歌",
+        "title": "谷歌用AI重新检验2.8万篇数学论文",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-06-4",
+        "summary": "谷歌对横跨20年的2.8万篇数学论文进行AI辅助检验，尝试系统核查人类数学成果，探索AI在数学验证中的规模化应用。",
+        "comment": "规模化验证有价值，但AI审数学仍需人类把关。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/6d644248-a21b-49bf-ae98-eba4b2d8ba11/0__56_(2).jpg?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "具身智能",
+        "title": "2026宝山智能机器人产业大会开幕",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-06-3",
+        "summary": "2026宝山·智能机器人产业大会以“智聚宝山 具身启元”为主题开幕，聚焦具身智能与机器人产业落地。",
+        "comment": "具身智能正从概念走向地方产业招商。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/999e8455-41ec-417e-a64d-cc73e1dbdea8/0__55_(2).jpg?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "OpenAI",
+        "title": "OpenAI与Anthropic罕见联手：未发布AI模型发现互联网密码学弱点",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-06-2",
+        "summary": "OpenAI与Anthropic罕见合作，利用未发布AI模型发现互联网密码学弱点，凸显前沿模型在安全研究中的双重用途风险。",
+        "comment": "AI安全竞争转向合作，但能力越强风险越大。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/cfac1b13-b72e-4256-b125-f4e6e1da606b/0__54_(2).jpg?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "游戏影视",
+        "tag": "真人快打",
+        "title": "Ed Boon否认《真人快打》新作重启传闻",
+        "link": "https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors",
+        "summary": "《真人快打》联合创作者Ed Boon否认该系列下一部作品将再次重启的传闻，回应了玩家对系列走向的猜测。",
+        "comment": "官方辟谣及时，但新作方向仍不明朗。",
+        "image": "https://assets-prd.ignimgs.com/2026/12/06/mortal-kombat-reboot-1796536993563.png",
+        "score": 92
+      },
+      {
         "category": "游戏影视",
         "tag": "路屋2",
         "title": "《路屋2》定档2027年3月 吉伦哈尔赤膊海报曝光",
         "link": "https://www.ign.com/articles/road-house-2-release-date-set-for-march-2027-with-shirtless-jake-gyllenhaal-poster-ahead-of-first-trailer",
         "summary": "Prime Video公布《路屋2》首张海报与上映日期，杰克·吉伦哈尔赤膊出镜，影片定于2027年3月上线，首支预告片即将发布。",
-        "comment": "续集靠明星身材造势，能否延续前作热度仍待观察。",
+        "comment": "续集靠明星身材造势，档期偏远，热度能否维持存疑。",
         "image": "https://assets-prd.ignimgs.com/2026/12/06/road-house-2-release-date-1796516510589.png",
         "score": 91
       },
       {
+        "category": "数码科技",
+        "tag": "音乐平台",
+        "title": "音乐年度报告为何越来越有AI味",
+        "link": "https://www.ifanr.com/1698533?utm_source=rss&utm_medium=rss&utm_campaign",
+        "summary": "爱范儿分析音乐平台年度报告：算法生成文案与数据可视化日趋同质化，个性化表达被AI模板取代，用户感知到明显的机器痕迹。",
+        "comment": "年度报告沦为算法模板，个性化正在被AI稀释。",
+        "image": "",
+        "score": 89
+      },
+      {
+        "category": "游戏影视",
+        "tag": "GTA6",
+        "title": "机核节目解析GTA6警察系统设计",
+        "link": "https://www.gcores.com/radios/223160",
+        "summary": "机核本期节目不含GTA6剧透，从警匪题材作品中警用无线电女性声音切入，介绍GTA6警察系统为何改成如今的样子。",
+        "comment": "从声音细节切入游戏设计，角度新颖，值得一听。",
+        "image": "",
+        "score": 89
+      },
+      {
         "category": "游戏影视",
         "tag": "播客",
-        "title": "情感综艺变悬疑？《后会友期》播客聊第四至七集",
+        "title": "《后会友期》聊情感综艺变悬疑综艺",
         "link": "https://www.gcores.com/radios/223197",
-        "summary": "播客《妙妙毛屋》补完《后会友期》第四至七集，讨论节目从情感综艺转向悬疑综艺，场外线索比正片还多，四人边嗑糖边破案。",
+        "summary": "播客《妙妙毛屋》补完第四至七集，讨论节目从情感综艺变成悬疑综艺：场外线索比正片多，社交媒体上每天有新神探断案，四人边嗑糖边破案。",
         "comment": "综艺靠场外线索续命，观众成了免费侦探。",
         "image": "",
         "score": 88
       },
       {
         "category": "时事热点",
+        "tag": "加沙冲突",
+        "title": "哈马斯军事首领在加沙夜间空袭中身亡",
+        "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+        "summary": "以色列国防军称，哈马斯军事翼负责人纳费兹·萨比赫在夜间空袭中被打死，称此举旨在消除其构成的威胁。",
+        "comment": "以军定点清除哈马斯军事高层，加沙局势或进一步升级。",
+        "image": "",
+        "score": 88
+      },
+      {
+        "category": "游戏影视",
+        "tag": "播客",
+        "title": "博尔赫斯《永生》播客录后谈上线",
+        "link": "https://www.gcores.com/radios/223200",
+        "summary": "机核推出博尔赫斯《永生》上篇播客的会员专享录后谈，分享录音后的感想、争论与花絮。",
+        "comment": "文学播客的幕后花絮，会员向内容，受众有限。",
+        "image": "",
+        "score": 87
+      },
+      {
+        "category": "时事热点",
         "tag": "巴基斯坦",
-        "title": "巴基斯坦俾路支省矿区遭武装袭击致8死",
+        "title": "巴基斯坦矿场遭武装袭击致8死，含3名外国人",
         "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-        "summary": "俾路支省Reko Diq采矿项目遭武装分子袭击，8人遇难，其中包括3名外国人，另有数十人被扣为人质。",
-        "comment": "外资项目安全风险上升，俾路支局势值得警惕。",
+        "summary": "俾路支省Reko Diq采矿项目遭武装分子袭击，造成8人死亡，其中包括3名外国人，另有数十人被扣为人质。",
+        "comment": "中资关键矿产项目安全风险再度凸显。",
         "image": "",
         "score": 87
       },
       {
         "category": "时事热点",
         "tag": "澳大利亚",
+        "title": "悉尼邦迪海滩集会纪念枪击案一周年",
+        "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+        "summary": "数千人在悉尼邦迪海滩集会，纪念光明节庆祝活动大规模枪击事件一周年，悼念遇难者。",
+        "comment": "周年纪念凸显枪支暴力创伤未愈，社会反思仍在继续。",
+        "image": "",
+        "score": 85
+      },
+      {
+        "category": "时事热点",
+        "tag": "澳大利亚",
         "title": "澳大利亚东部发生鲨鱼袭击致冲浪者死亡",
         "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-        "summary": "澳大利亚新南威尔士州Handkerchief海滩发生鲨鱼袭击事件，警方在搜救行动中发现一名20多岁男子的遗体。",
-        "comment": "澳洲海滩鲨患再敲警钟，安全防护不可松懈。",
+        "summary": "澳大利亚东部一名22岁冲浪者菲利普·戴维斯遭鲨鱼袭击身亡，警方已确认其身份，当地媒体对此进行了报道。",
+        "comment": "澳洲东部鲨鱼袭人再发，海滩安全警示需加强。",
         "image": "",
         "score": 84
+      },
+      {
+        "category": "时事热点",
+        "tag": "非洲",
+        "title": "非洲年轻人疏离家庭追求个人生活",
+        "link": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+        "summary": "部分非洲年轻人正远离传统家庭观念，转向更个人主义的生活方式，与家庭断联虽痛苦但带来平静。",
+        "comment": "传统家庭纽带松动，个体化趋势在非洲显现。",
+        "image": "",
+        "score": 84
+      },
+      {
+        "category": "时事热点",
+        "tag": "讣告",
+        "title": "《芝加哥医院》女星玛丽琳·巴雷特去世，享年48岁",
+        "link": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+        "summary": "曾出演《芝加哥医院》和《火线》的美国女演员玛丽琳·巴雷特因短暂疾病去世，其代表向《人物》杂志确认了这一消息。",
+        "comment": "又一位实力派演员早逝，令人惋惜。",
+        "image": "",
+        "score": 83
       }
     ]
   }
