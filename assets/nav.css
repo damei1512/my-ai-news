@@ -1,0 +1,18 @@
+/* 全站顶部导航，所有页面共用（包括资讯页） */
+.site-nav {
+    max-width: 1000px; margin: 0 auto; padding: 16px 16px 8px;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", Roboto, sans-serif;
+}
+.site-nav .site-name { color: #fff; font-weight: 700; font-size: 1.05rem; text-decoration: none; text-shadow: 0 1px 4px rgba(0,0,0,0.3); }
+.site-nav .nav-links { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+.site-nav .nav-links a {
+    color: rgba(255,255,255,0.88); text-decoration: none; font-size: 0.92rem;
+    padding: 4px 12px; border-radius: 999px; text-shadow: 0 1px 4px rgba(0,0,0,0.3);
+}
+.site-nav .nav-links a:hover { background: rgba(255,255,255,0.15); color: #fff; }
+.site-nav .nav-links a.active { background: rgba(255,255,255,0.22); color: #fff; }
+.site-nav .nav-theme {
+    background: rgba(255,255,255,0.15); border: none; border-radius: 999px; cursor: pointer;
+    font-size: 0.95rem; padding: 4px 10px; margin-left: 4px;
+}
