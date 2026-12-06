@@ -4,10 +4,10 @@
     "articles": [
       {
         "category": "人工智能",
-        "tag": "人工智能",
+        "tag": "AI对齐",
         "title": "OpenAI详解对齐测量方法",
         "link": "https://openai.com/index/how-we-measure-alignment",
-        "summary": "OpenAI介绍通过静态评估、训练与部署期监控及对抗性审计来测量对齐，并说明各方法能揭示什么、局限何在。",
+        "summary": "OpenAI介绍通过静态评估、训练与部署监控及对抗性审计三种方式测量AI对齐，并说明各方法能揭示什么、局限何在。",
         "comment": "对齐测量仍缺统一标准，透明化值得肯定。",
         "image": "",
         "score": 100
@@ -18,37 +18,37 @@
         "title": "Intuit与OpenAI合作打造NightFalcon保障复杂工作流安全",
         "link": "https://openai.com/business/customer-stories/intuit",
         "summary": "NightFalcon结合Intuit业务场景与OpenAI网络安全能力，自动开展调查并指导修复，提升复杂工作流安全防护效率。",
-        "comment": "安全自动化落地加速，企业级AI协作正走向深水区。",
+        "comment": "安全自动化落地，关键在业务上下文融合。",
         "image": "",
         "score": 100
       },
       {
         "category": "人工智能",
         "tag": "法律AI",
-        "title": "Pillsbury律所用AI重构法律知识获取方式",
+        "title": "Pillsbury用AI重构律所集体法律知识获取",
         "link": "https://openai.com/business/customer-stories/pillsbury",
-        "summary": "Pillsbury首席AI官Oz Benamram介绍，AI可帮助律师调用律所既往工作成果，同时将法律判断权保留在律师手中。",
-        "comment": "知识复用提效，但判断权仍归人，方向务实。",
+        "summary": "Pillsbury首席AI官Oz Benamram介绍，AI可帮助律师调用律所既往工作成果，同时将法律判断保留在律师手中。",
+        "comment": "律所知识管理落地，关键在辅助而非替代判断。",
         "image": "",
         "score": 100
       },
       {
         "category": "数码科技",
-        "tag": "MiniMax",
-        "title": "MiniMax M4突袭发布：3T参数，国产大模型重回牌桌",
+        "tag": "大模型",
+        "title": "MiniMax M4突袭：3T参数国产大模型重回牌桌",
         "link": "https://www.ifanr.com/1698206?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "MiniMax发布M4模型，参数规模达3T，被视为国产大模型重回竞争前列的信号，回应外界对国模掉队的质疑。",
-        "comment": "3T参数是硬指标，关键看实际能力能否兑现。",
+        "summary": "MiniMax发布M4大模型，参数规模达3T，被视为国产大模型重回竞争前列的信号，回应外界对国模掉队的质疑。",
+        "comment": "参数规模亮眼，实际能力仍需实测检验。",
         "image": "",
         "score": 92
       },
       {
         "category": "游戏影视",
         "tag": "Steam",
-        "title": "Steam取消2027年2月新品节，开发者与社区推出替代活动",
+        "title": "Steam取消2027年2月新品节，开发者自发组织替代活动",
         "link": "https://www.gamespot.com/articles/with-steam-skipping-februarys-next-fest-here-are-the-many-alternatives-popping-up/",
-        "summary": "Valve取消2027年2月Steam新品节，独立开发者受冲击，多个组织与社区自发推出替代展示活动填补空缺。",
-        "comment": "平台缺位，社区补位，独立游戏曝光渠道正被迫重构。",
+        "summary": "Valve取消2027年2月Steam新品节，独立开发者受冲击，多个团体已自发组织替代展示活动填补空缺。",
+        "comment": "平台缺位，社区补位，独立游戏生态韧性显现。",
         "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Next-Fest-alternatives.jpg?w=300",
         "score": 92
       },
@@ -57,20 +57,10 @@
         "tag": "苹果",
         "title": "2026苹果年度App揭晓：AI退居幕后，古法手搓获大奖",
         "link": "https://www.ifanr.com/1698237?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "2026年苹果年度App评选结果公布，AI功能不再占据主导，强调手工设计与体验的作品获得大奖，显示好设计仍是核心评判标准。",
-        "comment": "AI热潮降温，设计价值回归，苹果评选风向值得关注。",
+        "summary": "2026年苹果年度App评选结果公布，AI功能不再占据主导，强调手工设计与体验的作品获得大奖，显示好设计仍是核心标准。",
+        "comment": "AI热潮下，苹果用奖项重申设计价值。",
         "image": "",
-        "score": 91
-      },
-      {
-        "category": "数码科技",
-        "tag": "微信",
-        "title": "微信适配iPhone Duo，告别屏幕公摊",
-        "link": "https://www.ifanr.com/1698183?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "微信针对iPhone Duo完成适配，优化折叠屏显示，减少界面留白与遮挡，提升大屏使用效率。",
-        "comment": "折叠屏生态仍靠头部应用补课。",
-        "image": "",
-        "score": 91
+        "score": 90
       }
     ]
   }
