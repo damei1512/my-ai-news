@@ -18,4 +18,4 @@ repo: https://github.com/damei1512/my-ai-news
 
 ## 去看看
 
-[打开 AI 资讯 →](../news/)
+[打开 AI 资讯 →](../news/index.html)

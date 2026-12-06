@@ -18,10 +18,11 @@
         }[ch]));
     }
 
-    // 站内相对链接（不以协议或 / 开头）补上根路径
+    // 站内相对链接（不以协议或 / 开头）补上根路径；目录链接显式指向 index.html，本地文件和预览环境也能打开
     function href(url) {
-        if (!url) return ROOT || './';
+        url = url || '';
         if (/^(https?:|mailto:|tel:|#|\/)/i.test(url)) return url;
+        if (url === '' || url.endsWith('/')) url += 'index.html';
         return ROOT + url;
     }
 
@@ -75,7 +76,7 @@
     }
 
     function projectCard(p) {
-        const page = href('projects/view.html?slug=' + encodeURIComponent(p.slug));
+        const page = href('projects/view.html#' + encodeURIComponent(p.slug));
         return `
             <div class="project">
                 <h3><a class="title" href="${page}">${esc(p.title)}</a></h3>
@@ -146,7 +147,7 @@
     async function renderProject() {
         const el = document.getElementById('project');
         if (!el) return;
-        const slug = new URLSearchParams(location.search).get('slug') || '';
+        const slug = decodeURIComponent(location.hash.slice(1)) || new URLSearchParams(location.search).get('slug') || '';
         if (!/^[\w\-一-龥]+$/.test(slug)) {
             el.innerHTML = '<p class="muted">没有找到这个项目。</p>';
             return;
