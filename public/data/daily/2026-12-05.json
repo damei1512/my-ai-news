@@ -4,163 +4,23 @@
     "articles": [
       {
         "category": "人工智能",
-        "tag": "英伟达",
-        "title": "英伟达SEC文件承认高管基调问题，黄仁勋调查持续",
-        "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-        "summary": "英伟达在SEC文件中解释季报延迟原因，指出公司存在“高层基调”问题，同时黄仁勋相关调查仍在进行。",
-        "comment": "高管基调被列为问题，治理风险值得关注。",
-        "image": "",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
-        "tag": "OpenAI",
-        "title": "OpenAI年化收入据报约500亿美元",
-        "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-        "summary": "据报道，OpenAI年化收入约为500亿美元，但该季度收入停滞；公司称两款新前沿模型出现计费问题，广告收入可能改善。",
-        "comment": "收入规模惊人，但增长停滞与计费故障暴露运营压力。",
-        "image": "",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
         "tag": "人工智能",
         "title": "OpenAI与Anthropic联合声明：密码学新进展",
         "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
         "summary": "OpenAI与Anthropic指出部分在线密码学存在弱点，支持加快采用不受影响的NIST后量子标准。",
-        "comment": "AI巨头联手预警密码风险，后量子迁移需提速。",
+        "comment": "量子威胁逼近，AI巨头联手推动密码迁移。",
         "image": "",
         "score": 100
       },
       {
-        "category": "人工智能",
-        "tag": "OpenAI",
-        "title": "OpenAI与Anthropic回应新密码学漏洞：非即时威胁",
-        "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-        "summary": "OpenAI与Anthropic发布联合声明，回应近期引发联邦安全机构警觉的密码学研究，称新发现的漏洞不构成即时威胁。",
-        "comment": "先安抚再评估，漏洞真实风险仍待观察。",
-        "image": "",
-        "score": 99
-      },
-      {
-        "category": "人工智能",
-        "tag": "YouTube",
-        "title": "YouTube切断完全AI生成曲目的订阅分成",
-        "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-        "summary": "YouTube宣布将完全由AI生成的音乐曲目排除在订阅收入分成之外，但未将其下架或完全取消变现资格。",
-        "comment": "平台开始划清AI内容与收益的边界，信号明确。",
-        "image": "",
-        "score": 99
-      },
-      {
-        "category": "人工智能",
-        "tag": "英伟达",
-        "title": "黄仁勋国会闭门作证：138次称不记得",
-        "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-        "summary": "英伟达CEO黄仁勋在闭门国会作证中138次表示“不记得”，122次称“不知道”，引发外界对其证词可信度的关注。",
-        "comment": "高频回避式回答，恐难消解监管疑虑。",
-        "image": "",
-        "score": 99
-      },
-      {
         "category": "数码科技",
-        "tag": "OpenAI",
-        "title": "OpenAI与Anthropic罕见联手：AI发现互联网密码学底层弱点",
+        "tag": "AI安全",
+        "title": "OpenAI与Anthropic联手声明：AI发现互联网密码学底层弱点",
         "link": "https://www.ifanr.com/1698991?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "OpenAI和Anthropic联合声明称，AI发现互联网密码学底层弱点，但暂不构成实际威胁，原为量子计算准备的安全方案或需提前启用。",
-        "comment": "两大对手联手预警，密码学迁移窗口正在收窄。",
+        "summary": "OpenAI和Anthropic罕见联合声明称，AI发现互联网密码学底层弱点，但暂不构成现实威胁，原为量子计算准备的安全方案需提前启用。",
+        "comment": "AI开始触及密码学根基，安全升级窗口正在收窄。",
         "image": "",
         "score": 93
-      },
-      {
-        "category": "游戏影视",
-        "tag": "黑袍纠察队",
-        "title": "《Vought Rising》首曝预告定档2027年初",
-        "link": "https://www.ign.com/articles/vought-rising-reveals-early-2027-release-date-with-trailer-teasing-americas-early-supe-struggles",
-        "summary": "Prime Video发布《Vought Rising》预告，确认2027年初上线，并展示早期士兵男孩的挣扎，进一步扩展《黑袍纠察队》宇宙。",
-        "comment": "衍生剧加速铺开，但2027年档期偏晚。",
-        "image": "https://assets-prd.ignimgs.com/2026/12/05/vought-rising-release-date-1796509440978.png",
-        "score": 93
-      },
-      {
-        "category": "数码科技",
-        "tag": "云端电脑",
-        "title": "中国电信推出云端AI电脑，每天不到一元",
-        "link": "https://www.ifanr.com/1698821?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "爱范儿评测中国电信Agent产品，为AI提供独立云端电脑，每天成本不到一元，可避免与AI争抢鼠标操作。",
-        "comment": "云端AI工位思路务实，但体验与生态仍是关键。",
-        "image": "",
-        "score": 91
-      },
-      {
-        "category": "数码科技",
-        "tag": "人形机器人",
-        "title": "马斯克称人形机器人明年底量产",
-        "link": "https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "马斯克宣布人形机器人明年底量产，五月天演唱会登陆Vision Pro，《旅行青蛙·中国之旅》撤回停运安排并保留玩家记录。",
-        "comment": "量产承诺需观察，内容生态倒是实打实在扩展。",
-        "image": "",
-        "score": 91
-      },
-      {
-        "category": "游戏影视",
-        "tag": "仙剑奇侠传四",
-        "title": "《仙剑奇侠传四》重制版定档2027年5月28日",
-        "link": "https://www.gcores.com/articles/223186",
-        "summary": "《仙剑奇侠传四》重制版将于2027年5月28日发售，由UP software研发、方块游戏发行，基于虚幻引擎5完全重制。数字版与精装实体版均198元，豪华收藏版560元。",
-        "comment": "经典重制加虚幻5，情怀与画面双押注，定价克制。",
-        "image": "",
-        "score": 91
-      },
-      {
-        "category": "数码科技",
-        "tag": "鸿蒙",
-        "title": "鸿蒙星光盛典聚焦生态伙伴",
-        "link": "https://www.ifanr.com/1698898?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "鸿蒙星光盛典将重点放在生态伙伴上，强调好底座托举好应用、好伙伴成就好生态，众多共建者共同奔赴鸿蒙新世界。",
-        "comment": "鸿蒙生态进入拼伙伴阶段，排面即信号。",
-        "image": "",
-        "score": 90
-      },
-      {
-        "category": "数码科技",
-        "tag": "AI",
-        "title": "用了AI之后，我变得不幸福了",
-        "link": "https://www.ifanr.com/1698631?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "爱范儿关注年轻人的AI困境：使用AI工具后反而产生不幸福感，探讨技术便利背后的心理代价与适应问题。",
-        "comment": "AI提效不等于幸福感提升，值得警惕。",
-        "image": "",
-        "score": 90
-      },
-      {
-        "category": "游戏影视",
-        "tag": "游戏资讯",
-        "title": "机核周报：库洛新作公布与GTA6原声登顶",
-        "link": "https://www.gcores.com/radios/222861",
-        "summary": "本期要闻包括库洛新作《不完全燃烧》公布、《烽火十四》实机演示、EA《漫威钢铁侠》预告、GTA6原声登顶Billboard、Valve取消2027年2月Steam新品节、微软拟出售Arkane Lyon及多款游戏媒体评分出炉。",
-        "comment": "一周游戏资讯密集，库洛新作与GTA6音乐成绩最值得关注。",
-        "image": "",
-        "score": 90
-      },
-      {
-        "category": "游戏影视",
-        "tag": "GTA 6",
-        "title": "GTA 6玩家整活：最糟糕的Leonida Man",
-        "link": "https://www.gamespot.com/articles/meet-leonida-man-the-worst-thing-to-happen-to-gta-6/",
-        "summary": "GameSpot回顾其恶搞传统，曾把《荒野大镖客2》亚瑟·摩根变成最粗俗角色，如今将矛头转向GTA 6的Leonida Man。",
-        "comment": "玩家整活是GTA社区的固定节目，娱乐性大于信息量。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI_20261121192159.jpg?w=300",
-        "score": 89
-      },
-      {
-        "category": "游戏影视",
-        "tag": "游戏优惠",
-        "title": "今日游戏优惠：Switch 2主机与《鬼武者》等",
-        "link": "https://www.ign.com/articles/best-deals-for-december-5-2026",
-        "summary": "IGN汇总12月5日游戏优惠，涵盖Nintendo Switch 2主机、《鬼武者：剑之道》及《暗喻幻想：ReFantazio》等作品。",
-        "comment": "主机与多款新作同步促销，值得关注。",
-        "image": "https://assets-prd.ignimgs.com/2026/09/04/onimusha-blogroll-1788508482292.jpg",
-        "score": 87
       }
     ]
   }

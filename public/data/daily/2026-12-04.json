@@ -4,113 +4,33 @@
     "articles": [
       {
         "category": "人工智能",
-        "tag": "台积电",
-        "title": "台积电追加1000亿美元投资亚利桑那芯片厂",
-        "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-        "summary": "台积电宣布向其亚利桑那州新芯片工厂再投入1000亿美元，以满足市场对芯片的旺盛需求。",
-        "comment": "AI芯片需求推动产能扩张，全球供应链重构加速。",
-        "image": "",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
         "tag": "OpenAI",
-        "title": "OpenAI向加州公务员扩大AI访问",
+        "title": "OpenAI向加州公务人员扩大AI访问",
         "link": "https://openai.com/index/expanding-ai-access-california-government",
-        "summary": "OpenAI宣布，符合条件的加州州与地方机构可获ChatGPT Enterprise，免收每用户月平台费，用量费五折，并可申请报价。",
-        "comment": "以政府大客户换规模，AI落地公共部门提速。",
+        "summary": "加州州与地方合格机构可获ChatGPT Enterprise，免每用户月平台费，使用费五折，并可申请报价。",
+        "comment": "以减免费用换政府场景渗透，OpenAI加速公共部门落地。",
         "image": "",
         "score": 100
       },
       {
         "category": "人工智能",
         "tag": "Codex",
-        "title": "Sierra借助Codex两天完成三个月工作量",
+        "title": "Sierra用Codex两天完成三个月工作量",
         "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-        "summary": "Sierra使用OpenAI Codex构建并扩展内部AI平台，帮助员工查找答案、准备会议和提交代码，将原本三个月的工作压缩至两天完成。",
-        "comment": "Codex提效显著，但需警惕个案夸大。",
+        "summary": "Sierra借助OpenAI Codex搭建并扩展内部AI平台，帮助员工查找答案、准备会议和提交代码，将三个月工作压缩至两天完成。",
+        "comment": "Codex正从写代码工具变成企业效率杠杆。",
         "image": "",
         "score": 100
       },
       {
         "category": "游戏影视",
-        "tag": "GTA 6",
-        "title": "GTA 6音乐将亮相TGA颁奖礼",
-        "link": "https://www.gamespot.com/articles/gta-6-music-will-take-center-stage-at-the-game-awards/",
-        "summary": "GameSpot报道，GTA 6将现身本届The Game Awards，现场安排特别音乐演出，具体演出者尚未公布。",
-        "comment": "借TGA舞台预热音乐，是GTA 6营销的精准一步。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-28.jpg?w=300",
-        "score": 93
-      },
-      {
-        "category": "游戏影视",
-        "tag": "GTA 6",
-        "title": "GTA 6最危险犯罪：开车发短信",
-        "link": "https://www.gamespot.com/articles/in-gta-6-the-most-dangerous-crime-is-texting-and-driving/",
-        "summary": "GameSpot体验显示，在GTA 6中开车时掏出手机多次引发惊吓，游戏对分心驾驶的惩罚比想象中更严厉。",
-        "comment": "用真实驾驶风险做机制，沉浸感与警示性兼具。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_Duval_04.jpg?w=300",
-        "score": 91
-      },
-      {
-        "category": "游戏影视",
-        "tag": "桌游",
-        "title": "广受好评的桌游《阿卡姆恐怖》卡牌游戏将数字化",
-        "link": "https://www.gamespot.com/articles/acclaimed-tabletop-co-op-card-game-arkham-horror-is-going-digital/",
-        "summary": "《阿卡姆恐怖：卡牌游戏》自2016年发售以来风靡全球桌游圈。在PAX Unplugged的Fantasy Flight座谈会上，官方宣布该作将推出数字版。",
-        "comment": "热门桌游数字化是趋势，关键看能否还原实体卡牌的协作体验。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Arkham-Horror-TCG-DE_Core-Set-Box-Art.png?w=300",
-        "score": 91
-      },
-      {
-        "category": "游戏影视",
-        "tag": "GameStop",
-        "title": "Game Informer老兵回应GameStop拍卖其藏品库",
-        "link": "https://www.gamespot.com/articles/game-informer-veterans-respond-to-gamestops-attempt-to-auction-off-vault/",
-        "summary": "GameStop计划12月2日在eBay拍卖Game Informer藏品库，引发强烈反对，多位现任及前任员工公开回应。",
-        "comment": "拍卖媒体历史资产，暴露资本对品牌遗产的轻慢。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Game-Inofrmer-Vault.png?w=300",
-        "score": 91
-      },
-      {
-        "category": "游戏影视",
-        "tag": "Steam",
-        "title": "上月Steam超9000款新游同时在线不足10人",
-        "link": "https://www.gamespot.com/articles/more-than-9000-new-steam-releases-couldnt-find-10-players-last-month/",
-        "summary": "Alinea Analytics报告显示，上月Steam新上架游戏中超过9000款同时在线玩家不足10人，反映新游数量激增但玩家关注极度分散。",
-        "comment": "供给过剩加剧，中小游戏在Steam更难获曝光。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Steam.jpg?w=300",
-        "score": 91
-      },
-      {
-        "category": "游戏影视",
-        "tag": "PS5",
-        "title": "索尼开卖翻新PS5预购，新机售罄引吐槽",
-        "link": "https://www.gamespot.com/articles/sony-selling-preorders-for-refurbished-ps5-consoles-is-proof-we-live-in-hell/",
-        "summary": "索尼官网开放翻新PS5预购，因全新主机全面售罄，GameSpot称这可能是假期购机的最佳选择，并吐槽现状荒诞。",
-        "comment": "新机缺货到要靠翻新机预购，供需失衡已成常态。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/08/4540889-9441912227-ps5-p.webp?w=300",
-        "score": 91
-      },
-      {
-        "category": "游戏影视",
         "tag": "TGA",
-        "title": "TGA 2026前瞻：已确认参展内容汇总",
+        "title": "TGA 2026颁奖礼12月10日举行，已知内容汇总",
         "link": "https://www.gamespot.com/articles/heres-everything-we-know-will-be-at-the-game-awards-this-year-so-far/",
-        "summary": "GameSpot汇总2026年TGA已确认内容。颁奖礼由Geoff Keighley主持，定于12月10日举行，届时将集中发布新预告与奖项。",
-        "comment": "TGA前瞻价值有限，关键仍看12月10日实际阵容。",
+        "summary": "GameSpot汇总2026年The Game Awards已知信息：颁奖礼将于12月10日举行，由Geoff Keighley主持，届时将公布新预告与奖项。",
+        "comment": "TGA仍是年末游戏宣发的核心舞台，值得关注。",
         "image": "https://www.gamespot.com/wp-content/uploads/2026/12/witcher.jpg?w=300",
-        "score": 90
-      },
-      {
-        "category": "游戏影视",
-        "tag": "漫威金刚狼",
-        "title": "《漫威金刚狼》新增永久死亡模式",
-        "link": "https://www.gamespot.com/articles/marvel-wolverine-new-permadeath-mode-is-a-particularly-cruel-joke/",
-        "summary": "《漫威金刚狼》新更新上线，加入永久死亡模式、新战衣与噩梦试炼，Insomniac对这位变种人的玩法做出较大调整。",
-        "comment": "永久死亡模式更像硬核玩家的自虐挑战。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/06/Wolverine_2b5e53.jpg?w=300",
-        "score": 90
+        "score": 91
       }
     ]
   }
