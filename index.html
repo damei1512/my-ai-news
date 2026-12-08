@@ -7,26 +7,33 @@
     <link rel="icon" href="assets/avatar.svg">
     <link rel="stylesheet" href="assets/nav.css">
     <link rel="stylesheet" href="assets/site.css">
+    <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('theme')||'light')}catch(e){}</script>
 </head>
 <body data-root="" data-page="home">
-    <div class="bg"></div>
     <nav id="site-nav"></nav>
-    <div class="container">
-        <section class="card hero" id="hero"></section>
-
-        <section class="card">
-            <h2 class="section-title">最新项目 <a href="projects/index.html">全部项目 →</a></h2>
-            <div class="projects" id="projects"><p class="muted">加载中…</p></div>
+    <header class="cover">
+        <div class="wrap">
+            <div class="who" id="who"></div>
+            <aside class="brief" id="brief"><div class="head"><span>今日简报</span></div><p class="quote">加载中…</p></aside>
+        </div>
+    </header>
+    <main class="wrap">
+        <section class="section reveal">
+            <div class="section-head">
+                <div><h2>项目</h2><p>一起做过的好玩的东西，每个都有一篇记录。</p></div>
+                <a class="link-more" href="projects/index.html">全部项目 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+            <div class="projects featured" id="projects"><p class="muted">加载中…</p></div>
         </section>
-
-        <section class="card">
-            <h2 class="section-title">今日资讯 <a href="news/index.html">查看全部 →</a></h2>
-            <p class="muted" id="news-day" style="margin:-8px 0 12px"></p>
-            <ul class="list" id="news-preview"><li class="muted">加载中…</li></ul>
+        <section class="section reveal">
+            <div class="section-head">
+                <div><h2>今日资讯</h2><p id="news-day">AI、科技、游戏影视与热点，每天自动更新 4 次。</p></div>
+                <a class="link-more" href="news/index.html">进入资讯站 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+            <div class="news" id="news"><p class="muted">加载中…</p></div>
         </section>
-
-        <footer class="footer"><span class="pill">© <span id="year"></span> <span id="footer-name"></span> · AI 资讯每天自动更新 4 次</span></footer>
-    </div>
+    </main>
+    <footer class="footer" id="footer"></footer>
     <script src="assets/site.js"></script>
 </body>
 </html>

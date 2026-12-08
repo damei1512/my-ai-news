@@ -3,19 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>美时美刻</title>
+    <title>项目 · 美时美刻</title>
     <link rel="icon" href="../assets/avatar.svg">
     <link rel="stylesheet" href="../assets/nav.css">
     <link rel="stylesheet" href="../assets/site.css">
+    <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('theme')||'light')}catch(e){}</script>
 </head>
 <body data-root="../" data-page="project">
-    <div class="bg"></div>
     <nav id="site-nav"></nav>
-    <div class="container">
-        <p style="margin-bottom:12px"><a class="back-link" href="index.html">← 返回项目列表</a></p>
-        <article class="card prose" id="project"><p class="muted">加载中…</p></article>
-        <footer class="footer"><span class="pill">© <span id="year"></span> <span id="footer-name"></span> · AI 资讯每天自动更新 4 次</span></footer>
-    </div>
+    <header class="cover small">
+        <div class="wrap">
+            <div>
+                <a class="back" href="index.html">← 全部项目</a>
+                <h1 class="title" id="p-title">加载中…</h1>
+                <p class="meta" id="p-meta"></p>
+            </div>
+        </div>
+    </header>
+    <main class="wrap page">
+        <div class="doc">
+            <article class="prose" id="project"></article>
+            <aside class="aside" id="p-aside"></aside>
+        </div>
+    </main>
+    <footer class="footer" id="footer"></footer>
     <script src="../assets/vendor/marked.umd.js"></script>
     <script src="../assets/site.js"></script>
 </body>

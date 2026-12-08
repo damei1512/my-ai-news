@@ -7,18 +7,23 @@
     <link rel="icon" href="../assets/avatar.svg">
     <link rel="stylesheet" href="../assets/nav.css">
     <link rel="stylesheet" href="../assets/site.css">
+    <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('theme')||'light')}catch(e){}</script>
 </head>
 <body data-root="../" data-page="projects">
-    <div class="bg"></div>
     <nav id="site-nav"></nav>
-    <div class="container">
-        <section class="card">
-            <h1 class="section-title" style="font-size:1.5rem">项目</h1>
-            <p class="muted" style="margin:-6px 0 16px">一起做过的好玩项目，每个都有一篇记录。</p>
-            <div class="projects" id="projects"><p class="muted">加载中…</p></div>
-        </section>
-        <footer class="footer"><span class="pill">© <span id="year"></span> <span id="footer-name"></span> · AI 资讯每天自动更新 4 次</span></footer>
-    </div>
+    <header class="cover small">
+        <div class="wrap">
+            <div class="who">
+                <h1>项目</h1>
+                <p class="tagline">一起做过的好玩的东西。每个项目都有一篇记录：为什么做、怎么做的、学到了什么。</p>
+            </div>
+        </div>
+    </header>
+    <main class="wrap page">
+        <div class="filters" id="filters"></div>
+        <div class="projects" id="projects"><p class="muted">加载中…</p></div>
+    </main>
+    <footer class="footer" id="footer"></footer>
     <script src="../assets/site.js"></script>
 </body>
 </html>
