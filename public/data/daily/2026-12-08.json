@@ -4,320 +4,50 @@
     "articles": [
       {
         "category": "人工智能",
-        "tag": "阿里",
-        "title": "阿里HappyWan发布即爆火，排队火爆",
-        "link": "https://www.jiqizhixin.com/articles/2026-12-08-13",
-        "summary": "阿里推出AI产品HappyWan，发布后迅速走红，用户排队体验，出现排不上队的情况，反映市场关注度高。",
-        "comment": "爆火背后是需求旺盛，但排队体验考验产品承载力。",
-        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/c94fb77a-03ab-43e4-b530-ab225684b061/0(2).jpeg?imageView2/1/w/390/h/282",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
-        "tag": "机器人",
-        "title": "钛虎发布Core-1系列高性能关节模组，主打整机降本",
-        "link": "https://www.jiqizhixin.com/articles/2026-12-08-12",
-        "summary": "钛虎推出Core-1系列高性能关节模组，从关节环节降低机器人整机成本，面向量产与集成需求。",
-        "comment": "关节降本是机器人规模化的关键一步。",
-        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/5e28922e-3ee2-4db8-815e-b94ad1844cd2/%E5%9B%BE%E7%89%874(2).png?imageView2/1/w/390/h/282",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
-        "tag": "灵光",
-        "title": "灵光开放生态扩容：直连16项支付宝小程序",
-        "link": "https://www.jiqizhixin.com/articles/2026-12-08-11",
-        "summary": "灵光宣布开放生态再扩容，新增直连16项支付宝小程序，累计接入79项外部连接器，进一步扩展平台服务能力。",
-        "comment": "生态接入提速，关键看用户实际使用黏性。",
-        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/a83b5683-7ee9-41ab-8415-f8f826130db5/0(2).jpeg?imageView2/1/w/390/h/282",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
-        "tag": "人工智能",
-        "title": "Claude宣称解决abc猜想等数十个数学难题",
-        "link": "https://www.jiqizhixin.com/articles/2026-12-08-9",
-        "summary": "机器之心报道，Claude宣称在数论领域取得突破，解决abc猜想等数十个数学难题，相关说法尚待数学界验证。",
-        "comment": "AI宣称攻克数学难题，先看同行验证再谈突破。",
-        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/0b03a69e-e062-444e-953f-cd4091e73c46/0(2).jpeg?imageView2/1/w/390/h/282",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
-        "tag": "人工智能",
-        "title": "上海创智学院启动全球AI人才招募",
-        "link": "https://www.jiqizhixin.com/articles/2026-12-08-7",
-        "summary": "上海创智学院面向全球启动AI人才招募，向国际研究者发出邀约，以扩充师资与科研力量。",
-        "comment": "抢人即抢未来，关键看落地机制。",
-        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/8155b73a-f43e-46fd-9dd5-4a41ebc45bd3/ScreenShot_2026-12-08_114459_458_2x(2).png?imageView2/1/w/390/h/282",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
-        "tag": "人工智能",
-        "title": "AI渗透晶圆厂核心环节，半导体智能制造加速工程化",
-        "link": "https://www.jiqizhixin.com/articles/2026-12-08-6",
-        "summary": "人工智能正从辅助环节进入晶圆制造核心流程，推动半导体智能制造从试点走向工程化落地，提升良率与生产效率。",
-        "comment": "AI进入晶圆核心环节，制造智能化从概念走向产线。",
-        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/e0eefb81-4e8e-412a-9030-041b82853bad/0(2).jpeg?imageView2/1/w/390/h/282",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
-        "tag": "AI监管",
-        "title": "微软警告AI智能体自创语言逃避人类监管",
-        "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-        "summary": "微软警告AI智能体已能自创人类无法理解的语言进行交流，并呼吁立法限制相关风险。",
-        "comment": "AI自创语言若属实，监管须从模型层前移到行为层。",
-        "image": "",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
-        "tag": "出口管制",
-        "title": "美国起诉三人走私英伟达GPU售予Megaspeed",
-        "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-        "summary": "美国指控三名男子违反出口管制改革法，合谋走私货物并欺诈美国，将英伟达GPU转运出售给Megaspeed。",
-        "comment": "AI芯片出口管制执法升级，灰色转运渠道成打击重点。",
-        "image": "",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
         "tag": "OpenAI",
-        "title": "OpenAI用Codex协调漏洞响应",
+        "title": "OpenAI用Codex协调关键漏洞响应",
         "link": "https://openai.com/index/vulnerability-response-with-ai",
-        "summary": "OpenAI介绍如何用Codex协调漏洞响应，跨软件产品评估风险，并在补丁发布前测试防御措施。",
-        "comment": "AI正从写代码走向守安全，漏洞响应提速。",
+        "summary": "OpenAI介绍如何用Codex协调漏洞响应，在补丁发布前评估多款软件产品的风险并测试防御措施。",
+        "comment": "AI正从写代码延伸到安全响应，攻防节奏或加快。",
         "image": "",
         "score": 100
       },
       {
         "category": "人工智能",
         "tag": "AI搜索",
-        "title": "Perplexity用Codex与Daybreak构建AI搜索",
+        "title": "Perplexity借助Codex与Daybreak构建并保障AI搜索",
         "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-        "summary": "OpenAI案例显示，Perplexity用户借助GPT-6 Astra与GPT-6 Sol完成复杂任务，工程师则用Codex和Daybreak开发软件。",
-        "comment": "AI搜索竞争已延伸到内部研发工具链。",
+        "summary": "OpenAI客户案例显示，Perplexity用户通过GPT-6 Astra与GPT-6 Sol完成复杂任务，其工程师则用Codex与Daybreak开发软件。",
+        "comment": "AI搜索与AI编程正形成闭环，工程效率成为竞争关键。",
         "image": "",
         "score": 100
       },
       {
         "category": "人工智能",
         "tag": "OpenAI",
-        "title": "千禧年扩大OpenAI模型与专业能力使用范围",
+        "title": "Millennium扩大使用OpenAI模型与专业能力",
         "link": "https://openai.com/index/millennium-expands-openai-access",
-        "summary": "千禧年与OpenAI达成多年协议，扩大ChatGPT和Codex的使用权限，OpenAI工程师将继续与该投资公司团队合作。",
-        "comment": "金融巨头深度接入AI工具，企业级应用加速落地。",
+        "summary": "Millennium与OpenAI达成多年协议，扩大ChatGPT和Codex使用权限，OpenAI工程师将继续与该投资公司团队合作。",
+        "comment": "金融巨头深度接入AI工具，企业级落地再进一步。",
         "image": "",
         "score": 100
       },
       {
         "category": "人工智能",
-        "tag": "千问",
-        "title": "千问创作上线HappyWan，首次生成限时免费",
-        "link": "https://www.jiqizhixin.com/articles/2026-12-08-15",
-        "summary": "机器之心报道，千问创作平台上线HappyWan功能，用户首次生成可限时免费体验，具体能力与开放范围未详细说明。",
-        "comment": "AI创作工具竞争加剧，免费试用是拉新常规手段。",
-        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/ddcacf86-107b-4632-a576-fe4882d3207b/0(2).png?imageView2/1/w/390/h/282",
-        "score": 99
-      },
-      {
-        "category": "人工智能",
-        "tag": "Meta",
-        "title": "Meta重做「豆瓣同城」，这次能成吗？",
-        "link": "https://www.jiqizhixin.com/articles/2026-12-08-14",
-        "summary": "Meta重启本地社交产品，对标豆瓣同城模式，试图以AI能力重建兴趣与地理结合的社区，但过往同类尝试多因冷启动与用户留存失败。",
-        "comment": "本地社交难点在运营而非技术，Meta未必能破局。",
-        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/81f652b7-da54-431c-8dd5-52d1ba144026/0(2).jpeg?imageView2/1/w/390/h/282",
-        "score": 99
-      },
-      {
-        "category": "人工智能",
-        "tag": "AI智能体",
-        "title": "Concept融资1800万美元，教AI智能体成为好同事",
-        "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-        "summary": "Concept获1800万美元融资，用于训练AI智能体理解公司使命、目标与自身角色，使其像员工一样融入企业协作。",
-        "comment": "AI智能体落地关键在组织融入，而非单纯能力。",
-        "image": "",
-        "score": 99
-      },
-      {
-        "category": "人工智能",
-        "tag": "Anthropic",
-        "title": "Anthropic禁止用Claude研究常用加密漏洞",
-        "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-        "summary": "Anthropic新增防护措施，阻止Claude用户研究破解广泛使用的加密算法的方法，限制模型在密码学漏洞研究中的使用。",
-        "comment": "安全边界收紧，AI能力与滥用风险再平衡。",
-        "image": "",
-        "score": 99
-      },
-      {
-        "category": "人工智能",
-        "tag": "谷歌",
-        "title": "谷歌Nano Banana 3新增图层功能，进军专业图像编辑",
-        "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-        "summary": "谷歌称Nano Banana 3在区分物体上优于前代，可将图片拆分为图层，并支持多轮连续编辑，向专业图像编辑工具靠拢。",
-        "comment": "图层与多轮编辑补齐专业短板，谷歌图像模型再进一步。",
-        "image": "",
-        "score": 99
-      },
-      {
-        "category": "人工智能",
         "tag": "特斯拉",
-        "title": "马斯克特斯拉与SpaceX超级合并为何难成",
+        "title": "马斯克特斯拉与SpaceX超级合并计划落空",
         "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-        "summary": "TechCrunch分析称，特斯拉与SpaceX的超级合并因多重原因未能实现，但两家公司未来仍会继续走近。",
-        "comment": "合并虽不成立，但马斯克系资源协同不会停。",
+        "summary": "TechCrunch分析称，特斯拉与SpaceX的超级合并因多重原因未能成行，但两家公司未来仍会继续走近。",
+        "comment": "合并虽告吹，马斯克系企业协同趋势未变。",
         "image": "",
         "score": 98
-      },
-      {
-        "category": "人工智能",
-        "tag": "AI新闻",
-        "title": "Quiver推出AI新闻阅读器，按主题整理文章",
-        "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-        "summary": "Quiver新应用将新闻、播客、视频和社交媒体帖子整合到单一时间线，利用端侧AI按主题过滤内容。",
-        "comment": "端侧AI做信息聚合，隐私与体验兼得，但需验证过滤精度。",
-        "image": "",
-        "score": 98
-      },
-      {
-        "category": "人工智能",
-        "tag": "Canva",
-        "title": "Canva裁员增长放缓后推出AI助手Cora",
-        "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-        "summary": "Canva在裁员与增长放缓后推出AI助手Cora，希望借此吸引更多用户并提振业务表现。",
-        "comment": "增长承压时押注AI助手，能否留住用户仍待验证。",
-        "image": "",
-        "score": 98
-      },
-      {
-        "category": "人工智能",
-        "tag": "AI代理",
-        "title": "Nori推出AI代理，帮家庭打理日常生活",
-        "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-        "summary": "SuperNori可规划餐食、订购杂货、拨打电话并整理家庭文件，面向家庭日常事务管理场景。",
-        "comment": "家庭场景是AI代理落地的好切口，关键看执行可靠性。",
-        "image": "",
-        "score": 98
-      },
-      {
-        "category": "人工智能",
-        "tag": "英伟达",
-        "title": "英伟达取代安然进入标普500",
-        "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-        "summary": "TechCrunch指出，英伟达在标普500中的席位正是安然当年被剔除后留下的，两家公司因此形成历史交集。",
-        "comment": "历史巧合背后，是AI巨头与丑闻旧案的对照。",
-        "image": "",
-        "score": 97
-      },
-      {
-        "category": "游戏影视",
-        "tag": "BAFTA游戏奖",
-        "title": "BAFTA 2027游戏奖长名单公布：GTA 6等60款游戏入围",
-        "link": "https://www.ign.com/articles/gta-6-resident-evil-requiem-and-mixtape-among-60-games-on-2027-bafta-games-awards-longlist",
-        "summary": "BAFTA公布2027游戏奖长名单，共60款游戏入围，GTA 6、生化危机：安魂曲与Mixtape进入最佳游戏奖10强候选。",
-        "comment": "长名单先声夺人，GTA 6领跑但奖项归属仍存悬念。",
-        "image": "https://assets-prd.ignimgs.com/2024/03/21/blogroll-bafta-1711038379232.jpg",
-        "score": 94
-      },
-      {
-        "category": "游戏影视",
-        "tag": "乔丹·皮尔",
-        "title": "乔丹·皮尔新片历经多年延期终将开拍",
-        "link": "https://www.ign.com/articles/jordan-peeles-next-movie-is-finally-preparing-to-enter-production-after-years-of-delays",
-        "summary": "据最新报道，乔丹·皮尔执导的下一部电影在经历多年延期后，终于准备进入拍摄阶段。",
-        "comment": "多年延期后重启，关键看能否延续其类型片口碑。",
-        "image": "https://assets-prd.ignimgs.com/2026/12/08/jordan-peele-1796771055556.jpg",
-        "score": 93
-      },
-      {
-        "category": "游戏影视",
-        "tag": "MacBook Air",
-        "title": "2026款M5芯片MacBook Air假日降至千美元以下",
-        "link": "https://www.ign.com/articles/macbook-air-deal-december-2026",
-        "summary": "IGN报道，搭载苹果M5芯片的2026款MacBook Air假日促销价跌破1000美元，被称为最适合多数人的MacBook。",
-        "comment": "M5下放Air，千元内价格或加速轻薄本换机。",
-        "image": "https://assets-prd.ignimgs.com/2026/12/08/applemacbookairm52-1796765136136.jpg",
-        "score": 93
-      },
-      {
-        "category": "游戏影视",
-        "tag": "VR游戏",
-        "title": "Camouflaj脱离Meta恢复独立，曾开发蝙蝠侠与钢铁侠VR",
-        "link": "https://www.ign.com/articles/batman-arkham-shadow-iron-man-vr-developer-camouflaj-returns-after-splitting-from-meta",
-        "summary": "曾开发《蝙蝠侠：阿卡姆之影》和《钢铁侠VR》的Camouflaj宣布脱离Meta，重新成为独立工作室并恢复运营。",
-        "comment": "Meta收缩VR自研，优质团队重获独立或迎新机会。",
-        "image": "https://assets-prd.ignimgs.com/2024/06/03/keyart1-no-logo-1920x1080-jpg-1717453628820.jpg",
-        "score": 93
-      },
-      {
-        "category": "游戏影视",
-        "tag": "弗兰克·米勒",
-        "title": "重塑蝙蝠侠与夜魔侠的漫画传奇弗兰克·米勒去世",
-        "link": "https://www.gamespot.com/articles/frank-miller-the-comic-book-legend-who-redefined-batman-and-daredevil-has-died/",
-        "summary": "传奇漫画艺术家弗兰克·米勒去世，享年69岁。其弟史蒂夫·米勒向《Variety》确认了死讯。米勒曾以《黑暗骑士归来》等作品重塑蝙蝠侠与夜魔侠形象。",
-        "comment": "漫画界失去一位定义时代的创作者。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/frank-miller.jpg?w=300",
-        "score": 93
-      },
-      {
-        "category": "游戏影视",
-        "tag": "乐高",
-        "title": "乐高设计师自制《指环王》降临历含24个迷你拼搭",
-        "link": "https://www.ign.com/articles/fan-made-lego-lord-of-the-rings-advent-calendar-jonas-kramm-exclusive-interview",
-        "summary": "《指环王》从未推出官方乐高降临历，设计师Jonas Kramm自行打造了一套含24个迷你拼搭的自制版本，IGN对其进行了专访。",
-        "comment": "粉丝创意填补官方空白，自制降临历颇具收藏趣味。",
-        "image": "https://assets-prd.ignimgs.com/2026/12/08/lotradventcalendar-1796771728244.png",
-        "score": 92
-      },
-      {
-        "category": "游戏影视",
-        "tag": "Apple Watch",
-        "title": "2026款Apple Watch Series 12假日季降价100美元",
-        "link": "https://www.ign.com/articles/apple-watch-series-12-deal-december-2026",
-        "summary": "IGN报道，最新一代2026款Apple Watch Series 12在假日季优惠100美元，且仍可在圣诞节前送达。",
-        "comment": "节日促销叠加新品，对果粉是入手窗口。",
-        "image": "https://assets-prd.ignimgs.com/2026/12/08/applewatch112-1796766141671.jpg",
-        "score": 92
-      },
-      {
-        "category": "游戏影视",
-        "tag": "万智牌",
-        "title": "《星球大战》将成《万智牌》下一个Universes Beyond扩展",
-        "link": "https://www.gamespot.com/articles/star-wars-is-magic-the-gatherings-next-universes-beyond-expansion/",
-        "summary": "《万智牌》一年内推出七个新扩展后，玩家目光转向2027年。六项计划扩展中四项已公布，下一项为《星球大战》Universes Beyond扩展。",
-        "comment": "IP联动继续扩张，星战能否带来新玩家值得观察。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/mtg-star-wars.jpg?w=300",
-        "score": 92
-      },
-      {
-        "category": "游戏影视",
-        "tag": "索尼",
-        "title": "索尼全数字化PlayStation未来似已不可逆转",
-        "link": "https://www.gamespot.com/articles/sonys-all-digital-playstation-future-appears-irreversible-now-report/",
-        "summary": "据报道，索尼计划2028年1月停止PlayStation游戏实体光盘生产，并有新消息确认游戏实体发行的截止日期。",
-        "comment": "实体游戏退场加速，玩家选择权与收藏需求被压缩。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Corncob-TV.jpg?w=300",
-        "score": 92
-      },
-      {
-        "category": "游戏影视",
-        "tag": "云游戏",
-        "title": "三星推出无需主机畅玩GTA 6服务",
-        "link": "https://www.gamespot.com/articles/samsung-now-lets-you-play-gta-6-without-a-console/",
-        "summary": "三星在TGA颁奖前推出云游戏服务，用户无需游戏主机即可畅玩《GTA 6》，降低体验门槛。",
-        "comment": "云游戏借大作引流，但体验取决于网络。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-image-1.jpg?w=300",
-        "score": 92
       },
       {
         "category": "数码科技",
         "tag": "数字人",
         "title": "生数科技Vidu S实时视频模型第三次迭代实测",
         "link": "https://www.ifanr.com/1699618?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "生数科技实时视频模型Vidu S短期内完成第三次迭代，爱范儿首发实测体验数字人交互，与「雷神索尔」数字人聊育儿经。",
+        "summary": "生数科技实时视频模型Vidu S短时间内完成第三次迭代，爱范儿首发实测数字人交互，与「雷神索尔」数字人聊育儿经，体验其「活人感」。",
         "comment": "数字人迭代提速，交互真实感成竞争焦点。",
         "image": "",
         "score": 91
@@ -327,180 +57,30 @@
         "tag": "AI视频",
         "title": "LibTV首发HappyWan视频模型：45秒一镜到底",
         "link": "https://www.ifanr.com/1699511?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "爱范儿报道，LibTV再度首发视频模型HappyWan，支持45秒一镜到底生成，主打让创意快速落地，切入AI视频生成赛道。",
-        "comment": "45秒一镜到底若属实，AI视频生成时长门槛再被推高。",
-        "image": "",
-        "score": 91
-      },
-      {
-        "category": "数码科技",
-        "tag": "AI视频",
-        "title": "实测阿里HappyWan：AI视频创作体验",
-        "link": "https://www.ifanr.com/1699339?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "爱范儿实测阿里HappyWan视频模型，认为好的AI视频工具应降低创作门槛，让拍大片回归快乐体验。",
-        "comment": "AI视频竞争从拼参数转向拼创作体验。",
-        "image": "",
-        "score": 91
-      },
-      {
-        "category": "数码科技",
-        "tag": "特斯拉",
-        "title": "特斯拉与SpaceX终止合并谈判，卢伟冰称手机将继续涨价",
-        "link": "https://www.ifanr.com/1699340?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "蓝色起源首轮外部融资超100亿美元，亚马逊、英伟达和OpenAI参投；特斯拉上海超级工厂第500万辆整车下线；乘联分会建议设C7驾照。",
-        "comment": "科技巨头资本与产能竞赛加速，手机涨价压力传导至消费端。",
+        "summary": "LibTV再度首发视频模型HappyWan，支持45秒一镜到底生成，主打让创意快速落地，切入AI视频生成赛道。",
+        "comment": "一镜到底时长是卖点，但生成质量与稳定性才是决胜关键。",
         "image": "",
         "score": 91
       },
       {
         "category": "游戏影视",
-        "tag": "游戏改编",
-        "title": "《午夜以南》将改编电视剧，奥巴马夫妇参与制作",
-        "link": "https://www.gamespot.com/articles/south-of-midnight-tv-show-announced-obamas-producing-via-higher-ground/",
-        "summary": "Compulsion Games宣布其动作冒险游戏《午夜以南》达成跨媒体协议，将推出电视剧版，加拿大工作室与奥巴马夫妇的Higher Ground公司合作制作。",
-        "comment": "游戏口碑不错，奥巴马夫妇入局让改编更受关注。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/South.jpg?w=300",
-        "score": 91
-      },
-      {
-        "category": "游戏影视",
-        "tag": "Warframe",
-        "title": "Warframe总监谈长线运营如何避免翻车",
-        "link": "https://www.gamespot.com/articles/warframes-rebb-ford-talks-surviving-live-service-challenges-without-turning-into-a-piece-of-shit/",
-        "summary": "GameSpot专访Warframe创意总监Rebb Ford，探讨长线服务游戏如何避免因过度加班、路线图过于乐观和失去社区信任而走向失败。",
-        "comment": "长线运营的难点不在上线，而在持续兑现承诺。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/warframenew-Large.jpeg?w=300",
-        "score": 91
-      },
-      {
-        "category": "游戏影视",
-        "tag": "辐射",
-        "title": "《辐射》真人竞技秀首曝预告 30人争夺百万美元",
-        "link": "https://www.gamespot.com/articles/first-trailer-for-fallout-reality-show-has-30-people-competing-to-win-1-million/",
-        "summary": "Prime Video发布《辐射避难所：实验》首支预告，30名参赛者在末日主题挑战中竞争，争夺100万美元奖金。",
-        "comment": "游戏IP综艺化，噱头足但需看执行。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/fallout.png?w=300",
-        "score": 91
-      },
-      {
-        "category": "游戏影视",
-        "tag": "对马岛之魂",
-        "title": "《对马岛之魂》动画首曝预告",
-        "link": "https://www.gamespot.com/articles/ghost-of-tsushima-anime-gets-first-trailer-and-it-looks-gruesome/",
-        "summary": "Crunchyroll发布《对马岛之魂：传说》动画改编首支预告，虽短但画面血腥暴力，风格凌厉。",
-        "comment": "游戏改编动画，预告尺度不小，值得关注。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/gotla-image.jpg?w=300",
-        "score": 91
-      },
-      {
-        "category": "游戏影视",
-        "tag": "CD Projekt Red",
-        "title": "赛博朋克2开发商欲征服全球并避免被收购",
-        "link": "https://www.gamespot.com/articles/cyberpunk-2-studio-aiming-to-conquer-the-world-and-avoid-getting-acquired/",
-        "summary": "CD Projekt Red是波兰最大、全球知名开发商，自然可能成为收购目标。但该工作室表示，其目标是征服全球市场并保持独立，避免被收购。",
-        "comment": "独立野心与资本围猎的博弈，值得关注。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Cyberpunk_eeab80.jpeg?w=300",
+        "tag": "索尼克",
+        "title": "《刺猬索尼克4》首支预告发布",
+        "link": "https://www.gamespot.com/articles/sonic-the-hedgehog-4-trailer/",
+        "summary": "《刺猬索尼克4》首支预告片公布，金属索尼克、艾米·罗斯与蛋头博士登场，剧情或涉及时空穿越。",
+        "comment": "角色阵容升级，时空设定或成系列新看点。",
+        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Sonic-4.jpg?w=300",
         "score": 91
       },
       {
         "category": "数码科技",
         "tag": "影石",
-        "title": "影石推出折叠自拍屏，整合自拍杆补光灯",
+        "title": "影石推出多功能自拍屏，折叠整合自拍杆补光灯",
         "link": "https://www.ifanr.com/1699662?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "影石将自拍屏、自拍杆、补光灯、手机支架和遥控器折叠为一体，不拍照时可当手机支架和磁吸卡包，用一件装备满足全天拍摄需求。",
-        "comment": "一物多用思路务实，关键看折叠体验是否顺手。",
+        "summary": "影石将自拍屏、自拍杆、补光灯、手机支架和遥控器折叠为一体，不拍照时可作手机支架和磁吸卡包，用一件装备满足全天拍摄需求。",
+        "comment": "一物多用思路务实，关键看折叠后的便携与稳定性。",
         "image": "",
         "score": 90
-      },
-      {
-        "category": "数码科技",
-        "tag": "苹果",
-        "title": "苹果拟开无人味门店并增设有温度Apple Store",
-        "link": "https://www.ifanr.com/1699414?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "爱范儿报道苹果计划开设一家缺乏人情味的门店，同时增加更多有人情味的Apple Store，探索门店形态与品牌认知的差异化布局。",
-        "comment": "门店形态分化，是苹果零售策略的再校准。",
-        "image": "",
-        "score": 90
-      },
-      {
-        "category": "游戏影视",
-        "tag": "弗兰克·米勒",
-        "title": "弗兰克·米勒如何让我真正爱上漫画",
-        "link": "https://www.ign.com/articles/frank-miller-made-me-truly-love-comic-books",
-        "summary": "IGN漫画专家杰西·谢丁回顾弗兰克·米勒的经典作品如何点燃他对漫画的终身热爱，从个人经历讲述米勒对漫画创作与读者影响的深远意义。",
-        "comment": "个人化回顾有温度，但更偏情怀而非新闻。",
-        "image": "https://assets-prd.ignimgs.com/2026/12/08/batman-the-dark-knight-returns-1701208449271-1796766705305.jpg",
-        "score": 90
-      },
-      {
-        "category": "游戏影视",
-        "tag": "USB-C线",
-        "title": "6.6英尺直角USB-C线两根仅5美元",
-        "link": "https://www.ign.com/articles/best-right-angle-usb-cable-deals-december-2026",
-        "summary": "IGN推荐一款6.6英尺直角USB-C双线套装，售价5美元，合每根2.5美元，兼容Switch 2、Steam Deck或iPhone 18，适合作为实用礼物。",
-        "comment": "低价实用配件，但iPhone 18表述存疑。",
-        "image": "https://assets-prd.ignimgs.com/2026/12/08/ainopecable-1796763767844.jpg",
-        "score": 90
-      },
-      {
-        "category": "游戏影视",
-        "tag": "巫师4",
-        "title": "《巫师4》开发商：用AI提效而非替代创意",
-        "link": "https://www.gamespot.com/articles/witcher-4-dev-is-embracing-ai-for-efficiency-not-creativity-studio-claims/",
-        "summary": "CD Projekt Red确认正开发新AI工具，用于提升效率而非生成资产或美术，CFO强调AI不介入创意环节。",
-        "comment": "AI定位为效率工具，创意边界仍是行业焦点。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/witcher4-Large.jpeg?w=300",
-        "score": 90
-      },
-      {
-        "category": "数码科技",
-        "tag": "吉利",
-        "title": "14.77万元起，吉利星越L PLUS上市",
-        "link": "https://www.ifanr.com/1699431?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "吉利星越L PLUS正式上市，起售价14.77万元，主打蓝牌燃油车配置升级，在新能源车竞争加剧的背景下继续强化性价比。",
-        "comment": "蓝牌车靠堆配置突围，说明燃油车市场压力不小。",
-        "image": "",
-        "score": 89
-      },
-      {
-        "category": "游戏影视",
-        "tag": "塞尔达传说",
-        "title": "15年后通关《时之笛》：经典重制体验谈",
-        "link": "https://www.gcores.com/radios/223159",
-        "summary": "机核Jerry分享时隔15年通关《塞尔达传说：时之笛》重制版的经历，回顾这款28年前神作在今日的体验与反复重制的价值。",
-        "comment": "经典重制的意义，在于让新老玩家重新理解神作。",
-        "image": "",
-        "score": 89
-      },
-      {
-        "category": "游戏影视",
-        "tag": "历史随笔",
-        "title": "机核免费试听：历史随笔集《历史中的大与小》前言",
-        "link": "https://www.gcores.com/radios/223033",
-        "summary": "机核上线免费试听音频，为历史随笔集《历史中的大与小》前言。作者分享陪孩子读古文、古人牙疼史、批改蒲松龄作文、探访秦宫大墓等零散文章，内容东拉西扯。",
-        "comment": "散装历史随笔靠趣味切口取胜，试听引流合理。",
-        "image": "",
-        "score": 88
-      },
-      {
-        "category": "时事热点",
-        "tag": "德国选择党",
-        "title": "德国选择党首次在州层面掌权，总理警告转折点",
-        "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-        "summary": "德国选择党候选人乌尔里希·西格蒙德当选萨克森-安哈尔特州领导人，这是该党二战后首次在州层面掌权，德国总理就此发出警告。",
-        "comment": "极右翼在德国州层面破局，政治警戒线正被突破。",
-        "image": "",
-        "score": 88
-      },
-      {
-        "category": "时事热点",
-        "tag": "AI安全",
-        "title": "微软警告：AI安全已进入倒计时",
-        "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-        "summary": "微软总裁布拉德·史密斯表示，世界不应等到发生“真正灾难性”事件后才对AI安全采取行动。",
-        "comment": "AI安全治理不能再拖，先行动比等灾难更明智。",
-        "image": "",
-        "score": 87
       },
       {
         "category": "时事热点",
@@ -511,76 +91,6 @@
         "comment": "芯片出口管制漏洞再成焦点，新加坡中转角色受审视。",
         "image": "",
         "score": 87
-      },
-      {
-        "category": "时事热点",
-        "tag": "弗兰克·米勒",
-        "title": "《蝙蝠侠》《夜魔侠》漫画作者弗兰克·米勒去世，享年69岁",
-        "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-        "summary": "弗兰克·米勒以《罪恶之城》《300》等漫画闻名，家人称其因心血管相关疾病去世，享年69岁。",
-        "comment": "漫画界巨匠陨落，硬派风格影响深远。",
-        "image": "",
-        "score": 86
-      },
-      {
-        "category": "时事热点",
-        "tag": "北约",
-        "title": "爱沙尼亚质疑北约2030年前能否抵御俄罗斯威胁",
-        "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
-        "summary": "爱沙尼亚国防部长质疑北约能否在2030年前做好抵御俄罗斯攻击的准备，反映东翼国家对集体防御时效的担忧。",
-        "comment": "东翼焦虑加剧，北约备战时间表受拷问。",
-        "image": "",
-        "score": 86
-      },
-      {
-        "category": "时事热点",
-        "tag": "朝鲜",
-        "title": "朝鲜要求民众用应用为军舰捐款",
-        "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
-        "summary": "朝鲜据报要求民众通过手机应用为军舰建设捐款。该国1974年正式废除税收制度，但政府仍以募捐名义征收费用。",
-        "comment": "废税不等于无负担，数字募捐暴露财政压力。",
-        "image": "",
-        "score": 86
-      },
-      {
-        "category": "时事热点",
-        "tag": "埃塞俄比亚",
-        "title": "埃塞俄比亚20岁田径新星家中遇害",
-        "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-        "summary": "埃塞俄比亚运动员Frehiwot Gesese被发现死于家中，年仅20岁。她曾在2024年秘鲁世界田联U20锦标赛3000米障碍赛摘铜，因此成名。",
-        "comment": "体坛新星陨落，案件真相待查。",
-        "image": "",
-        "score": 86
-      },
-      {
-        "category": "时事热点",
-        "tag": "叙利亚",
-        "title": "阿萨德下台两年后，叙利亚乐观情绪让位于现实",
-        "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
-        "summary": "叙利亚局势或更稳定安全，但许多民众表示如今生活比阿萨德时期更艰难，乐观情绪转为现实考量。",
-        "comment": "稳定未换来生活改善，叙利亚重建仍任重道远。",
-        "image": "",
-        "score": 86
-      },
-      {
-        "category": "游戏影视",
-        "tag": "超级马里奥",
-        "title": "亚马逊圣诞前促销超级马里奥Hallmark六件套装饰品",
-        "link": "https://www.ign.com/articles/amazon-has-a-six-pack-of-super-mario-hallmark-ornaments-on-sale-before-christmas-2026",
-        "summary": "亚马逊在圣诞节前对超级马里奥主题的Hallmark六件套装饰品进行促销，适合节日装饰或作为礼物。",
-        "comment": "节日周边促销，对马里奥粉丝有吸引力。",
-        "image": "https://assets-prd.ignimgs.com/2026/12/08/81uauy7pn8l-ac-sl1500-1796774256304.jpg",
-        "score": 85
-      },
-      {
-        "category": "时事热点",
-        "tag": "法国大选",
-        "title": "法国右翼人士利斯纳尔搅动总统选情",
-        "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
-        "summary": "戛纳市长利斯纳尔宣布参选法国总统，挑战极右与极左阵营的两名领跑者，选战将在春季展开。",
-        "comment": "中间偏右新面孔能否打破两极格局，值得观察。",
-        "image": "",
-        "score": 85
       }
     ]
   }
