@@ -39,7 +39,8 @@ If `LLM_API_KEY` is not set, the pipeline will still run in fallback mode withou
 
 If you publish this repository as a static site, make sure the site serves:
 
-- `index.html`
+- `index.html`, `news/`, `projects/`, `about/`
+- `assets/`, `content/`
 - `bg-new.png`
 - `music/`
 - `public/data/`

@@ -1,0 +1,44 @@
+name: Build Projects Index
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "content/projects/**"
+      - "scripts/build_projects.py"
+
+concurrency:
+  group: build-projects
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  build-projects:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+
+      - name: Build projects index
+        run: python scripts/build_projects.py
+
+      - name: Commit projects index
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/projects.json
+          if git diff --cached --quiet; then
+            echo "Projects index is up to date."
+            exit 0
+          fi
+          git commit -m "chore: update projects index"
+          git pull --rebase
+          git push
