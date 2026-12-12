@@ -5,10 +5,10 @@
       {
         "category": "人工智能",
         "tag": "OpenAI",
-        "title": "OpenAI承诺最高1亿美元贷款支持旧金山住房项目",
+        "title": "OpenAI承诺最高1亿美元贷款 助力旧金山住房项目",
         "link": "https://openai.com/index/investing-in-san-francisco-housing",
-        "summary": "OpenAI宣布向旧金山住房加速基金提供最高1亿美元贷款，帮助当地停滞的住房项目破土动工。",
-        "comment": "AI巨头出钱救住房，科技资本正深度介入城市治理。",
+        "summary": "OpenAI宣布向住房加速基金提供最高1亿美元贷款，帮助旧金山停滞的住房项目开工，以缓解当地住房短缺。",
+        "comment": "科技巨头出资纾困住房，既是社区投资也是人才争夺的配套。",
         "image": "",
         "score": 100
       },
@@ -17,8 +17,8 @@
         "tag": "OpenAI",
         "title": "OpenAI人权日发布人权捍卫者AI资源",
         "link": "https://openai.com/index/honoring-human-rights-defenders",
-        "summary": "OpenAI在世界人权日发布资源，指导使用AI的人权捍卫者保护账户安全、管理数据并报告问题。",
-        "comment": "实用安全指引，但未触及AI监控风险。",
+        "summary": "人权日当天，OpenAI为人权捍卫者提供AI使用资源，介绍账户安全、数据管理与问题上报方法。",
+        "comment": "姿态积极，但工具性支持多于实质承诺。",
         "image": "",
         "score": 100
       },
@@ -28,17 +28,17 @@
         "title": "OpenAI发布澳大利亚用户隐私补充说明",
         "link": "https://openai.com/policies/au-privacy-information",
         "summary": "OpenAI公布面向澳大利亚用户的隐私补充信息，说明其程序可能使用哪些个人数据来管理账户并个性化服务。",
-        "comment": "合规披露先行，实际数据处理边界仍待细则明确。",
+        "comment": "合规披露细化，AI数据使用透明度再进一步。",
         "image": "",
         "score": 100
       },
       {
         "category": "人工智能",
         "tag": "冷冻电镜",
-        "title": "OpenAI与Ligo发布冷冻电镜AI评测基准",
+        "title": "OpenAI发布冷冻电镜AI基准测试",
         "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-        "summary": "OpenAI与Ligo Biosciences构建CryoAnalysisBench，用100项冷冻电镜任务测试AI，GPT-6.2 Astra在部分较简单分子结构上达到专家水平。",
-        "comment": "AI进入结构生物学评测阶段，但复杂结构仍是硬仗。",
+        "summary": "OpenAI与Ligo Biosciences构建CryoAnalysisBench，用100项冷冻电镜任务测试AI；GPT-6.2 Astra在部分较简单分子结构上达到专家水平。",
+        "comment": "AI进入结构生物学核心环节，但复杂结构仍是试金石。",
         "image": "",
         "score": 100
       },
@@ -47,18 +47,18 @@
         "tag": "英伟达",
         "title": "黄仁勋提出防止英伟达芯片转移计划",
         "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-        "summary": "英伟达CEO黄仁勋本月第三次赴国会作证，提出防止芯片被转移的方案，以回应外界对芯片流向的担忧。",
-        "comment": "芯片管制压力下，英伟达正以合规姿态换取市场空间。",
+        "summary": "英伟达CEO黄仁勋本月第三次在国会作证，提出防止芯片被转移的方案，回应外界对芯片流向的担忧。",
+        "comment": "芯片流向监管趋严，英伟达需平衡合规与市场。",
         "image": "",
         "score": 99
       },
       {
         "category": "人工智能",
         "tag": "谷歌",
-        "title": "谷歌工程师因AI开发鲁莽节奏辞职",
+        "title": "谷歌工程师因AI发展鲁莽辞职",
         "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-        "summary": "在谷歌工作14年的工程师Jeff Klingner公开辞职，抗议公司背离不造AI武器的立场，并批评其AI开发节奏鲁莽。",
-        "comment": "内部异议凸显AI伦理与商业扩张的张力。",
+        "summary": "在谷歌工作14年的工程师Jeff Klingner公开辞职，抗议公司背离不造AI武器的立场，并批评其AI发展节奏鲁莽。",
+        "comment": "内部异议公开化，凸显AI伦理与商业化的深层张力。",
         "image": "",
         "score": 99
       },
@@ -67,160 +67,20 @@
         "tag": "Gemini",
         "title": "Chrome版Gemini可自动应用已保存AI技能",
         "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-        "summary": "Chrome中的Gemini现可自动应用已保存技能，用户还能通过对话创建技能，并在指令旁添加参考文件。",
-        "comment": "浏览器AI从问答走向可复用技能，实用价值提升。",
+        "summary": "Chrome中的Gemini现可自动调用已保存技能，用户还能通过对话创建技能，并在指令中附加参考文件。",
+        "comment": "浏览器AI从问答走向可复用技能，实用性提升。",
         "image": "",
         "score": 99
-      },
-      {
-        "category": "人工智能",
-        "tag": "英伟达",
-        "title": "英伟达收紧开支，Nscale为Anthropic建数据中心停工",
-        "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-        "summary": "英伟达进入紧缩期的影响波及Nscale，该公司表示已暂停为Anthropic建设的数据中心施工，反映AI算力扩张节奏正在调整。",
-        "comment": "算力扩张开始受制于成本，AI基建热潮进入冷静期。",
-        "image": "",
-        "score": 99
-      },
-      {
-        "category": "人工智能",
-        "tag": "AI编程",
-        "title": "Palantir系团队押注AI编程盲区，Conduct估值达13.5亿美元",
-        "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-        "summary": "Conduct完成新一轮融资，估值达13.5亿美元，不到半年增长4.5倍。公司由Palantir前员工创办，专注企业软件现代化，瞄准AI编程工具未覆盖的场景。",
-        "comment": "资本押注AI编程工具的能力缺口，企业改造仍是硬需求。",
-        "image": "",
-        "score": 99
-      },
-      {
-        "category": "人工智能",
-        "tag": "AI助手",
-        "title": "Instinct AI助手接入谷歌Messages，支持RCS",
-        "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-        "summary": "Instinct与谷歌合作，将其AI助手接入Google Messages，用户通过RCS即可直接交互，无需下载新应用。",
-        "comment": "借RCS免装应用触达用户，是AI助手分发的务实一步。",
-        "image": "",
-        "score": 98
-      },
-      {
-        "category": "人工智能",
-        "tag": "Muse",
-        "title": "Muse 新增 Adobe、HubSpot 等企业平台集成",
-        "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-        "summary": "Muse 此前已支持 Shopify、Slack 等数十款商业应用，现又接入 Adobe、Airtable、Gusto、Hootsuite、HubSpot、Xero 和 Zendesk。",
-        "comment": "集成扩容提升企业协作价值，但需看实际使用深度。",
-        "image": "",
-        "score": 97
-      },
-      {
-        "category": "人工智能",
-        "tag": "AI邮箱",
-        "title": "Sunflower获420万美元种子轮，用AI打造更平静的邮箱",
-        "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-        "summary": "Sunflower获420万美元种子轮融资，利用AI个性化收件箱、减少杂乱，并帮助用户以自身语气回复邮件。",
-        "comment": "邮箱减负方向实用，但个性化效果仍需验证。",
-        "image": "",
-        "score": 97
       },
       {
         "category": "数码科技",
         "tag": "小米18",
-        "title": "小米18标准版5499元起，双2亿影像下放",
+        "title": "小米18标准版发布：5499元起，双2亿影像下放",
         "link": "https://www.ifanr.com/1700258?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "小米18标准版起售价5499元，配备双2亿像素影像系统，电池容量超过Pro版本，主打标准版Pro定位。",
-        "comment": "影像和续航下放，标准版竞争力明显增强。",
+        "summary": "小米18标准版售价5499元起，配备双2亿像素影像系统，电池容量超过Pro版本，定位“标准版Pro”。",
+        "comment": "影像下放、电池反超，标准版性价比突出。",
         "image": "",
         "score": 91
-      },
-      {
-        "category": "数码科技",
-        "tag": "奔驰",
-        "title": "奔驰推纯电AMG C 53，3.2秒破百，起售价8万欧元",
-        "link": "https://www.ifanr.com/1700223?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "奔驰发布纯电AMG C 53，零百加速3.2秒，起售价8万欧元，外观与驾驶感受引发“不像AMG却又很AMG”的讨论。",
-        "comment": "电动化让AMG性能更强，但品牌味道正被重新定义。",
-        "image": "",
-        "score": 91
-      },
-      {
-        "category": "数码科技",
-        "tag": "AI硬件",
-        "title": "前iOS灵魂设计师为AI重新发明手机",
-        "link": "https://www.ifanr.com/1700177?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "前苹果iOS设计负责人正探索面向AI时代的新型手机形态，以恒星与行星作比喻，暗示先构建核心AI能力再扩展生态。",
-        "comment": "AI硬件叙事升温，关键看能否落地。",
-        "image": "",
-        "score": 91
-      },
-      {
-        "category": "数码科技",
-        "tag": "Mac",
-        "title": "买Mac从交苹果税转向避AI税",
-        "link": "https://www.ifanr.com/1699994?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "文章指出，Mac的吸引力正从算力够用转向能本地运行端侧模型，端侧AI与前沿模型的差距正在缩小，购买决策逻辑随之改变。",
-        "comment": "端侧AI成换机新理由，苹果生态优势或被重估。",
-        "image": "",
-        "score": 91
-      },
-      {
-        "category": "数码科技",
-        "tag": "英伟达",
-        "title": "替黄仁勋代班11天获2000万美元股票奖励",
-        "link": "https://www.ifanr.com/1700309?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "英伟达一位高管代行黄仁勋职责11天，获得价值2000万美元股票奖励，引发外界对公司治理与创始人依赖的讨论。",
-        "comment": "天价代班费背后，是英伟达治理机制的隐忧。",
-        "image": "",
-        "score": 91
-      },
-      {
-        "category": "数码科技",
-        "tag": "Kindle",
-        "title": "近20岁的Kindle越卖越贵，年轻人为何更愿买单",
-        "link": "https://www.ifanr.com/1700155?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "Kindle迎来近20年节点，价格持续走高，但年轻用户购买意愿反而增强，文章从选择与使用技术的角度解释这一消费趋势。",
-        "comment": "贵价Kindle热销，说明专注阅读正成为稀缺品味。",
-        "image": "",
-        "score": 89
-      },
-      {
-        "category": "时事热点",
-        "tag": "时事热点",
-        "title": "中国网民呼吁名人谴责纽约厨师遇害事件",
-        "link": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
-        "summary": "中国社交媒体用户要求名人就梁杰才遇害发声，否则可能面临中国市场抵制。",
-        "comment": "舆论施压名人表态，折射公众情绪与市场逻辑交织。",
-        "image": "",
-        "score": 86
-      },
-      {
-        "category": "时事热点",
-        "tag": "AI版权",
-        "title": "AI企业促澳修改版权法 艺术家强烈反对",
-        "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-        "summary": "AI公司推动澳大利亚修改版权法，艺术家担忧这会削弱版权保护，使该国成为版权保护的“弃儿”。",
-        "comment": "版权规则若向AI倾斜，创作者权益恐被系统性稀释。",
-        "image": "",
-        "score": 86
-      },
-      {
-        "category": "时事热点",
-        "tag": "戴安娜王妃",
-        "title": "戴安娜王妃580万美元“复仇裙”买家揭晓",
-        "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
-        "summary": "戴安娜王妃1994年穿过的标志性“复仇裙”以580万美元售出，买家计划明年夏天在巴黎展览中展出。",
-        "comment": "名人遗物高价成交，展览变现意图明显。",
-        "image": "",
-        "score": 84
-      },
-      {
-        "category": "时事热点",
-        "tag": "电视恶搞",
-        "title": "丹麦男子成真人秀恶搞对象 称感到愤怒与难堪",
-        "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
-        "summary": "丹麦喜剧演员Rasmus Wallbridge被谎称拍摄纪录片，实为精心设计的电视恶搞，当事人表示愤怒且难堪。",
-        "comment": "以欺骗取乐，娱乐伦理边界值得追问。",
-        "image": "",
-        "score": 84
       }
     ]
   }
