@@ -4,70 +4,10 @@
     "articles": [
       {
         "category": "人工智能",
-        "tag": "人工智能",
-        "title": "AI扫描百万论文，揪出500篇数据造假，Nature也中招",
-        "link": "https://www.jiqizhixin.com/articles/2026-12-12-11",
-        "summary": "研究团队用AI批量筛查百万篇论文，发现约500篇存在数据随机生成等造假问题，其中涉及Nature等顶级期刊，引发学术诚信担忧。",
-        "comment": "AI查假论文效率惊人，学术诚信防线需前移。",
-        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/53629e62-ae9d-47d6-a89b-43e21dd4e2ef/0(2).jpeg?imageView2/1/w/390/h/282",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
-        "tag": "大模型",
-        "title": "00后学生团队自研大模型亮相",
-        "link": "https://www.jiqizhixin.com/articles/2026-12-12-10",
-        "summary": "一支00后学生团队携自研大模型登上行业舞台，展现高校AI人才从学习走向实战的路径，为AI人才培育提供可参考的先锋样本。",
-        "comment": "学生团队自研大模型，人才培育比模型本身更值得关注。",
-        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/3651cf7c-9e26-4797-ac87-77c13c6a4073/0(2).jpeg?imageView2/1/w/390/h/282",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
-        "tag": "ATEC",
-        "title": "ATEC2026真机决赛在香港启动",
-        "link": "https://www.jiqizhixin.com/articles/2026-12-12-8",
-        "summary": "ATEC2026真机决赛在香港开幕，蚂蚁集团董事长井贤栋出席并致辞，赛事聚焦人工智能真机应用。",
-        "comment": "真机决赛落地香港，凸显具身智能竞赛升温。",
-        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/f15790b4-4f01-42ed-811d-1a02fee548c0/%E5%9B%BE%E7%89%877(2).png?imageView2/1/w/390/h/282",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
-        "tag": "开源模型",
-        "title": "不建图谱不用向量库，9B开源模型写代码读懂一周长视频",
-        "link": "https://www.jiqizhixin.com/articles/2026-12-12-7",
-        "summary": "机器之心报道，一款9B开源模型无需构建知识图谱或向量库，通过写代码方式处理长视频，可理解长达一周的视频内容。",
-        "comment": "绕开图谱与向量库，长视频理解有了更轻量的开源路径。",
-        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/15cac22d-7032-4409-a4d9-afe39b095cbe/0(2).jpeg?imageView2/1/w/390/h/282",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
-        "tag": "世界模型",
-        "title": "中国团队获SIGGRAPH Asia大奖，公开单卡实时世界模型",
-        "link": "https://www.jiqizhixin.com/articles/2026-12-12-6",
-        "summary": "中国团队凭单卡实时世界模型获SIGGRAPH Asia大奖，并首次公开其底层技术细节，直接对标Runway。",
-        "comment": "单卡实时世界模型若属实，将显著降低视频生成门槛。",
-        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/67293ed7-c879-4064-bc4b-da7f9bf25ce9/0(2).jpeg?imageView2/1/w/390/h/282",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
-        "tag": "具身智能",
-        "title": "北大DAGroup提出具身新范式，速度与成功率双超GPT-6 Astra",
-        "link": "https://www.jiqizhixin.com/articles/2026-12-12-5",
-        "summary": "北大DAGroup提出具身智能新范式，在速度与成功率两项指标上均超过GPT-6 Astra，展示出不同于大模型路线的技术思路。",
-        "comment": "具身智能开始绕开大模型堆算力的老路，值得关注。",
-        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/30ab4743-e6b9-46a9-95ba-e59769ec3431/0(2).jpeg?imageView2/1/w/390/h/282",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
         "tag": "AI安全",
         "title": "前OpenAI与Anthropic安全人士推动立法约束老东家",
         "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-        "summary": "前OpenAI与Anthropic安全员工转向立法者，主张放缓前沿AI开发，称实验室内部竞争压力削弱了安全约束。",
+        "summary": "前OpenAI和Anthropic安全员工转向立法者，推动放缓前沿AI开发，称实验室内部竞争压力削弱了安全承诺。",
         "comment": "安全人出走再借监管反制，暴露前沿AI治理内压失效。",
         "image": "",
         "score": 100
@@ -75,10 +15,10 @@
       {
         "category": "人工智能",
         "tag": "OpenAI",
-        "title": "OpenAI据报11月营收大幅未达目标",
+        "title": "OpenAI据报11月营收大幅不及预期",
         "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-        "summary": "TechCrunch报道，OpenAI据称11月大部分营收目标未达成，显示其商业化增长承压。",
-        "comment": "营收失速将放大OpenAI高估值与烧钱模式的矛盾。",
+        "summary": "TechCrunch报道称，OpenAI在11月未能达成大部分营收目标，增长明显放缓，引发外界对其商业化能力的关注。",
+        "comment": "营收失速或动摇OpenAI高估值叙事。",
         "image": "",
         "score": 100
       },
@@ -87,7 +27,7 @@
         "tag": "谷歌",
         "title": "谷歌或暂停与数据标注初创公司Mercor合作",
         "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-        "summary": "TechCrunch报道称，谷歌可能已暂停与数据标注初创公司Mercor的合作，此事据称与针对Mercor中国业务的指控无关。",
+        "summary": "TechCrunch报道，谷歌可能已暂停与数据标注初创公司Mercor的合作，此事据称与针对Mercor中国业务的指控无关。",
         "comment": "数据标注供应链的合规风险正被大厂重新审视。",
         "image": "",
         "score": 98
@@ -97,49 +37,19 @@
         "tag": "配送机器人",
         "title": "Zoox联合创始人推出可变形态配送机器人",
         "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-        "summary": "Tim Kentley-Klay联合创办的Hyprlabs推出可变形态配送机器人，并称其商业模式将免除客户配送费。",
-        "comment": "形态创新能否真正压低配送成本，仍需验证。",
+        "summary": "Zoox联合创始人Tim Kentley-Klay的新公司Hyprlabs推出可变形态配送机器人，并承诺采用免除客户配送费的商业模式。",
+        "comment": "形态创新能否支撑免配送费模式，仍需验证。",
         "image": "",
         "score": 98
       },
       {
         "category": "游戏影视",
-        "tag": "哈利·波特",
-        "title": "HBO《哈利·波特》剧集扩展原著视角",
-        "link": "https://www.ign.com/articles/harry-potter-hbo-series-dumbledore-detective-storyline",
-        "summary": "HBO《哈利·波特》剧集主创解释如何突破哈利视角，新增邓布利多侦探线，并深化德思礼一家与德拉科的角色塑造。",
-        "comment": "扩展视角是改编关键，成败看是否忠于原著精神。",
-        "image": "https://assets-prd.ignimgs.com/2026/12/10/harrypotter-cast-blogroll-1796939419846.jpg",
-        "score": 94
-      },
-      {
-        "category": "游戏影视",
-        "tag": "GTA 6",
-        "title": "IGN：GTA 6与GTA 5截然不同，正因如此更受喜爱",
-        "link": "https://www.ign.com/articles/gta-6-is-nothing-like-gta-5-and-i-love-it-for-that",
-        "summary": "IGN文章指出，GTA 6的整体体验与GTA 5明显不同，这种差异正是其吸引人的原因之一，作者对此表示喜爱。",
-        "comment": "差异化成亮点，GTA 6有望跳出前作框架。",
-        "image": "https://assets-prd.ignimgs.com/2026/12/12/gta6-is-nothing-like-gta5-blogroll-1797067632553.jpg",
-        "score": 94
-      },
-      {
-        "category": "游戏影视",
         "tag": "AI编剧",
-        "title": "乔·卡纳汉称借助AI仅用3.5周写出《绝地战警5》剧本",
+        "title": "乔·卡纳汉称借助AI三周半写出《绝地战警5》剧本",
         "link": "https://www.ign.com/articles/joe-carnahan-says-he-wrote-a-version-of-bad-boys-5-in-just-35-weeks-thanks-to-ai",
         "summary": "《绝地战警：疾速追击》编剧乔·卡纳汉表示，他仅用三周半就写出了一版《绝地战警5》剧本，并把AI当作“研究助手”辅助创作。",
-        "comment": "AI进编剧流程已非设想，效率与原创性争议并存。",
+        "comment": "AI进编剧流程已非噱头，效率与原创性争议并存。",
         "image": "https://assets-prd.ignimgs.com/2023/01/31/bad-boys-for-life-review-blogroll-1579118195182-1675194632280.jpg",
-        "score": 93
-      },
-      {
-        "category": "游戏影视",
-        "tag": "漫威",
-        "title": "漫威《复仇者联盟：末日》预告采用MF DOOM歌曲引热议",
-        "link": "https://www.ign.com/articles/avengers-doomsday-fans-stunned-after-marvel-actually-uses-mf-doom-song-in-official-teaser",
-        "summary": "漫威发布《复仇者联盟：末日》新预告，选用MF DOOM歌曲作配乐，粉丝对官方这一选曲感到震惊并热议。",
-        "comment": "选曲巧妙呼应反派末日博士，营销精准。",
-        "image": "https://assets-prd.ignimgs.com/2026/12/12/avengers-doomsday-mf-doom-1797040852169.png",
         "score": 93
       },
       {
@@ -147,18 +57,8 @@
         "tag": "AI",
         "title": "早报：GPT-6.3 Astra发布，额度翻三倍",
         "link": "https://www.ifanr.com/1700690?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "GPT-6.3 Astra发布且额度翻三倍；《影之刃零》获TGA最佳动作游戏；OpenAI在上海设子公司；另有iPhone分期逾期限制使用、Google工程师因AI安全离职、任天堂公布Switch 2限定版。",
+        "summary": "GPT-6.3 Astra发布且额度翻三倍；《影之刃零》获TGA最佳动作游戏；OpenAI在上海设子公司；iPhone分期逾期或被限制使用；Google工程师因AI安全担忧离职。",
         "comment": "AI竞赛与硬件生态同步加速，安全争议仍是隐忧。",
-        "image": "",
-        "score": 92
-      },
-      {
-        "category": "游戏影视",
-        "tag": "TGA",
-        "title": "TGA奖项揭晓：《GTA6》独揽7项大奖",
-        "link": "https://www.gcores.com/radios/223158",
-        "summary": "TGA公布奖项结果，《GTA6》独揽包括年度游戏在内的7项大奖，《影之刃零》获最佳动作游戏，典礼还公布多款新作。",
-        "comment": "TGA奖项与预告齐发，游戏行业热度不减。",
         "image": "",
         "score": 92
       },
@@ -167,69 +67,19 @@
         "tag": "卡梅隆",
         "title": "卡梅隆否认与迪士尼不和，回应Skydance交易传闻",
         "link": "https://www.ign.com/articles/james-cameron-fires-back-against-claims-he-has-bad-blood-with-disney-following-skydance-deal",
-        "summary": "詹姆斯·卡梅隆否认在签约Skydance后与迪士尼存在不和，公开反驳相关传闻，强调双方关系正常。",
-        "comment": "传闻虽被否认，但顶级导演与片厂的博弈仍值得关注。",
+        "summary": "詹姆斯·卡梅隆否认与迪士尼存在不和，此前他宣布与Skydance达成新协议，引发外界对其与迪士尼关系的猜测。",
+        "comment": "卡梅隆亲自辟谣，但新协议仍暴露好莱坞权力格局变动。",
         "image": "https://assets-prd.ignimgs.com/2026/12/12/james-cameron-disney-1797110181235.png",
         "score": 92
       },
       {
         "category": "游戏影视",
-        "tag": "阿尔·梁",
-        "title": "《虎胆龙威》武打影星阿尔·梁去世，享年74岁",
-        "link": "https://www.ign.com/articles/al-leong-martial-arts-movie-star-from-die-hard-and-lethal-weapon-dead-at-74",
-        "summary": "以出演《虎胆龙威》《致命武器》等80年代经典动作片闻名的武打影星阿尔·梁去世，享年74岁。",
-        "comment": "黄金配角谢幕，动作片时代的一抹硬朗记忆随之远去。",
-        "image": "https://assets-prd.ignimgs.com/2026/12/12/al-leong-1797098252241.png",
-        "score": 92
-      },
-      {
-        "category": "游戏影视",
-        "tag": "IGN",
-        "title": "IGN社区奖2026评选启动",
-        "link": "https://www.ign.com/articles/ign-community-awards-2026",
-        "summary": "IGN公布2026年社区奖，由玩家投票选出年度最喜爱的游戏、电影和电视节目。",
-        "comment": "社区投票反映玩家口味，但样本偏向IGN用户。",
-        "image": "https://assets-prd.ignimgs.com/2026/12/12/ign-awards-26-communityawards-blogroll-1797065321427.jpg",
-        "score": 91
-      },
-      {
-        "category": "游戏影视",
-        "tag": "漫威",
-        "title": "查理·考克斯谈漫威可能换角：不担心",
-        "link": "https://www.ign.com/articles/charlie-cox-knows-marvel-could-recast-daredevil-but-says-it-doesnt-worry-me",
-        "summary": "查理·考克斯表示，他知道漫威未来可能更换夜魔侠演员，但别人接演这个角色“并不让我担心”。",
-        "comment": "演员坦然面对角色更替，职业心态成熟。",
-        "image": "https://assets-prd.ignimgs.com/2026/04/28/daredevil-episode-7-thumb-1777406647281.jpg",
-        "score": 90
-      },
-      {
-        "category": "游戏影视",
-        "tag": "丧尸游戏",
-        "title": "丧尸游戏强势回归",
+        "tag": "僵尸游戏",
+        "title": "GameSpot：僵尸游戏热潮回归",
         "link": "https://www.gamespot.com/articles/zombie-games-2027/",
-        "summary": "GameSpot编辑称自己从未对丧尸游戏感到厌倦，并列举《求生之路》类新作及《腐烂国度》《往日不再》等开放世界末日作品，认为该类型正重新升温。",
-        "comment": "丧尸题材回潮，关键在玩法创新而非数量堆砌。",
+        "summary": "GameSpot编辑称僵尸题材游戏正重新升温，并以《求生之路》类合作射击及《腐烂国度》《往日不再》等开放世界末日作品为例。",
+        "comment": "僵尸题材未死，关键在玩法能否翻新。",
         "image": "https://www.gamespot.com/wp-content/uploads/2026/12/ss_1c475ca2365d8feb85c8fafe30c22589e94cfbea.1920x1080.jpg?w=300",
-        "score": 90
-      },
-      {
-        "category": "游戏影视",
-        "tag": "星际战甲",
-        "title": "《星际战甲》纪录片：天诺在中国",
-        "link": "https://www.gcores.com/videos/223438",
-        "summary": "机核纪录片采访DE工作室、腾讯国区运营团队及多位中国玩家，从开发理念、长线运营到社区成长与国服挑战，拼出《星际战甲》在中国的完整故事。",
-        "comment": "三方视角还原国服生态，玩家故事是最大看点。",
-        "image": "",
-        "score": 89
-      },
-      {
-        "category": "游戏影视",
-        "tag": "独立游戏",
-        "title": "Behaviour独立游戏厂牌Miss Behaviour亮相WePlay",
-        "link": "https://www.gcores.com/articles/223440",
-        "summary": "Behaviour Interactive旗下独立发行品牌Miss Behaviour在WePlay展会亮相，展示多款即将推出的恐怖游戏，与《黎明杀机》等作品同台参展。",
-        "comment": "大厂设独立厂牌，意在用小团队补足恐怖品类创新。",
-        "image": "",
         "score": 89
       },
       {
@@ -237,78 +87,18 @@
         "tag": "骁龙",
         "title": "骁龙携手中国野生生物影像年赛七年，镜头转向拍摄者",
         "link": "https://www.ifanr.com/1700729?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "骁龙与中国野生生物影像年赛合作七年，今年将镜头对准摄影师，讲述他们追寻虫、花与深海微生物的探索故事。",
-        "comment": "品牌赛事转向幕后人物，让技术叙事多了人情味。",
-        "image": "",
-        "score": 88
-      },
-      {
-        "category": "游戏影视",
-        "tag": "点击式冒险",
-        "title": "《鬼灵精探》定档2027年3月10日",
-        "link": "https://www.gcores.com/articles/223442",
-        "summary": "Daedalic与Three Headed Monkey Studios公布点击式冒险新作《鬼灵精探》发售日期，灵感来自《猴岛小英雄》《疯狂时代》等90年代经典。",
-        "comment": "复古点击式冒险仍有受众，但2027年档期偏远。",
-        "image": "",
-        "score": 88
-      },
-      {
-        "category": "游戏影视",
-        "tag": "Daedalic",
-        "title": "Daedalic展示《德波尼亚求生》与《木木屋》",
-        "link": "https://www.gcores.com/articles/223441",
-        "summary": "Daedalic在Women-Led Games Showcase上展示两款新作：以垃圾星球为舞台的生存冒险游戏《德波尼亚求生》，以及木制拼图解谜游戏《木木屋》。",
-        "comment": "两款风格反差明显，生存冒险与治愈解谜各取所需。",
+        "summary": "骁龙与中国野生生物影像年赛合作第七年，此次将镜头对准影像创作者，讲述他们因好奇而进山入海、持续探索生命的故事。",
+        "comment": "科技品牌赞助影像赛事，落到人的好奇心上，比参数更有说服力。",
         "image": "",
         "score": 88
       },
       {
         "category": "时事热点",
-        "tag": "青年就业",
+        "tag": "就业",
         "title": "中国名校毕业生投500份简历仍难就业",
         "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-        "summary": "BBC报道称，中国经济放缓背景下，一名中国优秀毕业生投出500份求职申请仍未找到工作，折射出学历不再保障体面生活的现实。",
-        "comment": "就业压力正击穿学历光环，青年困境需实质回应。",
-        "image": "",
-        "score": 87
-      },
-      {
-        "category": "游戏影视",
-        "tag": "机核",
-        "title": "机核视频：多人扮演角色片段存档",
-        "link": "https://www.gcores.com/videos/223446",
-        "summary": "机核发布一段多人角色扮演视频，Nad饰瑞稀、蛙蛙饰卢西奥、弧弧饰本人，内容为片段存档。",
-        "comment": "小圈子整活存档，娱乐性大于信息量。",
-        "image": "",
-        "score": 86
-      },
-      {
-        "category": "游戏影视",
-        "tag": "桌游",
-        "title": "《寰宇RPG：迷雾之子》扩展评测",
-        "link": "https://www.ign.com/articles/the-cosmere-rpg-mistborn-expansion-review",
-        "summary": "IGN评测《寰宇RPG》的《迷雾之子》扩展，介绍其规则与内容表现，并给出整体评价。",
-        "comment": "IP改编扩展，粉丝向明显，规则深度待验证。",
-        "image": "https://assets-prd.ignimgs.com/2026/12/11/cosmeremistborn-thumb-1797030050942.jpg",
-        "score": 86
-      },
-      {
-        "category": "时事热点",
-        "tag": "比利时",
-        "title": "比利时首相预算谈判失败后辞职",
-        "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-        "summary": "比利时首相巴特·德韦弗因国家预算谈判数月未果而辞职，政治僵局加剧。",
-        "comment": "预算谈崩致首相下台，比利时政局再陷不确定。",
-        "image": "",
-        "score": 86
-      },
-      {
-        "category": "时事热点",
-        "tag": "加泰罗尼亚",
-        "title": "西班牙加泰罗尼亚前主席流亡返国再吁独立",
-        "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-        "summary": "加泰罗尼亚前主席普伊格德蒙特流亡七年后返西班牙，再次呼吁独立，或面临逮捕。",
-        "comment": "流亡者归来，独立议题再起波澜。",
+        "summary": "BBC报道称，中国经济放缓背景下，一名中国优秀毕业生投出500份求职申请仍未找到工作，折射出学历不再保证好工作的现实。",
+        "comment": "就业压力已冲击高学历群体，结构性矛盾突出。",
         "image": "",
         "score": 86
       },
@@ -317,8 +107,8 @@
         "tag": "游戏优惠",
         "title": "今日游戏优惠：乐高蝙蝠侠与鬼武者等",
         "link": "https://www.ign.com/articles/best-deals-for-december-12-2026",
-        "summary": "IGN汇总12月12日游戏优惠，包括《乐高蝙蝠侠：暗夜骑士遗产》《鬼武者：剑之道》等作品。",
-        "comment": "常规促销汇总，对玩家有实用价值但无独家信息。",
+        "summary": "IGN汇总12月12日游戏优惠，包括《乐高蝙蝠侠：黑暗骑士遗产》《鬼武者：剑之道》等作品，为玩家提供当日折扣信息。",
+        "comment": "常规折扣汇总，实用但无独家信息。",
         "image": "https://assets-prd.ignimgs.com/2026/05/17/lego-batman-legacy-of-the-dark-knight-blogroll-03-1779057404285.jpg",
         "score": 85
       }
