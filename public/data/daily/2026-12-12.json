@@ -4,113 +4,13 @@
     "articles": [
       {
         "category": "人工智能",
-        "tag": "AI安全",
-        "title": "前OpenAI与Anthropic安全人士推动立法约束老东家",
-        "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-        "summary": "前OpenAI和Anthropic安全员工转向立法者，推动放缓前沿AI开发，称实验室内部竞争压力削弱了安全承诺。",
-        "comment": "安全人出走再借监管反制，暴露前沿AI治理内压失效。",
-        "image": "",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
-        "tag": "OpenAI",
-        "title": "OpenAI据报11月营收大幅不及预期",
-        "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-        "summary": "TechCrunch报道称，OpenAI在11月未能达成大部分营收目标，增长明显放缓，引发外界对其商业化能力的关注。",
-        "comment": "营收失速或动摇OpenAI高估值叙事。",
-        "image": "",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
         "tag": "谷歌",
-        "title": "谷歌或暂停与数据标注初创公司Mercor合作",
+        "title": "谷歌或已暂停与数据标注初创公司Mercor的合作",
         "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-        "summary": "TechCrunch报道，谷歌可能已暂停与数据标注初创公司Mercor的合作，此事据称与针对Mercor中国业务的指控无关。",
-        "comment": "数据标注供应链的合规风险正被大厂重新审视。",
+        "summary": "TechCrunch报道称，谷歌可能已暂停与数据标注初创公司Mercor的合作。报道称此事与针对Mercor在华业务的指控并无直接关联。",
+        "comment": "数据标注供应链的合规风险正在影响大厂合作决策。",
         "image": "",
-        "score": 98
-      },
-      {
-        "category": "人工智能",
-        "tag": "配送机器人",
-        "title": "Zoox联合创始人推出可变形态配送机器人",
-        "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-        "summary": "Zoox联合创始人Tim Kentley-Klay的新公司Hyprlabs推出可变形态配送机器人，并承诺采用免除客户配送费的商业模式。",
-        "comment": "形态创新能否支撑免配送费模式，仍需验证。",
-        "image": "",
-        "score": 98
-      },
-      {
-        "category": "游戏影视",
-        "tag": "AI编剧",
-        "title": "乔·卡纳汉称借助AI三周半写出《绝地战警5》剧本",
-        "link": "https://www.ign.com/articles/joe-carnahan-says-he-wrote-a-version-of-bad-boys-5-in-just-35-weeks-thanks-to-ai",
-        "summary": "《绝地战警：疾速追击》编剧乔·卡纳汉表示，他仅用三周半就写出了一版《绝地战警5》剧本，并把AI当作“研究助手”辅助创作。",
-        "comment": "AI进编剧流程已非噱头，效率与原创性争议并存。",
-        "image": "https://assets-prd.ignimgs.com/2023/01/31/bad-boys-for-life-review-blogroll-1579118195182-1675194632280.jpg",
-        "score": 93
-      },
-      {
-        "category": "数码科技",
-        "tag": "AI",
-        "title": "早报：GPT-6.3 Astra发布，额度翻三倍",
-        "link": "https://www.ifanr.com/1700690?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "GPT-6.3 Astra发布且额度翻三倍；《影之刃零》获TGA最佳动作游戏；OpenAI在上海设子公司；iPhone分期逾期或被限制使用；Google工程师因AI安全担忧离职。",
-        "comment": "AI竞赛与硬件生态同步加速，安全争议仍是隐忧。",
-        "image": "",
-        "score": 92
-      },
-      {
-        "category": "游戏影视",
-        "tag": "卡梅隆",
-        "title": "卡梅隆否认与迪士尼不和，回应Skydance交易传闻",
-        "link": "https://www.ign.com/articles/james-cameron-fires-back-against-claims-he-has-bad-blood-with-disney-following-skydance-deal",
-        "summary": "詹姆斯·卡梅隆否认与迪士尼存在不和，此前他宣布与Skydance达成新协议，引发外界对其与迪士尼关系的猜测。",
-        "comment": "卡梅隆亲自辟谣，但新协议仍暴露好莱坞权力格局变动。",
-        "image": "https://assets-prd.ignimgs.com/2026/12/12/james-cameron-disney-1797110181235.png",
-        "score": 92
-      },
-      {
-        "category": "游戏影视",
-        "tag": "僵尸游戏",
-        "title": "GameSpot：僵尸游戏热潮回归",
-        "link": "https://www.gamespot.com/articles/zombie-games-2027/",
-        "summary": "GameSpot编辑称僵尸题材游戏正重新升温，并以《求生之路》类合作射击及《腐烂国度》《往日不再》等开放世界末日作品为例。",
-        "comment": "僵尸题材未死，关键在玩法能否翻新。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/ss_1c475ca2365d8feb85c8fafe30c22589e94cfbea.1920x1080.jpg?w=300",
-        "score": 89
-      },
-      {
-        "category": "数码科技",
-        "tag": "骁龙",
-        "title": "骁龙携手中国野生生物影像年赛七年，镜头转向拍摄者",
-        "link": "https://www.ifanr.com/1700729?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "骁龙与中国野生生物影像年赛合作第七年，此次将镜头对准影像创作者，讲述他们因好奇而进山入海、持续探索生命的故事。",
-        "comment": "科技品牌赞助影像赛事，落到人的好奇心上，比参数更有说服力。",
-        "image": "",
-        "score": 88
-      },
-      {
-        "category": "时事热点",
-        "tag": "就业",
-        "title": "中国名校毕业生投500份简历仍难就业",
-        "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-        "summary": "BBC报道称，中国经济放缓背景下，一名中国优秀毕业生投出500份求职申请仍未找到工作，折射出学历不再保证好工作的现实。",
-        "comment": "就业压力已冲击高学历群体，结构性矛盾突出。",
-        "image": "",
-        "score": 86
-      },
-      {
-        "category": "游戏影视",
-        "tag": "游戏优惠",
-        "title": "今日游戏优惠：乐高蝙蝠侠与鬼武者等",
-        "link": "https://www.ign.com/articles/best-deals-for-december-12-2026",
-        "summary": "IGN汇总12月12日游戏优惠，包括《乐高蝙蝠侠：黑暗骑士遗产》《鬼武者：剑之道》等作品，为玩家提供当日折扣信息。",
-        "comment": "常规折扣汇总，实用但无独家信息。",
-        "image": "https://assets-prd.ignimgs.com/2026/05/17/lego-batman-legacy-of-the-dark-knight-blogroll-03-1779057404285.jpg",
-        "score": 85
+        "score": 97
       }
     ]
   }

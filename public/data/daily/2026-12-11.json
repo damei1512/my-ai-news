@@ -4,21 +4,11 @@
     "articles": [
       {
         "category": "人工智能",
-        "tag": "数据中心",
-        "title": "受SpaceX启发的热泵初创公司融资3.2亿美元，用于数据中心冷却",
-        "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-        "summary": "Karman称其HPU可搬运10兆瓦热量，替代五台传统冷水机组，同时耗电降低10%。",
-        "comment": "AI算力扩张把散热变成硬需求，资本正押注更高效的冷却方案。",
-        "image": "",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
         "tag": "OpenAI",
         "title": "OpenAI发布GPT-6.3 Astra旗舰模型",
         "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-        "summary": "OpenAI推出新旗舰模型GPT-6.3 Astra，官方称其面向最困难的工作任务，但未披露具体能力指标与开放范围。",
-        "comment": "旗舰迭代节奏加快，实际能力仍待基准验证。",
+        "summary": "OpenAI推出新旗舰模型GPT-6.3 Astra，定位面向最复杂、最困难的工作任务，官方称其为迄今最强模型。",
+        "comment": "旗舰迭代节奏加快，实际能力提升仍待第三方评测验证。",
         "image": "",
         "score": 100
       },
@@ -27,160 +17,10 @@
         "tag": "AI安全",
         "title": "Mozilla用GPT-6 Cyber三周发现146个Firefox漏洞",
         "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-        "summary": "Mozilla称用GPT-6 Cyber测试约三周发现146个Firefox漏洞，浏览器工程师评估并审查修复后再推送给用户。",
-        "comment": "AI漏洞挖掘进入实战，安全修复流程面临新考验。",
+        "summary": "Mozilla称，借助GPT-6 Cyber测试约三周，发现146个Firefox漏洞；浏览器工程师逐项评估并审核修复，之后才交付用户。",
+        "comment": "AI漏洞挖掘进入实战，但人工审核仍是安全底线。",
         "image": "",
         "score": 100
-      },
-      {
-        "category": "人工智能",
-        "tag": "SpaceX",
-        "title": "SpaceX为数据中心建64英尺高墙以应对噪音投诉",
-        "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-        "summary": "SpaceX的Colossus数据中心因噪音问题面临诉讼，公司计划修建64英尺高墙来阻隔噪音，但能否平息投诉尚不确定。",
-        "comment": "高墙或能隔音，却难隔开社区信任危机。",
-        "image": "",
-        "score": 98
-      },
-      {
-        "category": "数码科技",
-        "tag": "GPT-6.3",
-        "title": "GPT-6.3 Astra深夜发布：审美在线额度大涨",
-        "link": "https://www.ifanr.com/1700660?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "OpenAI深夜推出GPT-6.3 Astra，主打审美能力提升与额度大幅增加，网友热议其表现已接近GPT-7水准。",
-        "comment": "模型竞争转向审美与可用性，实用主义升级。",
-        "image": "",
-        "score": 92
-      },
-      {
-        "category": "游戏影视",
-        "tag": "街头霸王6",
-        "title": "《街头霸王6》新预告：蒂法携《神佑擂台》回归",
-        "link": "https://www.gamespot.com/articles/god-bless-the-ring-tifa-is-bringing-ehrgeiz-back-in-street-fighter-6/",
-        "summary": "卡普空在TGA发布《街头霸王6》新预告，展示《最终幻想7》蒂法·洛克哈特参战，并带回《神佑擂台》元素。",
-        "comment": "跨界联动精准戳中老玩家情怀，但需看实际玩法深度。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Tifa-SF6.jpg?w=300",
-        "score": 92
-      },
-      {
-        "category": "游戏影视",
-        "tag": "Switch 2",
-        "title": "《The Duskbloods》将推Switch 2限定主机",
-        "link": "https://www.gamespot.com/articles/the-duskbloods-is-getting-switch-2-console-and-it-looks-incredible/",
-        "summary": "任天堂公布Switch 2独占游戏《The Duskbloods》发售日，并推出限定版主机，外观设计获好评。",
-        "comment": "限定主机或成Switch 2早期销量催化剂。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/SwitchDuskBloods.png?w=300",
-        "score": 92
-      },
-      {
-        "category": "游戏影视",
-        "tag": "巫师4",
-        "title": "《巫师4》为何让Lady Gaga担任重要角色",
-        "link": "https://www.gamespot.com/articles/why-the-witcher-4-has-lady-gaga-in-a-major-role/",
-        "summary": "TGA颁奖礼揭晓Lady Gaga、崔维斯·费米尔和马修·刘易斯参演《巫师4》，GameSpot解析选角原因。",
-        "comment": "明星跨界选角或成3A游戏吸引大众的新策略。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/witchergaga.png?w=300",
-        "score": 92
-      },
-      {
-        "category": "游戏影视",
-        "tag": "卡普空",
-        "title": "卡普空TGA获13项提名却颗粒无收",
-        "link": "https://www.gamespot.com/articles/capcom-got-13-nominations-at-the-game-awards-and-somehow-won-absolutely-nothing/",
-        "summary": "卡普空2026年凭《生化危机：安魂曲》《鬼武者：剑之道》《Pragmata》等作品口碑商业双丰收，却在TGA获13项提名后零获奖。",
-        "comment": "提名多却全落空，评奖与市场口味明显错位。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Requiem-Leon.jpg?w=300",
-        "score": 92
-      },
-      {
-        "category": "数码科技",
-        "tag": "AI版权",
-        "title": "Claude之父陷窃书丑闻，柯达欲为人类文明留底稿",
-        "link": "https://www.ifanr.com/1700605?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "爱范儿报道，Claude之父卷入窃书丑闻，引发AI训练数据版权争议；柯达则尝试为人类文明保存可追溯的底稿，形成鲜明对照。",
-        "comment": "AI版权争议与文明存档并置，值得深思。",
-        "image": "",
-        "score": 91
-      },
-      {
-        "category": "数码科技",
-        "tag": "TGA",
-        "title": "TGA 2026汇总：《逆转裁判》十年归来，GTA 6领跑",
-        "link": "https://www.ifanr.com/1700415?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "TGA 2026公布多项游戏消息：《逆转裁判》系列时隔十年推出新作，GTA 6成为全场焦点，多款大作同台竞争。",
-        "comment": "老IP回归与GTA 6同台，TGA热度再被拉高。",
-        "image": "",
-        "score": 91
-      },
-      {
-        "category": "游戏影视",
-        "tag": "生化奇兵",
-        "title": "《生化奇兵》新作预告故意让人困惑，开发者证实",
-        "link": "https://www.gamespot.com/articles/the-bioshock-memento-mori-trailer-was-supposed-to-confuse-you-dev-says/",
-        "summary": "《生化奇兵》新作《Memento Mori》在TGA首曝预告，内容晦涩难解。开发者表示，这种困惑感是刻意设计的，旨在引发玩家猜测与讨论。",
-        "comment": "故弄玄虚若成营销套路，玩家耐心恐被消耗。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/mementomori-Large.jpeg?w=300",
-        "score": 91
-      },
-      {
-        "category": "游戏影视",
-        "tag": "王国之心4",
-        "title": "《王国之心4》预告暗示《最终幻想》角色回归",
-        "link": "https://www.gamespot.com/articles/kingdom-hearts-4-teased-final-fantasys-return-before-vincent-rose-from-the-dead/",
-        "summary": "TGA颁奖礼公布超60款游戏消息，《王国之心4》预告在文森特复活前暗示《最终幻想》角色将回归。",
-        "comment": "预告埋线引猜测，但信息有限，需等官方确认。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/KH4_TGA_4K_3.jpg?w=300",
-        "score": 91
-      },
-      {
-        "category": "数码科技",
-        "tag": "宝马",
-        "title": "宝马M240i：六座换六缸，驾驶乐趣回归",
-        "link": "https://www.ifanr.com/1700562?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "爱范儿评宝马M240i，将六座布局换成六缸发动机，强调纯粹驾驶乐趣，称汽车市场也需要一台理光GR般的纯粹车型。",
-        "comment": "六缸回归，是对驾驶本质的致敬。",
-        "image": "",
-        "score": 90
-      },
-      {
-        "category": "游戏影视",
-        "tag": "手游",
-        "title": "2026年iOS与安卓最佳手游推荐",
-        "link": "https://www.gamespot.com/articles/the-best-mobile-games-of-2026-for-ios-and-android/",
-        "summary": "GameSpot盘点2026年iOS与安卓平台最佳手游，指出部分手游因计时器、广告、内购和推送通知泛滥而遭诟病，但仍有值得玩的佳作。",
-        "comment": "手游口碑两极，这份榜单帮玩家避开广告与内购陷阱。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GS-Best-Mobiles-Games-2026.jpg?w=300",
-        "score": 90
-      },
-      {
-        "category": "游戏影视",
-        "tag": "Remedy",
-        "title": "Remedy称未来作品不会沿用《Control Resonant》新方向",
-        "link": "https://www.gamespot.com/articles/dont-expect-future-remedy-games-to-follow-control-resonants-new-direction/",
-        "summary": "Remedy Entertainment表示，尽管《Control Resonant》尝试了新方向，但未来作品不会照搬这一模式，工作室仍会在不同项目间切换风格。",
-        "comment": "Remedy坚持项目间求变，新方向只是个案而非模板。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/09/Control-Resonant-1.jpg?w=300",
-        "score": 90
-      },
-      {
-        "category": "数码科技",
-        "tag": "AI应用",
-        "title": "珠海航展AI代劳团建方案，观众安心看飞机",
-        "link": "https://www.ifanr.com/1700537?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "爱范儿报道珠海航展期间，AI可代写繁琐团建方案，让观众腾出时间专注观展，体现AI在职场杂务中的实用价值。",
-        "comment": "AI替人干杂活，才是真生产力。",
-        "image": "",
-        "score": 89
-      },
-      {
-        "category": "游戏影视",
-        "tag": "生化奇兵",
-        "title": "《生化奇兵》电影制作人否认电影是圈钱之作",
-        "link": "https://www.gamespot.com/articles/bioshock-movie-is-not-a-cash-grab-boss-says/",
-        "summary": "《生化奇兵》系列负责人Rod Fergusson向Variety表示，Netflix长期开发的《生化奇兵》电影并非圈钱之作，并透露项目仍在推进中。",
-        "comment": "否认圈钱容易，拿出成片才是硬道理。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/bioshockmovie.png?w=300",
-        "score": 89
       }
     ]
   }
