@@ -7,8 +7,8 @@
         "tag": "Anthropic",
         "title": "Anthropic内部曝光：5300名员工使用4.3万个Agent",
         "link": "https://www.jiqizhixin.com/articles/2026-12-16-11",
-        "summary": "Anthropic内部数据显示，5300名员工共使用4.3万个Agent，AI承担的工作时长增长500倍，反映企业级AI代理已从试点走向规模化部署。",
-        "comment": "Agent数量远超员工，AI协作正从工具变成基础设施。",
+        "summary": "Anthropic内部数据显示，5300名员工对应4.3万个Agent，AI工作时长增长500倍，反映企业级AI代理规模化落地。",
+        "comment": "Agent数量远超员工，AI正从工具变为组织成员。",
         "image": "https://image.jiqizhixin.com/uploads/article/cover_image/b88e3d09-10fe-4e1a-b693-cdeb3ba56556/0(2).jpeg?imageView2/1/w/390/h/282",
         "score": 100
       },
@@ -17,230 +17,60 @@
         "tag": "火山引擎",
         "title": "火山引擎推出Managed Agents，一个API实现Agent托管",
         "link": "https://www.jiqizhixin.com/articles/2026-12-16-10",
-        "summary": "火山引擎发布Managed Agents服务，开发者通过单一API即可完成AI Agent的部署与托管，降低Agent开发运维门槛。",
-        "comment": "Agent托管走向API化，云厂商正抢占Agent基础设施入口。",
+        "summary": "火山引擎发布Managed Agents，开发者通过一个API即可完成Agent托管，降低智能体部署与运维门槛。",
+        "comment": "Agent托管走向API化，平台竞争进入基础设施层。",
         "image": "https://image.jiqizhixin.com/uploads/article/cover_image/d2ff011e-385f-4d00-8593-0d036915087b/0(2).jpeg?imageView2/1/w/390/h/282",
         "score": 100
       },
       {
         "category": "人工智能",
-        "tag": "谷歌",
-        "title": "谷歌推出首款专用前沿网络安全模型Titanium",
-        "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-        "summary": "谷歌发布首款专用前沿网络安全模型Titanium，称其能力显著，已用于协助研究人员发现关键系统中的零日漏洞。",
-        "comment": "前沿模型切入攻防安全，漏洞挖掘效率与滥用风险并存。",
-        "image": "",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
-        "tag": "英伟达",
-        "title": "黄仁勋丑闻时间线：辞职与复职始末",
-        "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-        "summary": "TechCrunch 更新英伟达联合创始人兼CEO黄仁勋自辞职到复职期间的事件时间线，涉及被指中国间谍的婚外情传闻。",
-        "comment": "CEO去留反复，公司治理与信息披露受考验。",
-        "image": "",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
         "tag": "人工智能",
-        "title": "Cyera融资10亿美元，估值200亿美元",
-        "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-        "summary": "网络安全初创公司Cyera完成10亿美元融资，估值达200亿美元。其平台帮助企业监控和审批AI智能体行为，聚焦智能体安全。",
-        "comment": "智能体安全成资本热点，但高估值需业绩兑现。",
-        "image": "",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
-        "tag": "AI翻译",
         "title": "德国电信用OpenAI模型实现通话实时翻译",
         "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-        "summary": "德国电信借助OpenAI模型与Codex，将实时AI翻译嵌入电话通话，打破语言障碍并加快产品创新。",
-        "comment": "电信巨头把翻译做成通话基础能力，落地价值明确。",
+        "summary": "德国电信借助OpenAI模型与Codex，将实时AI翻译接入电话通话，打破语言障碍并加快创新落地。",
+        "comment": "电信巨头把翻译嵌入通话，AI落地比概念更实在。",
         "image": "",
         "score": 100
       },
       {
         "category": "人工智能",
         "tag": "OpenAI",
-        "title": "Brex测试Daybreak加速安全审查",
+        "title": "Brex测试OpenAI Daybreak加速安全审查",
         "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-        "summary": "Brex在应用安全中测试Daybreak，其信任负责人分享工程师在早期审查中如何对告警进行优先级排序。",
-        "comment": "安全告警优先级排序是AI落地的实用切口。",
+        "summary": "Brex在应用安全中测试Daybreak，其信任负责人分享工程师在早期审查中如何对告警排优先级，以加快安全审查流程。",
+        "comment": "安全告警排优先级是落地关键，案例值得参考。",
         "image": "",
         "score": 100
       },
       {
-        "category": "人工智能",
-        "tag": "AI监管",
-        "title": "四州总检察长称无需新法即可约束前沿AI",
-        "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-        "summary": "四位州总检察长表示，将依据既有过失、公共妨害等法律起诉危险的前沿AI开发行为，不必等待联邦立法。",
-        "comment": "州级执法正成为AI监管的替代路径，企业合规压力上升。",
-        "image": "",
-        "score": 99
-      },
-      {
-        "category": "人工智能",
-        "tag": "谷歌",
-        "title": "谷歌将允许学校关闭搜索中的AI功能",
-        "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-        "summary": "在与FTC达成10亿美元和解后，谷歌同意让学校关闭搜索中的AI功能，推翻了此前AI与搜索深度整合、无法单独关闭的说法。",
-        "comment": "监管压力迫使谷歌让步，AI进校园的边界开始被重新划定。",
-        "image": "",
-        "score": 99
-      },
-      {
-        "category": "人工智能",
-        "tag": "Meta",
-        "title": "Muse登陆美国Meta AI眼镜",
-        "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-        "summary": "升级后，佩戴者可访问Muse互联应用与服务，跨设备延续对话，并支持自定义唤醒词。",
-        "comment": "AI眼镜竞争从硬件转向生态与跨设备体验。",
-        "image": "",
-        "score": 98
-      },
-      {
-        "category": "人工智能",
-        "tag": "Cognition",
-        "title": "Cognition收购Zellic，两个月内第二次网络安全并购",
-        "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-        "summary": "AI编程代理Devin的开发商Cognition收购安全初创公司Zellic，这是其两个月内第二笔网络安全收购，意在扩展安全能力。",
-        "comment": "AI编程代理向安全领域延伸，收购节奏明显加快。",
-        "image": "",
-        "score": 98
-      },
-      {
-        "category": "游戏影视",
-        "tag": "EA",
-        "title": "EA被沙特PIF以550亿美元收购，更名Savvy Entertainment",
-        "link": "https://www.gamespot.com/articles/ea-is-changing-forever-as-it-combines-with-saudi-arabia-even-more-to-become-savvy-entertainment/",
-        "summary": "游戏巨头EA完成由沙特公共投资基金主导的550亿美元收购，公司更名为Savvy Entertainment，进入新阶段。",
-        "comment": "史上最大游戏收购落地，沙特资本深度介入全球游戏业。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/EAPIF-1.png?w=300",
-        "score": 94
-      },
-      {
-        "category": "游戏影视",
-        "tag": "星际公民",
-        "title": "《星际公民》单人模式《42中队》定档2027年6月30日",
-        "link": "https://www.gamespot.com/articles/ill-believe-it-when-i-see-it-star-citizen-squadron-42-mode-is-officially-out-next-year-june/",
-        "summary": "Cloud Imperium宣布，《星际公民》单人战役《42中队》将于2027年6月30日登陆PC。该项目开发已超过十年，此前多次延期，玩家对此次定档仍持观望态度。",
-        "comment": "十年跳票后终于定档，但玩家信任早已透支，兑现才是关键。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Squadron-42.jpg?w=300",
-        "score": 91
-      },
-      {
         "category": "数码科技",
         "tag": "Gemini",
-        "title": "Gemini 再发新模型，却因「太强」不敢公开",
+        "title": "Gemini 再发新模型，但这次不敢公开给你用",
         "link": "https://www.ifanr.com/1702019?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "爱范儿报道，Gemini 发布新模型但未向公众开放，文章指出「强到不能公开」正成为 AI 厂商的新营销话术，引发对能力与开放边界的讨论。",
-        "comment": "能力越强越不公开，营销与安全边界难辨。",
+        "summary": "爱范儿报道，Gemini 又发布新模型，但未向公众开放。文章指出，“强到不能公开”正成为 AI 厂商的新营销话术，引发对能力宣称与可验证性的讨论。",
+        "comment": "不开放的能力宣称，难以验证，更像营销而非技术进展。",
         "image": "",
         "score": 90
       },
       {
         "category": "数码科技",
         "tag": "比亚迪",
-        "title": "9.99万元起，第三代秦PLUS EV上市，比亚迪欲撕掉网约车标签",
+        "title": "9.99万元起，第三代秦PLUS EV上市",
         "link": "https://www.ifanr.com/1702212?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "第三代秦PLUS EV以9.99万元起售，除价格优势外还升级了配置与设计，比亚迪希望借此摆脱网约车形象，拓展家用市场。",
-        "comment": "低价之外补上产品力，能否扭转网约车印象仍待市场检验。",
+        "summary": "比亚迪第三代秦PLUS EV以9.99万元起售，除价格优势外还强调产品力升级，意在摆脱网约车标签，转向家用市场。",
+        "comment": "低价仍是卖点，但品牌形象重塑才是关键。",
         "image": "",
         "score": 90
-      },
-      {
-        "category": "游戏影视",
-        "tag": "X战警",
-        "title": "查宁·塔图姆谈《X战警》新片Rogue选角：有一点必须做到",
-        "link": "https://www.ign.com/articles/channing-tatum-has-one-requirement-for-inde-navarrettes-rogue",
-        "summary": "查宁·塔图姆回应Inde Navarrette出演漫威《X战警》重启版Rogue一角，表示希望她抓住该角色的一个关键特质。",
-        "comment": "演员表态属花絮，选角成败仍看正片。",
-        "image": "https://assets-prd.ignimgs.com/2026/12/16/channing-tatum-inde-navarrette-rogue-1797464620942.jpg",
-        "score": 90
-      },
-      {
-        "category": "游戏影视",
-        "tag": "光环",
-        "title": "光环新作迎Bungie老将回归，工作室负责人离职",
-        "link": "https://www.gamespot.com/articles/halo-2-and-3-veteran-returns-to-franchise-for-next-game-as-halo-studios-boss-leaves/",
-        "summary": "Activision宣布由Methodical Games开发下一款光环游戏后，确认《光环2》《光环3》资深开发者CJ Cowan加入团队；同时光环工作室负责人离职。",
-        "comment": "老将回归是利好，但负责人离职让项目走向更不确定。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/HaloGame.png?w=300",
-        "score": 90
-      },
-      {
-        "category": "游戏影视",
-        "tag": "GTA 6",
-        "title": "GTA 6玩家用粘弹鹿当武器，场面惨烈",
-        "link": "https://www.gamespot.com/articles/people-are-using-sticky-bomb-covered-deer-as-weapons-in-gta-6-and-its-carnage/",
-        "summary": "GTA 6部分区域禁止拔枪，包括安全屋、酒吧和夜店。玩家因此想出变通办法：给鹿绑上粘弹当武器，相关视频显示场面相当惨烈。",
-        "comment": "禁枪区催生荒诞玩法，也暴露了游戏物理系统的漏洞。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/10/GTA-6-Nightclub.jpg?w=300",
-        "score": 90
-      },
-      {
-        "category": "游戏影视",
-        "tag": "星球大战",
-        "title": "报道称《星球大战：旧共和国武士》重制版预告险些被TGA撤下",
-        "link": "https://www.gamespot.com/articles/star-wars-kotor-remake-trailer-almost-got-pulled-from-the-game-awards-report-says/",
-        "summary": "据GameSpot报道，《星球大战：旧共和国武士》重制版新预告在TGA上反响热烈，但当天网上早已提前泄露，报道称该预告险些被主办方撤下。",
-        "comment": "预告泄露暴露TGA保密漏洞，重制版热度仍高。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/KOTOR-Remake.jpg?w=300",
-        "score": 90
-      },
-      {
-        "category": "游戏影视",
-        "tag": "主题公园",
-        "title": "Sphere拟落户奥兰多环球影城，紧邻超级任天堂世界",
-        "link": "https://www.gamespot.com/articles/a-giant-sphere-could-arrive-right-by-super-nintendo-world/",
-        "summary": "Sphere Entertainment宣布计划在奥兰多环球影城Epic Universe园区建设下一座Sphere场馆，该园区内设有超级任天堂世界。",
-        "comment": "巨型球体与游戏IP相邻，主题公园竞争转向沉浸式体验。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/FloridaSphere.png?w=300",
-        "score": 90
-      },
-      {
-        "category": "游戏影视",
-        "tag": "Control Resonant",
-        "title": "Remedy：不想让《Control Resonant》变成又一款开放世界纽约游戏",
-        "link": "https://www.gamespot.com/articles/remedy-didnt-want-control-resonant-to-look-like-yet-another-open-world-new-york-game/",
-        "summary": "Remedy表示，《Control Resonant》刻意避免把纽约做成常见的开放世界地图，以免与大量以曼哈顿为舞台的游戏雷同。",
-        "comment": "避开同质化纽约，是差异化竞争的正确选择。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Control-Resonant-4.jpg?w=300",
-        "score": 90
-      },
-      {
-        "category": "游戏影视",
-        "tag": "RPG",
-        "title": "Metacritic 2026年最佳RPG榜单出炉",
-        "link": "https://www.gamespot.com/articles/the-best-rpgs-of-2026-according-to-metacritic/",
-        "summary": "GameSpot 汇总 Metacritic 数据，盘点 2026 年评分最高的 RPG，涵盖剑与魔法冒险及冷战谍战题材，并指出上一年度榜单由少数作品主导。",
-        "comment": "年度榜单参考价值有限，但仍是玩家选游戏的快捷入口。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Metacritic-Best-RPGs-2026.jpg?w=300",
-        "score": 89
-      },
-      {
-        "category": "游戏影视",
-        "tag": "微软",
-        "title": "微软再对纸牌游戏玩家不利",
-        "link": "https://www.gamespot.com/articles/solitaire-players-have-been-dealt-another-bad-hand-by-microsoft/",
-        "summary": "GameSpot报道，曾预装于Windows、免费陪伴全球用户的纸牌游戏，如今再遭微软不利调整，玩家处境雪上加霜。",
-        "comment": "免费预装的经典被商业化改造，老玩家难免失望。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Microsoft-Gambit.jpg?w=300",
-        "score": 89
       },
       {
         "category": "数码科技",
-        "tag": "电影",
+        "tag": "复联5",
         "title": "《复联5》口碑出炉，观影前需知与影院指南",
         "link": "https://www.ifanr.com/1701988?utm_source=rss&utm_medium=rss&utm_campaign",
         "summary": "爱范儿整理《复联5》首轮口碑与观影前须知，并附影院指南，帮助观众判断是否值得进影院。",
-        "comment": "口碑信息实用，但内容偏观影服务，科技含量有限。",
+        "comment": "口碑信息比剧情更有参考价值，但原文摘要信息量不足。",
         "image": "",
-        "score": 87
+        "score": 88
       }
     ]
   }
