@@ -4,41 +4,41 @@
     "articles": [
       {
         "category": "人工智能",
+        "tag": "AI音乐",
+        "title": "AI音乐SOTA模型ACE Music v1开源并公开技术细节",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-14-4",
+        "summary": "机器之心报道，AI音乐生成SOTA模型ACE Music v1开源，并公开其技术秘密，为音乐生成领域提供可复现的参考。",
+        "comment": "开源加技术公开，音乐生成竞争将更透明。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/4cf000f5-a6f6-4dd5-ac92-48d5d5d17fb5/0.jpeg?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
         "tag": "OpenAI",
-        "title": "OpenAI与NORAD合作推出圣诞追踪活动",
+        "title": "OpenAI与NORAD合作推出圣诞追踪互动活动",
         "link": "https://openai.com/index/norad-tracks-santa-2026",
-        "summary": "OpenAI与北美防空司令部在“NORAD Tracks Santa”中新增三项节日互动：装扮精灵、设计玩具、改写经典圣诞故事。",
-        "comment": "AI借节日场景做轻量科普，品牌曝光大于技术突破。",
+        "summary": "OpenAI与北美防空司令部在“NORAD Tracks Santa”节日工坊推出三项活动：装扮精灵、设计玩具、改编经典节日故事。",
+        "comment": "AI借节日场景做轻量互动，重在品牌曝光而非技术突破。",
         "image": "",
         "score": 100
       },
       {
         "category": "人工智能",
         "tag": "OpenAI",
-        "title": "OpenAI推出Skydive，让ChatGPT实时操作Mac",
+        "title": "OpenAI推出Skydive，让ChatGPT实时操控Mac",
         "link": "https://openai.com/index/meet-skydive",
-        "summary": "OpenAI发布Skydive，ChatGPT可实时查看并操作Mac，用户可通过文字或语音下达指令，并在其执行过程中进行引导。",
-        "comment": "AI从对话走向直接操控桌面，权限与安全边界是关键。",
+        "summary": "Skydive让ChatGPT实时查看并操作Mac，用户可通过文字或语音下达指令，并在其执行过程中进行引导。",
+        "comment": "桌面操控是AI Agent落地的关键一步，权限与安全边界待观察。",
         "image": "",
         "score": 100
       },
       {
         "category": "人工智能",
         "tag": "OpenAI",
-        "title": "OpenAI称将保持AI研究由人类主导，不追求完全递归自我改进",
+        "title": "OpenAI：超智能时代如何保留人类理解",
         "link": "https://openai.com/index/preserving-human-understanding",
-        "summary": "OpenAI发文说明其计划如何让AI研究始终处于人类指导之下，并解释为何不追求完全递归自我改进，强调保留人类理解与监督。",
-        "comment": "表态克制，但约束力仍取决于后续治理与外部监督。",
-        "image": "",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
-        "tag": "人工智能",
-        "title": "OpenAI 探讨保险能否为前沿AI失控风险定价",
-        "link": "https://openai.com/index/is-insurance-the-answer",
-        "summary": "Dean Ball 分析保险公司如何借助独立评估，为研究实验室内部前沿AI智能体失控的风险定价，探索保险机制在AI风险管理中的作用。",
-        "comment": "保险或成AI风险定价的现实抓手，但独立评估标准仍是难点。",
+        "summary": "OpenAI 阐述让 AI 研究始终处于人类指导下的计划，并说明不会追求完全递归式自我改进。",
+        "comment": "承诺值得关注，但约束力仍取决于外部监督。",
         "image": "",
         "score": 100
       }
