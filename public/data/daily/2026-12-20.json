@@ -3,12 +3,122 @@
     "week": "周日",
     "articles": [
       {
+        "category": "人工智能",
+        "tag": "具身智能",
+        "title": "ROAM-Bench揭示具身空间智能的侥幸与困境",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-20-8",
+        "summary": "机器之心介绍ROAM-Bench基准，指出具身空间智能中答对未必找全、看全未必答对，暴露模型在空间理解上的侥幸与短板。",
+        "comment": "空间智能评测需同时考察答案与依据，避免侥幸得分。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/72e0a95b-3961-4134-af74-eefc00124962/0(2).jpeg?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "开源许可证",
+        "title": "开源社区推「MIT+No Claude」许可证，800余仓库采用",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-20-7",
+        "summary": "开源社区推出「MIT+No Claude」许可证，禁止Anthropic使用相关代码，已有800多个仓库采用，以回应其限制性政策。",
+        "comment": "许可证政治化，开源协作的信任成本正在上升。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/7ff09d3a-e44a-4121-8673-6faddf0841b2/0(2).jpeg?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "EDA",
+        "title": "美国加码EDA管制，国产光子仿真引擎宣布开源",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-20-6",
+        "summary": "美国刚收紧EDA出口管制，国产光子仿真引擎随即宣布开源，以开源方式回应外部限制，为国内光子芯片设计提供自主工具选项。",
+        "comment": "管制与开源同日出现，国产工具链的替代节奏正在加快。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/5183f7f3-a071-4b08-8a33-373b7a6dfa0b/0.jpeg?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "Anthropic",
+        "title": "Anthropic禁止Claude用于AI开发，被指垄断前沿智能",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-20-5",
+        "summary": "Anthropic更新使用条款，禁止用Claude进行AI模型训练与开发，引发开发者强烈不满，被质疑借限制竞争巩固自身前沿模型优势。",
+        "comment": "以安全为名限制竞品训练，垄断嫌疑难消。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/1ef2608d-2cd0-42c9-a16d-9c498ea03642/0(2).jpeg?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "OpenAI",
+        "title": "OpenAI宣称攻克千禧年难题BSD秩猜想",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-20-4",
+        "summary": "机器之心报道，OpenAI宣称又攻克一道千禧年难题「BSD秩猜想」，该猜想属数论核心问题，消息尚待学界验证。",
+        "comment": "千禧年难题非同小可，先看同行验证再谈突破。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/d2350788-ae7e-433e-a920-e8c565300018/0(2).jpeg?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "人工智能",
+        "title": "三体问题粗算亦难，GPT-6.2 Astra助MIT找到证明",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-20-3",
+        "summary": "MIT研究团队借助GPT-6.2 Astra，在三体问题这一长期难题上取得证明进展。该问题连粗略数值计算都极难，AI参与数学证明的边界再次被推进。",
+        "comment": "AI正从辅助计算走向参与证明，值得关注其可验证性。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/b436c179-e07c-440f-8088-b42cb8e82d15/0(2).jpeg?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "游戏特效",
+        "title": "3AGameFactory-VFX：用上万棵树训练模型生成游戏特效",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-20-2",
+        "summary": "机器之心报道，3AGameFactory-VFX 以上万棵“树”构建训练数据，让模型学习生成游戏特效，探索 AI 辅助游戏 VFX 制作的新路径。",
+        "comment": "用海量合成数据补特效训练短板，思路务实但效果待验证。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/b60b3865-feb9-46bb-a34b-53de3fc724e5/0(2).jpeg?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "人工智能",
+        "title": "一篇AI预言24小时引爆科技圈，马斯克李飞飞参与讨论",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-20",
+        "summary": "机器之心报道，一篇关于人工智能走向的预言文章在不到24小时内引发科技圈热议，马斯克、李飞飞等人士参与讨论，但具体观点与结论尚未披露。",
+        "comment": "名人效应放大讨论，实质内容仍待核实。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/e21c7d5b-9e6b-4301-8e71-a43f73bf766d/0(2).png?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "a16z",
+        "title": "a16z合伙人Casado全力押注AI，自建“西部世界”",
+        "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+        "summary": "a16z合伙人Martin Casado深度投入AI，正打造受《西部世界》启发的持久虚拟世界，并将住宅交给Grokbot，由其构建“怪异科学”式项目。",
+        "comment": "顶级投资人亲自下场做AI实验，信号意义大于技术本身。",
+        "image": "",
+        "score": 98
+      },
+      {
+        "category": "游戏影视",
+        "tag": "GTA 6",
+        "title": "肯·莱文：GTA 6为整个行业带来新火花",
+        "link": "https://www.ign.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-says-bioshock-and-judas-creator-ken-levine",
+        "summary": "《生化奇兵》创作者肯·莱文称，GTA 6为整个游戏行业注入新动力。他与Rockstar同属Take-Two旗下，此番表态引发关注。",
+        "comment": "同行高评价凸显GTA 6的行业标杆效应。",
+        "image": "https://assets-prd.ignimgs.com/2026/12/17/ss-1208d51a8d016ab28a652b23c3d08c21c87f9acc-1920x1080-1797549903160.jpg",
+        "score": 93
+      },
+      {
+        "category": "游戏影视",
+        "tag": "漫威",
+        "title": "《复仇者联盟：秘密战争》中斗界为何是双刃剑",
+        "link": "https://www.ign.com/articles/avengers-secret-wars-why-battleworld-will-be-marvels-greatest-weapon-and-its-biggest-missed-opportunity",
+        "summary": "IGN前瞻2027年《复仇者联盟：秘密战争》，分析斗界设定既是漫威多元宇宙传奇的最大资产，也可能成为其最大遗憾。",
+        "comment": "斗界是漫威重启多元宇宙的绝佳杠杆，成败取决于是否敢真正改写格局。",
+        "image": "https://assets-prd.ignimgs.com/2026/12/16/lookback-lookforward-avengerssecretwars-blogroll-1797450529479.jpg",
+        "score": 92
+      },
+      {
         "category": "数码科技",
         "tag": "OpenAI",
         "title": "OpenAI宣称攻克BSD秩猜想，千禧年难题快被AI包圆",
         "link": "https://www.ifanr.com/1702743?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "爱范儿报道称OpenAI宣称攻克BSD秩猜想，并称数学进入新纪元。该说法尚待数学界验证，千禧年难题是否真被AI包圆存疑。",
-        "comment": "AI数学突破需同行验证，标题先行易透支公信力。",
+        "summary": "爱范儿报道称OpenAI宣称攻克BSD秩猜想，并称数学进入新纪元。该说法尚待数学界验证，千禧年难题被AI包圆的判断也需谨慎看待。",
+        "comment": "AI数学突破需同行验证，别急着宣布新纪元。",
         "image": "",
         "score": 91
       },
@@ -17,28 +127,58 @@
         "tag": "Riftbound",
         "title": "Riftbound第二年将调整卡牌费用与传奇平衡",
         "link": "https://www.ign.com/articles/riftbound-team-will-adjust-power-costs-in-second-year-and-theres-a-current-card-example",
-        "summary": "Riot《英雄联盟》集换式卡牌Riftbound进入第二年，团队将依据首年经验调整单位卡费用与强度比，并重新平衡传奇卡，已有现役卡牌示例。",
-        "comment": "首年数据反哺设计，是卡牌游戏长线运营的常规动作。",
+        "summary": "拳头《英雄联盟》集换式卡牌Riftbound进入第二年，团队将依据首年经验调整单位卡牌费用与强度比，并重新平衡传奇卡，已给出当前卡牌示例。",
+        "comment": "首年数据驱动调整，是卡牌游戏走向成熟的常规动作。",
         "image": "https://assets-prd.ignimgs.com/2026/12/20/rb-power-br-1797726715133.png",
         "score": 91
       },
       {
+        "category": "游戏影视",
+        "tag": "商业IP",
+        "title": "以“取悦所有人”为目标的商业IP还能走通吗？",
+        "link": "https://www.gcores.com/radios/223432",
+        "summary": "机核播客从《复联5》与《不能说6》的票房表现切入，讨论商业IP维护与文化符号塑造如何影响公众表达，并延伸至贝塞斯达、黑曜石等游戏厂商案例。",
+        "comment": "IP越大越难讨好所有人，取舍比扩张更关键。",
+        "image": "",
+        "score": 89
+      },
+      {
+        "category": "时事热点",
+        "tag": "黎巴嫩",
+        "title": "真主党支持者贝鲁特大规模抗议",
+        "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+        "summary": "数万真主党支持者在贝鲁特市中心举行大规模抗议，正值该武装组织与黎巴嫩政府近二十年来最严重对峙之际。",
+        "comment": "黎巴嫩国家权威与武装组织博弈再升级，局势风险上升。",
+        "image": "",
+        "score": 87
+      },
+      {
+        "category": "时事热点",
+        "tag": "俄乌冲突",
+        "title": "乌克兰称克里米亚大桥再遭袭击，铁路交通中断",
+        "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "summary": "乌克兰方面称克里米亚大桥再次遭到袭击，铁路运输已暂停，官员正在检查桥梁受损情况。",
+        "comment": "大桥反复遇袭，俄方后勤与象征意义同时受压。",
+        "image": "",
+        "score": 87
+      },
+      {
         "category": "时事热点",
         "tag": "以色列",
-        "title": "以色列抗议升级，艾森科特称政府不会屈服",
+        "title": "以色列总理称政府不会屈服，抗议演变为暴力",
         "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-        "summary": "特拉维夫数千人上街，抗议由前总理内塔尼亚胡号召发起，示威演变为暴力冲突；艾森科特表示政府不会屈服。",
-        "comment": "街头暴力与强硬表态叠加，以色列政治裂痕正被进一步放大。",
+        "summary": "特拉维夫数千人上街，响应前总理内塔尼亚胡的号召，抗议活动出现暴力冲突。",
+        "comment": "抗议升级，内塔尼亚胡借街头施压，局势更趋紧张。",
         "image": "",
         "score": 86
       },
       {
         "category": "时事热点",
         "tag": "塞尔维亚",
-        "title": "塞尔维亚就致16死工厂爆炸寻求国际调查协助",
+        "title": "塞尔维亚工厂爆炸致16死，寻求国际协助调查",
         "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-        "summary": "塞尔维亚称不排除爆炸任何成因，并寻求国际协助调查；有指美方官员将事件归咎于俄罗斯间谍。",
-        "comment": "事故调查被卷入大国角力，真相更难厘清。",
+        "summary": "塞尔维亚称不排除爆炸任何原因，已请求国际协助调查；有指称美方官员将责任归于俄罗斯间谍。",
+        "comment": "事故原因未明，外部归因需谨慎，调查透明度是关键。",
         "image": "",
         "score": 86
       },
@@ -47,40 +187,50 @@
         "tag": "网络安全",
         "title": "澳大利亚内政部遭网络攻击，多机构受影响",
         "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-        "summary": "澳大利亚内政部成为近期全国连环网络攻击的最新目标，数周内多家机构受影响，官方尚未披露攻击来源与损失细节。",
-        "comment": "连环攻击指向系统性风险，澳方需尽快厘清来源。",
+        "summary": "澳大利亚近期接连发生网络攻击，内政部等多个机构受影响，官方尚未披露攻击来源与损失范围。",
+        "comment": "连续攻击指向系统性风险，澳方需尽快厘清责任与防线。",
         "image": "",
         "score": 86
       },
       {
         "category": "时事热点",
-        "tag": "约旦",
-        "title": "约旦处决教堂枪击案三名凶手",
-        "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-        "summary": "约旦处决教堂枪击案三名凶手，连同另六人共九人被执行死刑，为该国近十年来最大规模集体处决。",
-        "comment": "重刑回应恐袭，但集体处决规模引发人权争议。",
+        "tag": "马尔代夫",
+        "title": "马尔代夫公布16世纪文件，主张对查戈斯群岛历史权利",
+        "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+        "summary": "马尔代夫政府公开可追溯至16世纪的文献，称这些文件支持其对查戈斯群岛的历史主张，相关主权争议再度受到关注。",
+        "comment": "历史文件能否改变现实主权安排，仍取决于国际法博弈。",
         "image": "",
         "score": 85
       },
       {
         "category": "时事热点",
         "tag": "美国政治",
-        "title": "万斯在保守派会议上遭嘘声并回击起哄者",
+        "title": "万斯在保守派大会演讲遭嘘声并回击起哄者",
         "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-        "summary": "美国副总统万斯在Turning Point USA主办的AmericaFest上演讲时被嘘，他当场回击起哄者。该组织此前由其好友柯克领导，柯克于2025年遭枪击身亡。",
-        "comment": "副总统在自家阵营被嘘，保守派内部裂痕已摆上台面。",
+        "summary": "美国副总统万斯在Turning Point USA主办的AmericaFest大会上演讲时遭嘘声，他当场回击起哄者。该组织此前由他的密友查理·柯克领导，柯克于2025年遭枪击身亡。",
+        "comment": "副总统在自家阵营被嘘，保守派内部裂痕值得关注。",
         "image": "",
         "score": 85
       },
       {
         "category": "时事热点",
-        "tag": "游戏审查",
-        "title": "伊朗以暴力和裸体为由禁售《GTA 6》",
-        "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-        "summary": "伊朗游戏监管机构称，《GTA 6》含暴力、裸体及“非常规关系”内容，不适合儿童，因此禁止销售。",
-        "comment": "游戏审查再成文化冲突焦点，伊朗禁令凸显内容监管分歧。",
+        "tag": "约旦",
+        "title": "约旦处决教堂枪击案三名凶手",
+        "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+        "summary": "约旦处决教堂枪击案三名凶手，连同另外六人共九人被执行死刑，为该国近十年来最大规模集体处决。",
+        "comment": "重刑震慑暴力，但反恐与司法公正仍需平衡。",
         "image": "",
-        "score": 83
+        "score": 84
+      },
+      {
+        "category": "时事热点",
+        "tag": "游戏审查",
+        "title": "伊朗以暴力和裸露为由禁售《GTA 6》",
+        "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+        "summary": "伊朗游戏监管机构称，《GTA 6》含暴力、裸露及“非常规关系”内容，不适合儿童，因此禁止销售。",
+        "comment": "游戏审查再成地缘文化议题，禁令难挡玩家获取。",
+        "image": "",
+        "score": 84
       }
     ]
   }
