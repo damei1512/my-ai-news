@@ -9,6 +9,25 @@ The product goals are:
 - daily and latest publish outputs for a static frontend
 - clear logs, storage, and recoverable runs
 
+## Personal Site
+
+The repo now serves a small personal site, with the AI news station as one section:
+
+| Path | Page |
+| --- | --- |
+| `index.html` | Home: profile card, latest projects, today's top 5 news |
+| `news/` | AI news station (the original frontend, unchanged except paths and the top nav) |
+| `projects/` | Project records list; `projects/view.html?slug=xxx` shows one record |
+| `about/` | About me |
+
+Editing content:
+
+- Profile (name, tagline, bio, avatar, links): `content/profile.json`
+- Project records: one Markdown file per project in `content/projects/` (copy `_TEMPLATE.md.txt`).
+  `content/projects.json` is rebuilt by `python scripts/build_projects.py`, and the
+  `Build Projects Index` workflow does it automatically on push to `main`.
+- Shared assets: `assets/site.css`, `assets/nav.css`, `assets/site.js`
+
 ## Project Layout
 
 The active project lives under:
