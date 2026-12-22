@@ -5,50 +5,20 @@
       {
         "category": "人工智能",
         "tag": "OpenAI",
-        "title": "OpenAI 测量人类对 AI 研究代理的监督",
+        "title": "OpenAI 测量 AI 研究代理中的人类监督",
         "link": "https://openai.com/index/human-oversight-of-ai-research",
-        "summary": "OpenAI 发布研究，量化人类对 Codex 在实验设计中所做决策的监督程度，并统计研究人员能识别这些决策的比例。",
-        "comment": "代理参与科研后，监督如何量化才是关键。",
+        "summary": "OpenAI 发布研究，量化 Codex 在设计实验时所做的决策，并统计研究人员能识别这些决策的比例，以评估代理式 AI 研究中的人类监督程度。",
+        "comment": "监督不能只靠事后抽查，需嵌入代理决策流程。",
         "image": "",
         "score": 100
       },
       {
         "category": "人工智能",
         "tag": "OpenAI",
-        "title": "OpenAI详解ChatGPT智能UI构建方式",
+        "title": "OpenAI详解ChatGPT智能UI的构建方式",
         "link": "https://openai.com/index/how-we-built-intelligent-ui",
-        "summary": "OpenAI介绍ChatGPT智能UI的实现：采用新响应格式、服务端编译器、客户端运行时与平台原生渲染器，让界面随回答动态生成。",
-        "comment": "生成式界面从概念走向工程化，交互范式正在变化。",
-        "image": "",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
-        "tag": "OpenAI",
-        "title": "OpenAI发布GPT-Live-1.2，支持全双工视频",
-        "link": "https://openai.com/index/introducing-gpt-live-1-2",
-        "summary": "GPT-Live-1.2将全双工视频能力引入ChatGPT与OpenAI API，可在实时聆听并回应用户的同时查看用户分享的画面。",
-        "comment": "实时视频交互迈出关键一步，但落地体验仍待验证。",
-        "image": "",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
-        "tag": "人工智能",
-        "title": "OpenAI 模型在 Etched 芯片上加速推理",
-        "link": "https://openai.com/index/faster-inference-with-etched",
-        "summary": "OpenAI 模型在 Etched 芯片上实现推理加速；团队用 28 小时构建并优化 Kimi-K3 内核，达到预估性能上限的 97%。",
-        "comment": "专用芯片与模型协同优化，推理效率提升路径值得关注。",
-        "image": "",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
-        "tag": "代码审查",
-        "title": "OpenAI：Qodo用GPT-5.6代码审查提速1.5倍",
-        "link": "https://openai.com/business/customer-stories/qodo",
-        "summary": "OpenAI客户案例称，Qodo借助GPT-5.6将代码审查速度提升1.5倍、token用量减少50%；GPT-6使用户实际处理的缺陷发现占比提高20%。",
-        "comment": "模型迭代已直接转化为审查效率与成本优势。",
+        "summary": "OpenAI介绍ChatGPT智能UI的实现：采用新的响应格式、服务端编译器、客户端运行时和平台原生渲染器，使界面能按需生成。",
+        "comment": "智能UI把界面生成纳入模型输出，交互形态或将改变。",
         "image": "",
         "score": 100
       }
