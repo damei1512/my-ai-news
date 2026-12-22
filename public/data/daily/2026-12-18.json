@@ -5,10 +5,10 @@
       {
         "category": "人工智能",
         "tag": "OpenAI",
-        "title": "OpenAI 测量人类对 AI 研究代理的监督",
+        "title": "OpenAI 测量 AI 研究中的人类监督",
         "link": "https://openai.com/index/human-oversight-of-ai-research",
-        "summary": "OpenAI 发布研究，量化人类对 Codex 代理在实验设计中所作决策的监督程度，并统计研究人员能识别这些决策的频率。",
-        "comment": "代理参与科研后，监督能否跟上比能力提升更关键。",
+        "summary": "OpenAI 发布研究，测量 AI 研究过程中的人类监督：追踪 Codex 在设计实验时做出的决策，并统计研究人员能识别这些决策的频率。",
+        "comment": "监督能力需可量化，否则人机协作只是口号。",
         "image": "",
         "score": 100
       },
@@ -17,8 +17,8 @@
         "tag": "OpenAI",
         "title": "OpenAI详解ChatGPT智能界面构建方式",
         "link": "https://openai.com/index/how-we-built-intelligent-ui",
-        "summary": "OpenAI介绍ChatGPT智能界面的实现：采用新响应格式、服务端编译器、客户端运行时与平台原生渲染器，让回答直接生成可交互界面。",
-        "comment": "把回答变成可交互界面，是ChatGPT产品形态的重要升级。",
+        "summary": "OpenAI介绍ChatGPT智能界面的实现路径：采用新的响应格式、服务端编译器、客户端运行时与平台原生渲染器，让界面能随回答动态生成。",
+        "comment": "把界面生成纳入模型响应链路，是交互形态的一次实质升级。",
         "image": "",
         "score": 100
       },
@@ -27,38 +27,8 @@
         "tag": "OpenAI",
         "title": "OpenAI发布GPT-Live-1.2，支持全双工视频",
         "link": "https://openai.com/index/introducing-gpt-live-1-2",
-        "summary": "GPT-Live-1.2为ChatGPT和OpenAI API带来全双工视频能力，可在实时聆听并回应的同时看到用户分享的画面。",
-        "comment": "实时视频交互进入全双工阶段，多模态竞争再提速。",
-        "image": "",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
-        "tag": "代码审查",
-        "title": "Qodo用GPT-5.6提速代码审查，token减半",
-        "link": "https://openai.com/business/customer-stories/qodo",
-        "summary": "OpenAI客户案例显示，Qodo借助GPT-5.6将代码审查速度提升1.5倍、token消耗减少50%；GPT-6则使用户实际处理的缺陷发现占比提高20%。",
-        "comment": "模型迭代正直接转化为审查效率与成本优势。",
-        "image": "",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
-        "tag": "人工智能",
-        "title": "小型财富管理机构如何用ChatGPT、Codex和dots提效",
-        "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-        "summary": "Abundance Wealth Counselors借助AI自动处理文书、搭建定制工具，并在问题恶化前提前发现风险。",
-        "comment": "AI落地财富管理，关键在流程自动化而非噱头。",
-        "image": "",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
-        "tag": "OpenAI",
-        "title": "OpenAI 模型在 Etched 芯片上加速推理",
-        "link": "https://openai.com/index/faster-inference-with-etched",
-        "summary": "OpenAI 模型在 Etched 芯片上实现推理加速；团队用 28 小时构建并优化 Kimi-K3 内核，达到预估性能上限的 97%。",
-        "comment": "专用推理芯片的软件生态正在快速补齐，值得关注。",
+        "summary": "OpenAI推出GPT-Live-1.2，为ChatGPT和API带来全双工视频能力，可在实时聆听并回应用户的同时查看用户分享的画面。",
+        "comment": "实时视频交互落地，多模态竞争进入全双工阶段。",
         "image": "",
         "score": 100
       },
@@ -67,100 +37,30 @@
         "tag": "OpenAI",
         "title": "OpenAI推出ChatGPT营销插件",
         "link": "https://openai.com/index/market-beyond-your-means",
-        "summary": "OpenAI发布ChatGPT营销插件，可将客户调研转化为营销活动简报、符合品牌调性的邮件、广告和视频，面向营销场景。",
-        "comment": "营销自动化再进一步，但品牌调性控制仍是落地关键。",
+        "summary": "OpenAI发布Marketing插件，可将客户调研转化为营销简报、品牌邮件、广告和视频，面向营销场景。",
+        "comment": "营销自动化再进一步，但品牌一致性仍靠人把关。",
         "image": "",
         "score": 100
       },
       {
         "category": "人工智能",
-        "tag": "Anthropic",
-        "title": "Anthropic主张放缓AI开发，华尔街押注加速",
-        "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-        "summary": "Anthropic与安全研究者、议员呼吁限制AI开发速度，华尔街却预测其营收将达万亿美元，安全诉求与资本预期明显背离。",
-        "comment": "安全叙事与资本扩张的张力，正成为AI行业核心矛盾。",
+        "tag": "代码审查",
+        "title": "OpenAI：Qodo 代码审查提速 1.5 倍，token 用量减半",
+        "link": "https://openai.com/business/customer-stories/qodo",
+        "summary": "OpenAI 客户案例显示，Qodo 使用 GPT-5.6 后代码审查速度提升 1.5 倍、token 用量减少 50%；GPT-6 使用户实际处理的缺陷发现占比提高 20%。",
+        "comment": "模型迭代正从拼参数转向拼单位成本与可用性。",
         "image": "",
-        "score": 99
+        "score": 100
       },
       {
         "category": "人工智能",
-        "tag": "EFF",
-        "title": "EFF呼吁谷歌允许关闭搜索AI，并推出移除AI摘要扩展",
-        "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-        "summary": "数字权利组织EFF呼吁谷歌让用户可关闭搜索中的AI功能，同时发布免费浏览器扩展，可移除谷歌和必应搜索中的AI生成摘要。",
-        "comment": "用户对AI搜索的拒绝权，正从倡议变成可落地的工具。",
+        "tag": "OpenAI",
+        "title": "OpenAI模型在Etched芯片上加速推理",
+        "link": "https://openai.com/index/faster-inference-with-etched",
+        "summary": "OpenAI模型在Etched芯片上实现推理加速，团队用28小时构建并优化Kimi-K3内核，达到预估性能上限的97%。",
+        "comment": "专用芯片加快速内核优化，推理成本有望继续下探。",
         "image": "",
-        "score": 98
-      },
-      {
-        "category": "人工智能",
-        "tag": "AI安全",
-        "title": "a16z投资人：不必恐惧AI安全末日",
-        "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-        "summary": "a16z明星AI投资人Martin Casado表示，尽管他对AI有诸多担忧，但网络安全并不在其中，认为AI安全末日论被夸大。",
-        "comment": "安全焦虑被过度放大，但风险判断仍需数据支撑。",
-        "image": "",
-        "score": 97
-      },
-      {
-        "category": "数码科技",
-        "tag": "Seedance",
-        "title": "Seedance 2.6 首发上线 LibTV，主打角色表演",
-        "link": "https://www.ifanr.com/1702652?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "Seedance 2.6 在 LibTV 首发上线，转向角色表演能力，宣称能呈现「忍住不哭」等细腻情绪，而非堆叠特效。",
-        "comment": "视频生成竞争从特效转向表演，考验的是对人物情绪的理解。",
-        "image": "",
-        "score": 91
-      },
-      {
-        "category": "游戏影视",
-        "tag": "Steam",
-        "title": "《吸血鬼幸存者》开发商新作限时免费",
-        "link": "https://www.gamespot.com/articles/vampire-survivor-devs-new-party-game-is-free-for-a-limited-time/",
-        "summary": "《吸血鬼幸存者》开发商意外推出新作《Vampire Party》，现已在Steam上线，限时免费领取，截止日期为12月。",
-        "comment": "爆款团队的新作限免，值得玩家第一时间体验。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?w=300",
-        "score": 91
-      },
-      {
-        "category": "游戏影视",
-        "tag": "游戏开发",
-        "title": "IO Interactive：007新作零AI，但将用AI优化工作流",
-        "link": "https://www.gamespot.com/articles/007-first-light-studio-embraces-ai-for-workflows-but-stresses-importance-of-humanity-in-making-games/",
-        "summary": "IO Interactive CEO表示，《007 First Light》开发中未使用AI，但公司有意借助AI提升工作流效率，同时强调游戏创作中“人性”不可替代。",
-        "comment": "AI进工作流易，进创作难，IO的表态务实。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/firstlightbond.jpg?w=300",
-        "score": 90
-      },
-      {
-        "category": "游戏影视",
-        "tag": "游戏开发",
-        "title": "Splitgate开发商预告新作，明确不做服务型游戏",
-        "link": "https://www.gamespot.com/articles/spligate-dev-teases-new-games-after-last-projects-failed-and-they-wont-be-live-service/",
-        "summary": "1047 Games在过往项目失利后预告新作，称将与此前作品截然不同，且明确不会采用服务型游戏模式。",
-        "comment": "连续失利后转向非服务型，是务实止损，但能否兑现仍待观察。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/empulse.jpg?w=300",
-        "score": 89
-      },
-      {
-        "category": "游戏影视",
-        "tag": "GTA 6",
-        "title": "GTA 6玩家热衷黑手党角色扮演",
-        "link": "https://www.gamespot.com/articles/gta-6-players-are-getting-very-serious-about-their-mafia-role-playing/",
-        "summary": "GTA 6玩家在罪恶都市自发进行黑手党角色扮演，从六星通缉到帮派生活，玩法逐渐认真起来，形成社区热潮。",
-        "comment": "开放世界玩家总能自造玩法，角色扮演或成GTA 6长尾内容。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Jason.jpg?w=300",
-        "score": 89
-      },
-      {
-        "category": "游戏影视",
-        "tag": "合作游戏",
-        "title": "Metacritic 评选 2026 年最佳合作游戏",
-        "link": "https://www.gamespot.com/articles/the-best-co-op-games-of-2026-according-to-metacritic/",
-        "summary": "GameSpot 汇总 Metacritic 评分，盘点 2026 年最佳合作游戏，称与朋友同玩仍是当年最具社交价值的游戏体验之一。",
-        "comment": "榜单类内容实用，但信息增量有限。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Best-Co-op-games-2026-Metacritic.jpg?w=300",
-        "score": 88
+        "score": 100
       }
     ]
   }
