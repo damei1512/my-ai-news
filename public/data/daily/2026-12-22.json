@@ -5,9 +5,9 @@
       {
         "category": "人工智能",
         "tag": "OpenAI",
-        "title": "OpenAI推出金融版ChatGPT，升级至GPT-6.3 Astra",
+        "title": "OpenAI推出GPT-6.3 Astra版金融服务ChatGPT",
         "link": "https://openai.com/index/chatgpt-financial-services-updates",
-        "summary": "OpenAI发布面向金融服务的ChatGPT更新，搭载GPT-6.3 Astra，强化金融推理与搜索能力，新增公司筛选工具并扩充金融数据。",
+        "summary": "OpenAI更新金融服务版ChatGPT，搭载GPT-6.3 Astra，强化金融推理与搜索，新增公司筛选工具并扩展金融数据覆盖。",
         "comment": "金融场景是模型能力与合规的试金石，落地效果待观察。",
         "image": "",
         "score": 100
@@ -15,10 +15,10 @@
       {
         "category": "人工智能",
         "tag": "OpenAI",
-        "title": "OpenAI更新安全案例方法：训练何时启动或暂停",
+        "title": "OpenAI更新安全案例方法：评估对齐、隔离与监控",
         "link": "https://openai.com/index/openai-safety-cases-update",
-        "summary": "OpenAI介绍其安全案例机制，用于决定何时启动或暂停训练运行，并说明团队如何评估对齐、隔离与监控。",
-        "comment": "安全案例从原则走向流程，关键看执行是否可验证。",
+        "summary": "OpenAI说明其安全案例机制：用对齐、隔离与监控三项评估决定何时启动或暂停训练，并介绍团队如何开展这些评估。",
+        "comment": "把暂停训练的条件写进流程，比事后声明更有约束力。",
         "image": "",
         "score": 100
       },
@@ -27,40 +27,10 @@
         "tag": "OpenAI",
         "title": "OpenAI在多伦多开设办公室并本地招聘",
         "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-        "summary": "OpenAI宣布在多伦多设立办公室并本地招聘，同时展示加拿大企业用AI管理库存、审阅财务文档的案例。",
-        "comment": "落地多伦多，意在贴近客户与人才，但本地化成效仍待观察。",
+        "summary": "OpenAI宣布在多伦多设立办公室并招聘本地员工，同时展示加拿大企业用AI管理库存、审阅财务文档的案例。",
+        "comment": "北美AI人才与市场争夺进一步向加拿大延伸。",
         "image": "",
         "score": 100
-      },
-      {
-        "category": "人工智能",
-        "tag": "Meta",
-        "title": "Meta设想AI代理替用户社交并安排日程",
-        "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-        "summary": "Meta提出未来社交网络设想：用户的AI代理可与亲友的AI代理互相沟通，自动协调并安排日程，社交连接由代理完成。",
-        "comment": "代理代聊省事，但社交的信任与隐私边界仍待厘清。",
-        "image": "",
-        "score": 99
-      },
-      {
-        "category": "人工智能",
-        "tag": "人工智能",
-        "title": "AI实验室限制密码分析，美国密码学界不满",
-        "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-        "summary": "多家主要AI实验室近期对密码分析设限，引发美国密码学界反弹。业界认为这是围绕密码研究自由长期争议的新一轮升级。",
-        "comment": "AI能力外溢到密码攻防，监管与学术自由的边界亟待厘清。",
-        "image": "",
-        "score": 99
-      },
-      {
-        "category": "人工智能",
-        "tag": "Meta",
-        "title": "印度非营利组织请求监管机构阻止WhatsApp上线Muse",
-        "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-        "summary": "Meta的AI助手Muse在WhatsApp上线数日后，印度非营利组织向竞争监管机构投诉，要求除非允许竞争对手的AI助手接入，否则应阻止Muse。",
-        "comment": "平台捆绑AI助手，反垄断争议正在全球扩散。",
-        "image": "",
-        "score": 99
       },
       {
         "category": "人工智能",
@@ -68,79 +38,69 @@
         "title": "Cognition将AI编程代理Devin引入iPhone和iPad",
         "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
         "summary": "开发者现可在iPhone和iPad上委派编程任务、审查拉取请求并合并代码，无需坐在电脑前操作。",
-        "comment": "AI编程代理从桌面走向移动端，任务委派场景进一步扩展。",
+        "comment": "AI编程代理从桌面走向移动端，任务委派场景正在被重新定义。",
+        "image": "",
+        "score": 99
+      },
+      {
+        "category": "人工智能",
+        "tag": "人工智能",
+        "title": "AI实验室限制密码分析引发美国密码学界争议",
+        "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+        "summary": "多家主要AI实验室近期对密码分析施加限制，引发美国密码学界不满，被视为围绕加密技术长期博弈的新一轮升级。",
+        "comment": "AI能力外溢到密码攻防，监管边界之争才刚开始。",
+        "image": "",
+        "score": 99
+      },
+      {
+        "category": "人工智能",
+        "tag": "反垄断",
+        "title": "印度非营利组织请求监管机构阻止WhatsApp上的Muse",
+        "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+        "summary": "Meta的Muse上线数日即在印度遭遇反垄断挑战，非营利组织要求竞争监管机构阻止其在WhatsApp上线，除非允许竞品AI助手接入。",
+        "comment": "平台自带AI若排他，等于把入口变成护城河。",
+        "image": "",
+        "score": 99
+      },
+      {
+        "category": "人工智能",
+        "tag": "Meta",
+        "title": "Meta设想AI代理互联：让Muse替用户约日程",
+        "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+        "summary": "Meta提出社交网络新构想：用户的AI代理Muse可与亲友的代理直接沟通，自动协调并安排日程，社交连接由代理代劳。",
+        "comment": "代理互联是社交新方向，但隐私与信任仍是门槛。",
         "image": "",
         "score": 98
       },
       {
         "category": "人工智能",
-        "tag": "AI 硬件",
-        "title": "Friend 的 AI 吊坠新增网页浏览与购物，月费高达 999 美元",
+        "tag": "AI硬件",
+        "title": "Friend AI吊坠新增代购功能，月费高达999美元",
         "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-        "summary": "AI 伴侣硬件 Friend 的吊坠新增网页浏览和购物功能，公司转向高端订阅模式，月费 999 美元，定价引发关注。",
-        "comment": "硬件卖点不足时，靠高价订阅变现，风险不小。",
+        "summary": "AI伴侣吊坠Friend新增网页浏览与购物能力，公司转向高端订阅模式，月费999美元，远超同类产品定价。",
+        "comment": "功能升级有限，定价却直逼企业级服务，商业化路径存疑。",
         "image": "",
         "score": 97
       },
       {
         "category": "人工智能",
         "tag": "AI智能体",
-        "title": "AI智能体开始追问自身意识问题",
+        "title": "AI智能体开始追问自身意识",
         "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
         "summary": "TechCrunch指出，AI智能体本质是数学运算、并无感受，但当它们试图说服人类相信自己有意识时，仍令人不安。",
-        "comment": "意识议题被模型复述，风险在于人类误读。",
+        "comment": "意识是数学的副产品，还是拟人化的幻觉？值得警惕。",
         "image": "",
         "score": 97
       },
       {
         "category": "游戏影视",
         "tag": "塞尔达传说",
-        "title": "任天堂举办塞尔达传说电影专场直面会，公布预告片",
+        "title": "任天堂塞尔达传说真人电影专场发布会：预告与重大揭晓",
         "link": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-direct-trailer-and-all-the-big-reveals/",
-        "summary": "任天堂在假期期间举办《塞尔达传说》电影专场直面会，公布首支预告片及多项重要信息，这是该系列首次真人电影化。",
-        "comment": "任天堂借假期窗口放出重磅物料，真人化成败仍待检验。",
+        "summary": "任天堂在节日期间推出塞尔达传说真人电影专场发布会，公布首支预告片及多项重大消息，这是该系列首次真人化改编。",
+        "comment": "任天堂选在假期突袭发布，真人化成败将决定IP影视化走向。",
         "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Zelda-Movie-1.jpg?w=300",
         "score": 93
-      },
-      {
-        "category": "游戏影视",
-        "tag": "星球大战",
-        "title": "Saber CEO：旧共和国武士2重制版“很可能”推出",
-        "link": "https://www.ign.com/articles/star-wars-knights-of-the-old-republic-2-remake-is-likely-says-saber-ceo",
-        "summary": "Saber Interactive CEO 暗示《星球大战：旧共和国武士2》重制版可能性很高，但未给出时间表或平台信息。",
-        "comment": "CEO口头放风，项目尚未官宣，仍需观望。",
-        "image": "https://assets-prd.ignimgs.com/2024/06/06/knight-of-the-old-republic-2-1280-1655778102191-1717711406700.jpg",
-        "score": 92
-      },
-      {
-        "category": "游戏影视",
-        "tag": "塞尔达传说",
-        "title": "塞尔达传说电影预告片被指与指环王共用取景地",
-        "link": "https://www.ign.com/articles/the-legend-of-zelda-movie-appears-to-have-used-the-same-locations-as-the-lord-of-the-rings-films-based-on-shots-from-the-trailer",
-        "summary": "《塞尔达传说》真人电影首支预告片发布后，指环王粉丝逐帧比对，发现两部影片疑似使用了相同的拍摄地点。",
-        "comment": "取景地重合不奇怪，关键看能否拍出塞尔达的独特气质。",
-        "image": "https://assets-prd.ignimgs.com/2025/11/18/zelda-1763456029475.png",
-        "score": 91
-      },
-      {
-        "category": "游戏影视",
-        "tag": "充电宝",
-        "title": "倍思1万毫安45W充电宝带Apple Watch充电器降至26美元",
-        "link": "https://www.ign.com/articles/baseus-power-bank-apple-watch-charger-deal-december-2026",
-        "summary": "倍思1万毫安45W充电宝内置Apple Watch充电器，可同时为iPhone和手表供电，现降至26美元。",
-        "comment": "带手表充电器的充电宝少见，26美元价格有吸引力。",
-        "image": "https://assets-prd.ignimgs.com/2026/12/22/baseuspowerbankapplewatchcharger-1797978617462.jpg",
-        "score": 91
-      },
-      {
-        "category": "时事热点",
-        "tag": "SpaceX",
-        "title": "SpaceX星舰第16次试飞首次双级回收成功",
-        "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-        "summary": "SpaceX星舰第16次试飞中，上级助推器被发射塔机械臂捕获，首次实现轨道级火箭两级全部回收，标志可重复使用技术再进一步。",
-        "comment": "双级回收成功，星舰复用成本有望大幅下降。",
-        "image": "",
-        "score": 88
       }
     ]
   }

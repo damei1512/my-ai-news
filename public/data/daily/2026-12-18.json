@@ -5,20 +5,10 @@
       {
         "category": "人工智能",
         "tag": "OpenAI",
-        "title": "OpenAI测量AI研究中的人类监督",
+        "title": "OpenAI 测量人类对 AI 研究代理的监督",
         "link": "https://openai.com/index/human-oversight-of-ai-research",
-        "summary": "OpenAI发布研究，测量AI研究中的人类监督，追踪Codex在设计实验时所做的决策，以及研究人员能识别这些决策的频率。",
-        "comment": "AI代理参与科研，人类监督能否跟上，是关键问题。",
-        "image": "",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
-        "tag": "OpenAI",
-        "title": "OpenAI 详解 ChatGPT 智能界面构建方式",
-        "link": "https://openai.com/index/how-we-built-intelligent-ui",
-        "summary": "OpenAI 介绍 ChatGPT 智能界面的实现：采用新的响应格式、服务端编译器、客户端运行时与平台原生渲染器，让模型输出直接驱动界面组件。",
-        "comment": "模型输出与界面渲染打通，交互式生成式 UI 迈出关键一步。",
+        "summary": "OpenAI 发布研究，量化人类对 Codex 在实验设计中所做决策的监督程度，并统计研究人员识别这些决策的频率。",
+        "comment": "代理参与科研已成常态，监督可测比口号更重要。",
         "image": "",
         "score": 100
       }
