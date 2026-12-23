@@ -5,20 +5,20 @@
       {
         "category": "人工智能",
         "tag": "OpenAI",
-        "title": "OpenAI 测量 AI 研究代理中的人类监督",
+        "title": "OpenAI 测量人类对 AI 研究代理的监督",
         "link": "https://openai.com/index/human-oversight-of-ai-research",
-        "summary": "OpenAI 发布研究，量化 Codex 在设计实验时所做的决策，并统计研究人员能识别这些决策的比例，以评估代理式 AI 研究中的人类监督程度。",
-        "comment": "监督不能只靠事后抽查，需嵌入代理决策流程。",
+        "summary": "OpenAI 发布研究，测量人类对 AI 研究代理的监督程度：追踪 Codex 在设计实验时做出的决策，以及研究人员能识别出这些决策的频率。",
+        "comment": "监督能否跟上代理决策速度，是 AI 研究治理的关键。",
         "image": "",
         "score": 100
       },
       {
         "category": "人工智能",
         "tag": "OpenAI",
-        "title": "OpenAI详解ChatGPT智能UI的构建方式",
+        "title": "OpenAI详解ChatGPT智能UI构建方式",
         "link": "https://openai.com/index/how-we-built-intelligent-ui",
-        "summary": "OpenAI介绍ChatGPT智能UI的实现：采用新的响应格式、服务端编译器、客户端运行时和平台原生渲染器，使界面能按需生成。",
-        "comment": "智能UI把界面生成纳入模型输出，交互形态或将改变。",
+        "summary": "OpenAI介绍ChatGPT智能UI的实现：采用新响应格式、服务端编译器、客户端运行时和平台原生渲染器，让模型输出直接生成界面。",
+        "comment": "模型输出与界面渲染打通，是AI应用形态的关键一步。",
         "image": "",
         "score": 100
       }
