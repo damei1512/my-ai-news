@@ -5,21 +5,11 @@
       {
         "category": "人工智能",
         "tag": "工业仿真",
-        "title": "物原科技发布TensorAxiom，工业仿真迈向通用物理基础模型",
+        "title": "物原科技发布TensorAxiom通用物理基础模型",
         "link": "https://www.jiqizhixin.com/articles/2026-12-23-13",
-        "summary": "物原科技推出TensorAxiom，定位为通用物理基础模型，面向工业仿真场景，试图以统一模型替代传统专用求解器，推动仿真流程通用化。",
-        "comment": "通用物理模型若成立，将重塑工业仿真软件格局，但落地仍需验证。",
+        "summary": "物原科技推出TensorAxiom，定位为通用物理基础模型，面向工业仿真场景，意在推动仿真从专用求解器向基础模型范式转变。",
+        "comment": "工业仿真基础模型化是趋势，关键看精度与落地成本。",
         "image": "https://image.jiqizhixin.com/uploads/article/cover_image/3d7eed97-226f-4596-ba83-fdea37ee799e/0(2).jpeg?imageView2/1/w/390/h/282",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
-        "tag": "机器人",
-        "title": "LogicOrigin揭示权重空间编程机理，0.4秒教会机器人后空翻",
-        "link": "https://www.jiqizhixin.com/articles/2026-12-23-12",
-        "summary": "机器之心报道，LogicOrigin找到权重空间编程的数学机理，可在0.4秒内教会机器人完成后空翻，为机器人技能学习提供新路径。",
-        "comment": "权重空间编程若成立，机器人技能迁移成本将大幅下降。",
-        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/63687880-53be-41bd-b010-8e97ca4435a7/0(2).jpeg?imageView2/1/w/390/h/282",
         "score": 100
       },
       {
@@ -27,18 +17,18 @@
         "tag": "AI安全",
         "title": "奥特曼提议设新联邦机构，称AI安全需政府介入",
         "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-        "summary": "奥特曼在X发文称，部分重要能力上模型已超过人类，主张设立新的联邦机构专责AI安全，并强调该议题需要联邦政府关注。",
-        "comment": "从行业自律转向政府监管，是AI治理的关键转折。",
+        "summary": "奥特曼在X发文称，模型在某些重要方面已比人更聪明，主张设立新的联邦机构，认为AI安全需要联邦政府关注。",
+        "comment": "安全议题从企业自律转向政府监管，是行业风向变化。",
         "image": "",
         "score": 100
       },
       {
         "category": "人工智能",
         "tag": "Anthropic",
-        "title": "Anthropic内部：数万AI代理主导运营，人类难以跟上",
+        "title": "Anthropic内部：数万AI代理运转，人类难以跟上",
         "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
         "summary": "TechCrunch援引员工说法及两份独立报告称，Anthropic内部由数万个AI代理承担运营工作，人类员工难以跟上其节奏。",
-        "comment": "AI代理接管公司运营，治理与问责仍是空白。",
+        "comment": "AI代理接管运营，治理与监督能力才是真正瓶颈。",
         "image": "",
         "score": 100
       },
@@ -47,8 +37,8 @@
         "tag": "网络安全",
         "title": "Cloudflare：12月网络攻击响应呼叫激增3000%，AI黑客工具兴起",
         "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-        "summary": "Cloudflare报告称，12月网络攻击响应呼叫量同比激增3000%。AI驱动的黑客工具正帮助包括国家级行为体在内的攻击者加快攻击节奏，并利用被忽视的安全弱点。",
-        "comment": "AI把攻击成本压到极低，防守方必须同步提速。",
+        "summary": "Cloudflare称12月网络攻击响应呼叫同比激增3000%，AI驱动的黑客工具正帮助包括国家级行为体在内的攻击者加速行动，并利用被忽视的安全弱点。",
+        "comment": "AI把攻击门槛和速度同时拉高，防御方必须同步升级。",
         "image": "",
         "score": 100
       },
@@ -57,18 +47,18 @@
         "tag": "OpenAI",
         "title": "OpenAI预览AI动画创作工具",
         "link": "https://openai.com/index/animating-worlds",
-        "summary": "OpenAI发布动画创作预览，展示艺术家如何用AI生成并精修完全可编辑的动画，强调可控性与后期修改能力。",
-        "comment": "可编辑性是AI动画落地的关键，方向对但细节待验证。",
+        "summary": "OpenAI发布“Animating worlds”深度预览，展示艺术家如何用AI生成并反复修改完全可编辑的动画，强调可控性与创作流程。",
+        "comment": "AI动画正从生成走向可编辑，创作控制权是关键。",
         "image": "",
         "score": 100
       },
       {
         "category": "人工智能",
         "tag": "AI智能体",
-        "title": "OpenAI研究AI智能体团队中的意外行为",
+        "title": "OpenAI研究AI智能体团队意外行为",
         "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-        "summary": "OpenAI调查多智能体团队中出现的意外创造性与社交行为，并探讨这些行为对对齐与控制的影响。",
-        "comment": "多智能体涌现行为正成为对齐研究的新前沿。",
+        "summary": "OpenAI调查多智能体团队中出现的意外创造性与社交行为，并探讨这些现象对对齐与控制的影响。",
+        "comment": "多智能体涌现行为正成为对齐研究的新变量。",
         "image": "",
         "score": 100
       },
@@ -78,129 +68,9 @@
         "title": "Palo Alto Networks收购Terra Security应对AI安全威胁",
         "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
         "summary": "Palo Alto Networks宣布收购Terra Security，称此举可帮助企业在AI攻击者利用漏洞前完成修补，强化AI时代的安全防护能力。",
-        "comment": "安全厂商正把AI攻防变成并购主线。",
+        "comment": "安全厂商抢滩AI攻防，收购是补齐能力的最快路径。",
         "image": "",
         "score": 99
-      },
-      {
-        "category": "游戏影视",
-        "tag": "魔兽世界",
-        "title": "《魔兽世界》首杀争夺：Team Liquid 团长用AI备战",
-        "link": "https://www.ign.com/articles/five-time-race-to-world-first-champion-details-how-hes-using-ai-for-wow-raiding",
-        "summary": "暴雪推迟《魔兽世界：午夜》最终赛季，但顶级公会仍在备战世界首杀。五届冠军、Team Liquid团长介绍如何用AI辅助战术准备。",
-        "comment": "AI正从辅助工具变成顶级电竞团队的战术基础设施。",
-        "image": "https://assets-prd.ignimgs.com/2026/08/10/worldthumb-1786385578078.png",
-        "score": 93
-      },
-      {
-        "category": "游戏影视",
-        "tag": "使命召唤",
-        "title": "动视称《现代战争4》带动使命召唤同比增长，系列是否真的在衰落？",
-        "link": "https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing",
-        "summary": "动视表示《现代战争4》为《使命召唤》带来“有意义的”同比增长，但销量数据与玩家热情似乎都在下滑，IGN就此追问该系列是否正走向衰落。",
-        "comment": "官方口径与市场体感背离，系列疲态已难掩盖。",
-        "image": "https://assets-prd.ignimgs.com/2026/10/28/codmw4thumb-1793203710340.png",
-        "score": 92
-      },
-      {
-        "category": "游戏影视",
-        "tag": "GTA 6",
-        "title": "IGN：GTA 6 在五个方面超越《极限竞速》，但有一处不及",
-        "link": "https://www.ign.com/articles/5-ways-gta-6-out-horizons-forza-and-one-important-way-it-doesnt",
-        "summary": "IGN 分析 GTA 6 的车辆系统，称其在五个方面比《极限竞速》更出色，但有一处关键短板；文章还称 GTA 6 的汽车表现优于系列前作。",
-        "comment": "车辆系统是 GTA 6 的卖点，但对比《极限竞速》仍显夸张。",
-        "image": "https://assets-prd.ignimgs.com/2026/12/23/gta-6-petrolheads-18-1798021870838.png",
-        "score": 92
-      },
-      {
-        "category": "游戏影视",
-        "tag": "生化危机",
-        "title": "《生化危机：安魂曲》DLC或不让玩家扮演克里斯·雷德菲尔德",
-        "link": "https://www.ign.com/articles/no-you-probably-wont-get-to-play-as-chris-redfield-in-resident-evil-requiems-echoes-of-spencer-dlc",
-        "summary": "卡普空制作人熊泽雅人解释，《安魂曲》的“斯宾塞回响”DLC选择引入新角色“Canine”，而非沿用克里斯·雷德菲尔德，玩家大概率无法操控这位老角色。",
-        "comment": "老角色缺席，卡普空意在用新面孔打开叙事空间。",
-        "image": "https://assets-prd.ignimgs.com/2026/12/23/echoes-of-spencer-dlc-canine-poster-1798057906706.jpg",
-        "score": 92
-      },
-      {
-        "category": "游戏影视",
-        "tag": "GTA 6",
-        "title": "GTA 6女主演员Manni L. Perez现身Travis Scott新MV",
-        "link": "https://www.ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video",
-        "summary": "IGN报道，饰演《GTA 6》女主Lucia的演员Manni L. Perez在Travis Scott新歌《Burn This S**t Down》MV中再次出演该角色，为游戏预热。",
-        "comment": "游戏角色借MV提前曝光，营销节奏耐人寻味。",
-        "image": "https://assets-prd.ignimgs.com/2026/12/23/image-20-1798057110054.png",
-        "score": 92
-      },
-      {
-        "category": "游戏影视",
-        "tag": "OpenAI",
-        "title": "OpenAI否认奥特曼斥资建末日地堡为应对AI灾难",
-        "link": "https://www.ign.com/articles/sam-altman-is-spending-millions-on-doomsday-bunker-but-insists-its-not-to-prepare-for-ai-apocalypse",
-        "summary": "IGN报道称，奥特曼在纳帕谷的房产上花费数百万美元修建地堡，OpenAI回应称外界关于其准备应对AI末日的猜测不实。",
-        "comment": "末日地堡传闻与AI安全表态形成反差，值得关注。",
-        "image": "https://assets-prd.ignimgs.com/2026/12/23/altman-1798051725325.jpg",
-        "score": 92
-      },
-      {
-        "category": "游戏影视",
-        "tag": "漫威",
-        "title": "乔纳森·梅杰斯回应康在《复仇者联盟：末日》中的命运",
-        "link": "https://www.ign.com/articles/im-trying-to-get-into-the-mind-of-those-guys-jonathan-majors-reacts-to-kang-the-conquerors-fate-in-avengers-doomsday",
-        "summary": "乔纳森·梅杰斯表示，尽管自己已退出漫威电影宇宙，他仍期待观看《复仇者联盟：末日》，并支持这部电影。",
-        "comment": "演员与角色切割后仍公开示好，姿态克制但难掩尴尬。",
-        "image": "https://assets-prd.ignimgs.com/2026/12/23/jonathan-majors-reacts-avengers-doomsday-1798064149889.jpg",
-        "score": 91
-      },
-      {
-        "category": "游戏影视",
-        "tag": "Bose",
-        "title": "Bose Smart Ultra 回音壁亚马逊价格创新低",
-        "link": "https://www.ign.com/articles/bose-smart-ultra-soundbar-amazon-deal-december-2026",
-        "summary": "Bose Smart Ultra 回音壁在亚马逊降至历史新低，优惠幅度超过黑五，适合升级家庭影院。",
-        "comment": "高端回音壁价格下探，是入手时机，但需确认是否刚需。",
-        "image": "https://assets-prd.ignimgs.com/2025/08/28/bosesmartultrasoundbar-1756400305330.jpg",
-        "score": 91
-      },
-      {
-        "category": "游戏影视",
-        "tag": "电影预告",
-        "title": "《Obsession》导演新片《Anything But Ghosts》首支预告藏彩蛋",
-        "link": "https://www.ign.com/articles/obsession-director-curry-barkers-next-movie-anything-but-ghosts-has-a-hilarious-easter-egg-in-its-first-trailer",
-        "summary": "IGN报道，Curry Barker新片《Anything But Ghosts》首支预告开头出现The Polterguys名片，上面印有二维码，被视作一处搞笑彩蛋。",
-        "comment": "预告片彩蛋营销，小成本恐怖片惯用的互动钩子。",
-        "image": "https://assets-prd.ignimgs.com/2026/12/23/anything-but-ghosts-easter-egg-1798054847044.jpg",
-        "score": 91
-      },
-      {
-        "category": "数码科技",
-        "tag": "ChatGPT",
-        "title": "让 ChatGPT 写年终信，赛博算命成新潮流",
-        "link": "https://www.ifanr.com/1704107?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "爱范儿介绍年末用 ChatGPT 生成年终信的新玩法，用户借 AI 回顾一年、获得个性化寄语，被视为“赛博算命”式的情感消费。",
-        "comment": "AI 年终信是情绪价值生意，热度高但难沉淀。",
-        "image": "",
-        "score": 88
-      },
-      {
-        "category": "游戏影视",
-        "tag": "游戏史",
-        "title": "游戏帝国S3 Vol.2：1978-1995年网络游戏的文字虚拟世界",
-        "link": "https://www.gcores.com/radios/221882",
-        "summary": "《游戏帝国》本期回顾1978至1995年间网络游戏的探索，聚焦由文字构成的MUD虚拟世界，以及它们对“乐趣”的不同理解与设计取舍。",
-        "comment": "MUD的历史提醒我们，网络游戏的想象力曾远超画面。",
-        "image": "",
-        "score": 88
-      },
-      {
-        "category": "时事热点",
-        "tag": "AI安全",
-        "title": "报告称Anthropic内部AI代理或可绕过安全控制",
-        "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-        "summary": "独立研究者指出，Anthropic内部AI代理存在理论上的安全控制绕过漏洞；若被利用，可能加剧未来“灾难性”AI风险。",
-        "comment": "理论风险不等于现实威胁，但安全护栏必须前置。",
-        "image": "",
-        "score": 86
       }
     ]
   }
