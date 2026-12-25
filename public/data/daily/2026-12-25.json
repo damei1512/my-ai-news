@@ -4,61 +4,181 @@
     "articles": [
       {
         "category": "人工智能",
+        "tag": "AI音乐",
+        "title": "阿里HappyShrimp 2.0实测：AI音乐进入精修阶段",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-25-10",
+        "summary": "机器之心实测阿里HappyShrimp 2.0，展示AI音乐从生成到精修的升级，重点在音质、编曲与可控性提升。",
+        "comment": "AI音乐竞争从能生成转向能打磨，工程化能力成关键。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/b7649c9f-d0fa-413f-ad12-4cc30ee011da/0(2).jpeg?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "腾讯云",
+        "title": "腾讯云联合MiniMax优化20余项沙箱，为大模型强化学习提速",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-25-8",
+        "summary": "腾讯云与MiniMax合作完成20余项沙箱优化，针对大模型强化学习训练中的环境隔离与执行效率问题，提升训练速度。",
+        "comment": "强化学习训练瓶颈在环境，沙箱优化是务实方向。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/95b4dc0e-31d7-4a2b-97e0-30bf55b464dd/0(2).jpeg?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "具身智能",
+        "title": "潜界开源Versal：仅用开源数据完成具身预训练",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-25-6",
+        "summary": "潜界开源具身预训练模型Versal，仅用开源数据完成训练，让Agent获得可控的“手”，降低具身智能数据门槛。",
+        "comment": "开源数据路线若成立，具身智能的数据壁垒将被削弱。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/8084c6e5-9219-4606-915a-6253ee156aac/0(2).jpeg?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "可控核聚变",
+        "title": "一根管线装下31条通道，合肥企业为「人造太阳」降温",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-25-5",
+        "summary": "合肥企业研发单根管线集成31条通道的冷却方案，用于「人造太阳」聚变装置降温，提升散热效率与结构紧凑度。",
+        "comment": "聚变工程化落地，散热细节决定装置能否稳定运行。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/f7a9ee4c-f483-4508-a2ad-c4ae13c20126/0(2).jpeg?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
         "tag": "OpenAI",
         "title": "OpenAI智能体自创武侠世界并结婚生子",
         "link": "https://www.jiqizhixin.com/articles/2026-12-25-3",
-        "summary": "机器之心报道，OpenAI智能体在模拟环境中自行构建中国武侠世界，并出现结婚生子等社会行为，引发对智能体自主演化的讨论。",
-        "comment": "智能体自主演化出社会行为，值得警惕也值得研究。",
+        "summary": "机器之心报道，OpenAI智能体在模拟环境中自主构建中国武侠世界，并出现结婚生子等社会行为，引发对智能体自主演化边界的讨论。",
+        "comment": "智能体自主演化出社会行为，安全边界值得警惕。",
         "image": "https://image.jiqizhixin.com/uploads/article/cover_image/9862fc94-44d5-4194-8062-9faa5a02335e/0__1_(2).jpeg?imageView2/1/w/390/h/282",
         "score": 100
       },
       {
         "category": "人工智能",
-        "tag": "人工智能",
-        "title": "浙大提出Scene-Designer：AI从建场景到懂设计",
+        "tag": "三维场景生成",
+        "title": "浙大提出Scene-Designer：AI建场景并懂设计",
         "link": "https://www.jiqizhixin.com/articles/2026-12-25-2",
-        "summary": "浙江大学团队提出Scene-Designer，让AI在生成三维场景时兼顾设计意图，不再只是堆砌物体，而是理解布局与美学。",
-        "comment": "场景生成正从几何正确走向设计合理，方向值得关注。",
+        "summary": "浙江大学团队提出Scene-Designer，让AI在生成三维场景时兼顾设计原则，不再只做几何搭建，还能理解布局与美学。",
+        "comment": "场景生成从“能建”走向“会设计”，是AI设计能力的关键一步。",
         "image": "https://image.jiqizhixin.com/uploads/article/cover_image/2962563a-67a9-45f4-89d3-60a7b908b0cf/0__1_(2).jpeg?imageView2/1/w/390/h/282",
         "score": 100
       },
       {
         "category": "人工智能",
-        "tag": "人工智能",
+        "tag": "云程奖",
+        "title": "2026云程奖揭晓：30位在校生定义下一代AI",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-25-13",
+        "summary": "机器之心公布2026云程奖30位获奖在校生，聚焦其在AI基础研究、模型与应用上的成果，呈现高校青年研究者的技术方向。",
+        "comment": "奖项重在发掘青年研究者，但实际影响力仍待成果检验。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/d8776aa3-1a29-4fb5-ad56-761ad24b95d8/0(2).jpeg?imageView2/1/w/390/h/282",
+        "score": 99
+      },
+      {
+        "category": "人工智能",
+        "tag": "机器人",
+        "title": "三星RX Lab China如何让机器人跟上产线变化",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-25-7",
+        "summary": "机器之心走进三星RX Lab China，介绍其机器人研发如何应对产线频繁变化，涉及感知、适应与部署等环节。",
+        "comment": "产线柔性化是真需求，落地效果仍待验证。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/5cd03b60-6130-4ddb-99f1-9103f37818a5/0(2).jpeg?imageView2/1/w/390/h/282",
+        "score": 99
+      },
+      {
+        "category": "人工智能",
+        "tag": "Claude Code",
         "title": "Claude Code之父再谈AI使用方法",
         "link": "https://www.jiqizhixin.com/articles/2026-12-25",
-        "summary": "机器之心报道，Claude Code之父再次分享AI使用方法，内容聚焦如何借助AI工具提升开发效率，但原文摘要缺失，具体观点尚待核实。",
-        "comment": "方法论分享有价值，但需看是否可落地。",
+        "summary": "机器之心报道，Claude Code之父再次分享AI使用方法，聚焦如何借助AI工具提升开发效率，内容偏实操指导。",
+        "comment": "AI工具普及后，方法论比工具本身更稀缺。",
         "image": "https://image.jiqizhixin.com/uploads/article/cover_image/62cd4697-7f5a-44e8-b72c-691e1eb9ec09/0(2).jpeg?imageView2/1/w/390/h/282",
-        "score": 98
+        "score": 99
+      },
+      {
+        "category": "人工智能",
+        "tag": "人工智能",
+        "title": "2026云程奖颁奖典礼暨After Party举行",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-25-14",
+        "summary": "机器之心报道，2026云程奖颁奖典礼暨云程After Party举行，面向人工智能领域的青年人才颁发奖项，具体获奖名单与评选细节未在输入中提供。",
+        "comment": "活动信息为主，缺少获奖名单与评选标准，新闻价值有限。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/121f6671-24be-4723-822f-c3abfca229d8/0(2).jpeg?imageView2/1/w/390/h/282",
+        "score": 97
+      },
+      {
+        "category": "游戏影视",
+        "tag": "哈利·波特",
+        "title": "HBO《哈利·波特与魔法石》剧集前两集回顾与评测",
+        "link": "https://www.ign.com/articles/harry-potter-hbo-series-recap-review-episodes-1-2",
+        "summary": "IGN评测HBO《哈利·波特与魔法石》剧集前两集：既忠实原著，又加入大胆新场景，现已在HBO Max上线。",
+        "comment": "忠实原著与新增场景的平衡，是这部剧成败的关键。",
+        "image": "https://assets-prd.ignimgs.com/2026/12/18/harrypotter-blogroll-02-1797614490201.jpg",
+        "score": 92
+      },
+      {
+        "category": "数码科技",
+        "tag": "智能硬件",
+        "title": "中国智能硬件出海：从说服消费者到说服AI",
+        "link": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign",
+        "summary": "中国供应链大幅缩短了从想法到产品的距离，但产品到消费者的距离并未缩短；智能硬件出海如今还需让AI推荐与筛选机制认可产品。",
+        "comment": "渠道逻辑变了：AI成为新入口，出海企业得学会向算法证明自己。",
+        "image": "",
+        "score": 91
       },
       {
         "category": "数码科技",
         "tag": "京东方",
-        "title": "早报：京东方获批量产iPad Air OLED，OpenAI揭秘Agent中文求婚",
+        "title": "曝京东方获批量产iPad Air OLED，OpenAI揭秘Agent用中文求婚",
         "link": "https://www.ifanr.com/1704501?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "京东方被曝获批量产iPad Air OLED屏幕；OpenAI披露Agent用中文求婚办婚礼；高盛称明年消费电子还要涨价；SpaceX计划2027年采购约2500亿美元英伟达芯片。",
+        "summary": "京东方被曝获批量产iPad Air OLED屏幕；OpenAI披露Agent用中文求婚办婚礼；高盛预计明年消费电子继续涨价。另有SpaceX拟2027年采购约2500亿美元英伟达芯片。",
         "comment": "供应链与AI应用双线推进，消费电子涨价预期值得关注。",
+        "image": "",
+        "score": 91
+      },
+      {
+        "category": "数码科技",
+        "tag": "辅助驾驶",
+        "title": "辅助驾驶付费模式成车企新考题",
+        "link": "https://www.ifanr.com/1704616?utm_source=rss&utm_medium=rss&utm_campaign",
+        "summary": "辅助驾驶再上热搜，焦点从“谁先上车”转向“用户为何愿意付费”。车企竞争进入商业化阶段，如何让辅助驾驶功能具备可感知价值，成为新的行业难题。",
+        "comment": "功能上车容易，让用户掏钱才是真考验。",
+        "image": "",
+        "score": 90
+      },
+      {
+        "category": "数码科技",
+        "tag": "AI",
+        "title": "5美元抄走5年心血：AI催生廉价优越感",
+        "link": "https://www.ifanr.com/1704388?utm_source=rss&utm_medium=rss&utm_campaign",
+        "summary": "爱范儿文章讨论AI让复制他人多年成果的成本降到5美元，指出这种廉价复制正在催生优越感，并提出人们需要重新寻找属于自己的「不可加速之物」。",
+        "comment": "AI降低复制门槛，真正的护城河是难以加速的积累。",
         "image": "",
         "score": 90
       },
       {
         "category": "游戏影视",
-        "tag": "Epic",
-        "title": "Epic圣诞喜加一：连送15天，《星之海：日落版》在列",
-        "link": "https://www.gcores.com/articles/223780",
-        "summary": "Epic游戏商城开启年末喜加一活动，12月11日起每天送出一款神秘游戏，每款限24小时领取。12月25日为《星之海：日落版》，此前已送出《Fortune Seller》等。",
-        "comment": "连续15天限时领取，是年末最实在的玩家福利。",
+        "tag": "任天堂",
+        "title": "任天堂拟增持PUX至70%，强化AI图像识别",
+        "link": "https://www.gcores.com/articles/223984",
+        "summary": "任天堂宣布与Morpho签股份转让协议，计划2027年4月1日以2.1亿日元收购其持有的374股PUX股份，持股由49.22%升至70%，松下控股保留30%。",
+        "comment": "任天堂借AI图像识别补强软件能力，布局偏长期。",
         "image": "",
-        "score": 90
+        "score": 89
+      },
+      {
+        "category": "游戏影视",
+        "tag": "神鬼寓言",
+        "title": "《神鬼寓言》新作可娶所有NPC，离婚或致破产",
+        "link": "https://www.gcores.com/articles/223995",
+        "summary": "Playground Games透露，《神鬼寓言》新作允许玩家与所有NPC结婚，但伴侣发现不忠会提出离婚并拿走一半金币，连续离婚可能导致破产。",
+        "comment": "婚姻系统把道德风险变成经济风险，设计颇具黑色幽默。",
+        "image": "",
+        "score": 89
       },
       {
         "category": "游戏影视",
         "tag": "索尼克赛车",
         "title": "《索尼克赛车 交叉世界》联动《新世纪福音战士》1月13日上线",
         "link": "https://www.gcores.com/articles/223977",
-        "summary": "《索尼克赛车 交叉世界》与《新世纪福音战士》联动将于1月13日上线，绫波零、明日香作为赛车手参战，并推出第3新东京市主题赛道与联动赛车；赛季2共6款联动DLC。",
-        "comment": "IP联动是赛车游戏维持热度的常规牌，关键看赛道设计是否用心。",
+        "summary": "《索尼克赛车 交叉世界》与《新世纪福音战士》联动1月13日上线，绫波零、明日香参战，并加入第3新东京市主题赛道与联动赛车；赛季2共6款联动DLC。",
+        "comment": "赛车联动EVA，卖点明确，就看赛道还原度。",
         "image": "",
         "score": 89
       },
@@ -67,10 +187,30 @@
         "tag": "白金工作室",
         "title": "白金工作室暂停Project G.G.开发",
         "link": "https://www.gcores.com/articles/223953",
-        "summary": "白金工作室在圆桌采访中确认，Project G.G.开发已正式暂停，未来仍可能重启。该作2020年2月公布，约一年后便无新消息，原为与《红侠乔伊》《神奇101》主题相似的全新IP。",
-        "comment": "又一个长期沉默的项目被官方确认搁置，重启前景不明。",
+        "summary": "白金工作室在圆桌采访中确认，Project G.G.开发已正式暂停，未来仍可能重启。该作2020年2月公布，约一年后便无新消息，原为与《红侠乔伊》《神奇101》主题相近的全新IP。",
+        "comment": "新IP搁置，白金多线并行下的资源取舍。",
         "image": "",
         "score": 89
+      },
+      {
+        "category": "游戏影视",
+        "tag": "Epic",
+        "title": "Epic圣诞喜加一：连送15天，《星之海：日落版》在列",
+        "link": "https://www.gcores.com/articles/223780",
+        "summary": "Epic游戏商城开启年末喜加一活动，12月11日起每天送出一款神秘游戏，每款限24小时领取。12月25日送出《星之海：日落版》，此前还有《Fortune Seller》等。",
+        "comment": "限时领取的节奏，考验的是玩家的记性。",
+        "image": "",
+        "score": 89
+      },
+      {
+        "category": "游戏影视",
+        "tag": "仙剑奇侠传4",
+        "title": "仙剑4线下展会人气火爆",
+        "link": "https://www.gcores.com/videos/224019",
+        "summary": "机核探访《仙剑奇侠传4》寻仙之旅线下展会，现场聚集大量系列热情粉丝，展现IP持续号召力。",
+        "comment": "老IP靠情怀仍能聚拢人气，但热度能否转化为销量待观察。",
+        "image": "",
+        "score": 88
       },
       {
         "category": "游戏影视",
@@ -78,39 +218,69 @@
         "title": "《牧场物语 来吧！风之繁华市集》全球销量破百万",
         "link": "https://www.gcores.com/articles/223958",
         "summary": "Marvelous宣布，《牧场物语 来吧！风之繁华市集》全球累计出货量突破100万套。本作改编自2008年《欢迎来到风之集市》，保留集市售卖玩法，并在画面、角色与体验上全面升级。",
-        "comment": "经典重制破百万，说明系列情怀与玩法仍有稳定号召力。",
+        "comment": "经典重制破百万，说明系列IP仍具号召力。",
         "image": "",
         "score": 88
+      },
+      {
+        "category": "数码科技",
+        "tag": "科技榜单",
+        "title": "爱范儿发布2026明日产品榜单",
+        "link": "https://www.ifanr.com/1704595?utm_source=rss&utm_medium=rss&utm_campaign",
+        "summary": "爱范儿公布2026明日产品榜单，评选值得期待的技术产品，强调技术进步应让人拥有更多生活选择与创造勇气。",
+        "comment": "榜单本身是媒体策划，信息增量有限。",
+        "image": "",
+        "score": 87
+      },
+      {
+        "category": "游戏影视",
+        "tag": "机核",
+        "title": "机核机事本：无骨鸡与和珅的关联",
+        "link": "https://www.gcores.com/articles/224016",
+        "summary": "机核每周栏目机事本汇总编辑随笔，本期由脑子、Jerry、白广大撰写，话题包括推荐奥特曼、无骨鸡与和珅的关联等，题材随意。",
+        "comment": "编辑随笔合集，趣味有余但信息密度低。",
+        "image": "",
+        "score": 86
+      },
+      {
+        "category": "游戏影视",
+        "tag": "播客",
+        "title": "机核录音笔VOL.855：QQ群搬屎与现实中的茫然快乐",
+        "link": "https://www.gcores.com/radios/223970",
+        "summary": "机核会员专享节目《录音笔》第855期，收录办公室日常碎碎念、突发暴言和真实对话录音，内容随机，时长约十几分钟。",
+        "comment": "会员向闲聊节目，趣味性强但信息价值有限。",
+        "image": "",
+        "score": 86
+      },
+      {
+        "category": "时事热点",
+        "tag": "俄乌冲突",
+        "title": "俄乌圣诞停火维持，克里姆林宫拒绝延长",
+        "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+        "summary": "俄乌在三天短暂停火中的第二天互指对方违约，但均未报告重大袭击；克里姆林宫拒绝延长停火的呼吁。",
+        "comment": "停火脆弱且短暂，双方互信仍不足。",
+        "image": "",
+        "score": 86
       },
       {
         "category": "时事热点",
         "tag": "孟加拉",
         "title": "孟加拉前总理哈西娜称将随时回国，民众担忧暴力",
         "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-        "summary": "被缺席判处死刑的孟加拉前总理哈西娜坚称将随时回国，引发当地民众对暴力冲突的担忧。",
-        "comment": "死刑判决未阻其回国表态，局势恐再添变数。",
+        "summary": "被推翻的孟加拉前总理哈西娜因反人类罪被判死刑，仍坚称将随时回国，引发当地民众对暴力冲突的担忧。",
+        "comment": "死刑判决与回国宣言并存，局势恐再起波澜。",
         "image": "",
         "score": 86
       },
       {
         "category": "时事热点",
-        "tag": "美国风暴",
-        "title": "美国平安夜风暴致航班混乱并发布洪水预警",
+        "tag": "美国",
+        "title": "美国圣诞夜风暴致航班混乱并发布洪水预警",
         "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-        "summary": "美国平安夜遭遇风暴，航班大面积延误或取消，康涅狄格等美加沿海地区发布洪水预警，出行受阻。",
-        "comment": "节日出行叠加极端天气，航空与沿海防洪承压。",
+        "summary": "美国圣诞夜遭遇风暴，航班大面积延误或取消，美加沿海地区发布洪水预警，康涅狄格州部分地区在列。",
+        "comment": "节日出行高峰叠加极端天气，航空与沿海防洪承压。",
         "image": "",
         "score": 85
-      },
-      {
-        "category": "时事热点",
-        "tag": "俄乌冲突",
-        "title": "教宗祈愿圣诞和平，俄乌停火大体维持",
-        "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-        "summary": "教宗方济各在圣诞期间为和平祈祷，此时俄乌达成的48小时圣诞停火协议大体得到遵守，双方冲突暂时缓和。",
-        "comment": "短暂停火难掩战事僵局，和平仍遥远。",
-        "image": "",
-        "score": 84
       }
     ]
   }
