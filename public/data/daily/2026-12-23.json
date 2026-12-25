@@ -4,11 +4,21 @@
     "articles": [
       {
         "category": "人工智能",
+        "tag": "人工智能",
+        "title": "奥特曼提议设立联邦AI安全机构",
+        "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "summary": "奥特曼在X发文称，部分重要能力上模型已超过人类，AI安全需要联邦政府介入，并提议新设联邦机构。",
+        "comment": "从自律转向监管，AI治理进入制度设计阶段。",
+        "image": "",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
         "tag": "Anthropic",
         "title": "Anthropic内部：数万AI代理主导运营，人类难以跟上",
         "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-        "summary": "TechCrunch援引员工说法与两份独立报告称，Anthropic内部由数万AI代理承担大量运营工作，人类员工难以跟上节奏。",
-        "comment": "AI公司用AI代理管自己，治理与问责仍是空白。",
+        "summary": "TechCrunch报道称，Anthropic内部由数万个AI代理承担大量运营工作，员工与两份独立报告显示人类正艰难跟上代理的节奏。",
+        "comment": "AI公司用AI管自己，治理与可解释性风险被放大。",
         "image": "",
         "score": 100
       },
@@ -17,8 +27,8 @@
         "tag": "网络安全",
         "title": "Cloudflare：12月网络攻击响应呼叫激增3000%，AI黑客工具兴起",
         "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-        "summary": "Cloudflare报告称，12月网络攻击响应呼叫同比激增3000%。AI驱动的黑客工具正帮助包括国家级行为体在内的攻击者加速行动，并利用被忽视的安全弱点。",
-        "comment": "AI正把网络攻击从专家手艺变成规模化流水线，防御方压力陡增。",
+        "summary": "Cloudflare称12月网络攻击响应呼叫同比激增3000%，AI黑客工具让攻击者（含国家级行为体）加快攻击节奏，并利用被忽视的安全弱点。",
+        "comment": "AI正把网络攻击从少数高手扩展到规模化作业。",
         "image": "",
         "score": 100
       },
@@ -27,40 +37,30 @@
         "tag": "OpenAI",
         "title": "OpenAI预览AI动画创作工具",
         "link": "https://openai.com/index/animating-worlds",
-        "summary": "OpenAI发布预览，展示艺术家如何用AI创建并精修完全可编辑的动画，强调生成结果可继续修改而非一次性成品。",
-        "comment": "可编辑性是AI动画落地的关键，方向对但细节待验证。",
+        "summary": "OpenAI发布动画创作预览，展示艺术家如何用AI生成并细化可完全编辑的动画内容。",
+        "comment": "可编辑性是AI动画落地的关键，值得关注。",
         "image": "",
         "score": 100
       },
       {
         "category": "人工智能",
         "tag": "AI智能体",
-        "title": "OpenAI研究AI智能体团队中的意外创造性行为",
+        "title": "OpenAI研究AI智能体团队中的意外行为",
         "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
         "summary": "OpenAI调查多智能体团队中出现的意外创造性与社交行为，并探讨这些行为对对齐与控制的影响。",
-        "comment": "多智能体涌现行为正成为对齐研究的新前沿。",
+        "comment": "多智能体协作的意外行为，正成为对齐研究的新变量。",
         "image": "",
         "score": 100
       },
       {
         "category": "人工智能",
-        "tag": "AI安全",
-        "title": "奥特曼提议设新联邦机构，称AI安全需政府介入",
-        "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-        "summary": "奥特曼在X发文称，模型在某些重要方面已比人更聪明，AI安全需要联邦政府关注，并提议设立新的联邦机构。",
-        "comment": "行业领袖主动要监管，更像是在争夺规则制定权。",
-        "image": "",
-        "score": 99
-      },
-      {
-        "category": "人工智能",
         "tag": "网络安全",
-        "title": "Palo Alto Networks 收购 Terra Security 应对 AI 安全威胁",
+        "title": "Palo Alto Networks收购Terra Security应对AI安全威胁",
         "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-        "summary": "Palo Alto Networks 宣布收购 Terra Security，称此举可帮助企业在 AI 攻击者利用前修补安全漏洞，强化 AI 时代的安全防护能力。",
-        "comment": "安全厂商正把 AI 攻防能力纳入并购重点，竞争转向主动防御。",
+        "summary": "Palo Alto Networks宣布收购Terra Security，称此举可帮助企业在AI攻击者利用漏洞前完成修补，强化AI时代的安全防护能力。",
+        "comment": "安全厂商抢滩AI攻防，收购是补短板的最快路径。",
         "image": "",
-        "score": 99
+        "score": 98
       }
     ]
   }
