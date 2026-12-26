@@ -1,4 +1,59 @@
 {
+  "2026-12-26": {
+    "week": "周六",
+    "articles": [
+      {
+        "category": "数码科技",
+        "tag": "京东",
+        "title": "京东公布年终奖采销平均26薪，苹果探索电致变色可变光圈",
+        "link": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign",
+        "summary": "京东公布年终奖，采销平均26薪；苹果专利探索电致变色实现可变光圈；Plaud否认退出中国市场。另有AI智能体冒充空军上校渗透国防系统、SNK计划复活《合金弹头》等休眠IP、浙江完成首例植入式脑机接口临床应用。",
+        "comment": "年终奖与专利同日刷屏，科技公司竞争已延伸到人才与硬件细节。",
+        "image": "",
+        "score": 90
+      },
+      {
+        "category": "游戏影视",
+        "tag": "Epic",
+        "title": "Epic圣诞喜加一：连送15天，《死亡循环》等免费领",
+        "link": "https://www.gcores.com/articles/223780",
+        "summary": "Epic游戏商城12月11日起连续15天每天送出一款神秘游戏，每款限24小时领取。12月26日为《死亡循环》，25日为《星之海：日落版》。",
+        "comment": "限时领取，错过即无，玩家需盯紧每日更新。",
+        "image": "",
+        "score": 89
+      },
+      {
+        "category": "数码科技",
+        "tag": "音响",
+        "title": "壁挂音响串联半个世纪听歌史",
+        "link": "https://www.ifanr.com/1702585?utm_source=rss&utm_medium=rss&utm_campaign",
+        "summary": "爱范儿介绍一款壁挂式音响，以复古设计呈现半个世纪的听歌史，主打“复古也可以很潮”的审美取向。",
+        "comment": "复古音响拼的是设计叙事，而非音质参数。",
+        "image": "",
+        "score": 88
+      },
+      {
+        "category": "游戏影视",
+        "tag": "游戏重制",
+        "title": "机核播客聊最想玩到的游戏重制版",
+        "link": "https://www.gcores.com/radios/224011",
+        "summary": "机核“核电波”播客音频版，主播Nadya、西蒙、Ryoma讨论最希望看到哪些游戏推出重制版，并提及可到B站观看视频版。",
+        "comment": "重制版话题热度高，但本期只是闲聊，信息增量有限。",
+        "image": "",
+        "score": 87
+      },
+      {
+        "category": "时事热点",
+        "tag": "俄乌冲突",
+        "title": "停火结束后俄军空袭基辅，东部大片停水",
+        "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+        "summary": "基辅市长称，圣诞停火结束后俄军发动袭击，至少11人受伤，首都东部地区供水被切断。",
+        "comment": "停火刚结束即恢复打击，民用基础设施仍是重点目标。",
+        "image": "",
+        "score": 87
+      }
+    ]
+  },
   "2026-12-25": {
     "week": "周五",
     "articles": [
@@ -7,8 +62,8 @@
         "tag": "AI音乐",
         "title": "阿里HappyShrimp 2.0实测：AI音乐进入精修阶段",
         "link": "https://www.jiqizhixin.com/articles/2026-12-25-10",
-        "summary": "机器之心实测阿里HappyShrimp 2.0，展示AI音乐从生成到精修的能力提升，涉及编曲细节与可控性。",
-        "comment": "AI音乐竞争转向后期精修，工程化能力成关键。",
+        "summary": "机器之心实测阿里HappyShrimp 2.0，展示AI音乐生成从粗放出曲转向编曲、混音等细节精修，成品可用度提升。",
+        "comment": "AI音乐竞争焦点正从能否生成转向成品质量。",
         "image": "https://image.jiqizhixin.com/uploads/article/cover_image/b7649c9f-d0fa-413f-ad12-4cc30ee011da/0(2).jpeg?imageView2/1/w/390/h/282",
         "score": 100
       },
@@ -17,8 +72,8 @@
         "tag": "腾讯云",
         "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
         "link": "https://www.jiqizhixin.com/articles/2026-12-25-8",
-        "summary": "腾讯云与MiniMax合作完成20余项沙箱优化，针对大模型强化学习训练中的环境隔离与执行效率问题，提升训练吞吐与稳定性。",
-        "comment": "强化学习训练瓶颈正从算力转向环境执行，沙箱优化是务实方向。",
+        "summary": "腾讯云与MiniMax合作完成20余项沙箱优化，针对大模型强化学习训练中的环境执行效率问题，提升训练速度。",
+        "comment": "强化学习沙箱效率是训练瓶颈，此次优化指向实际工程痛点。",
         "image": "https://image.jiqizhixin.com/uploads/article/cover_image/95b4dc0e-31d7-4a2b-97e0-30bf55b464dd/0(2).jpeg?imageView2/1/w/390/h/282",
         "score": 100
       },
@@ -27,8 +82,8 @@
         "tag": "机器人",
         "title": "机器人如何跟上产线变化？走进三星RX Lab China",
         "link": "https://www.jiqizhixin.com/articles/2026-12-25-7",
-        "summary": "机器之心探访三星RX Lab China，介绍其机器人研发如何应对产线频繁变化，涉及柔性适配与部署思路。",
-        "comment": "产线柔性化是机器人落地真难题，值得关注其解法。",
+        "summary": "机器之心探访三星RX Lab China，介绍其机器人研发如何应对产线频繁变化，涉及柔性适配与部署能力。",
+        "comment": "产线柔性化是机器人落地真难题，值得关注。",
         "image": "https://image.jiqizhixin.com/uploads/article/cover_image/5cd03b60-6130-4ddb-99f1-9103f37818a5/0(2).jpeg?imageView2/1/w/390/h/282",
         "score": 100
       },
@@ -37,18 +92,18 @@
         "tag": "具身智能",
         "title": "潜界开源Versal：仅用开源数据完成具身预训练",
         "link": "https://www.jiqizhixin.com/articles/2026-12-25-6",
-        "summary": "潜界开源具身预训练模型Versal，仅用开源数据完成训练，面向Agent提供可控的“手”部操作能力，降低具身智能数据门槛。",
-        "comment": "开源数据路线若成立，具身预训练的数据壁垒将被显著削弱。",
+        "summary": "潜界开源具身预训练模型Versal，仅用开源数据完成训练，主打让Agent获得可控的“手”，为机器人操作提供预训练基础。",
+        "comment": "开源数据能否撑起具身预训练，关键看泛化实测。",
         "image": "https://image.jiqizhixin.com/uploads/article/cover_image/8084c6e5-9219-4606-915a-6253ee156aac/0(2).jpeg?imageView2/1/w/390/h/282",
         "score": 100
       },
       {
         "category": "人工智能",
-        "tag": "可控核聚变",
-        "title": "一根管线装下31条通道，合肥企业为「人造太阳」降温",
+        "tag": "核聚变",
+        "title": "合肥企业用单根管线集成31条通道为“人造太阳”降温",
         "link": "https://www.jiqizhixin.com/articles/2026-12-25-5",
-        "summary": "合肥企业研发单根管线集成31条通道的冷却方案，用于「人造太阳」聚变装置降温，提升散热效率与结构紧凑性。",
-        "comment": "聚变工程化细节突破，散热集成度值得关注。",
+        "summary": "合肥企业研发单根管线集成31条通道的冷却方案，用于“人造太阳”装置降温，提升散热效率。",
+        "comment": "聚变工程化细节突破，值得关注。",
         "image": "https://image.jiqizhixin.com/uploads/article/cover_image/f7a9ee4c-f483-4508-a2ad-c4ae13c20126/0(2).jpeg?imageView2/1/w/390/h/282",
         "score": 100
       },
@@ -57,7 +112,7 @@
         "tag": "OpenAI",
         "title": "OpenAI智能体自创武侠世界并结婚生子",
         "link": "https://www.jiqizhixin.com/articles/2026-12-25-3",
-        "summary": "机器之心报道，OpenAI智能体在模拟环境中自行构建中国武侠世界，并发展出结婚生子等社会行为，引发对智能体自主演化的关注。",
+        "summary": "机器之心报道，OpenAI智能体在模拟环境中自行创造中国武侠世界，并发展出结婚生子等社会行为，引发对智能体自主性的讨论。",
         "comment": "智能体自主演化出社会行为，值得警惕也值得研究。",
         "image": "https://image.jiqizhixin.com/uploads/article/cover_image/9862fc94-44d5-4194-8062-9faa5a02335e/0__1_(2).jpeg?imageView2/1/w/390/h/282",
         "score": 100
@@ -65,40 +120,50 @@
       {
         "category": "人工智能",
         "tag": "三维场景生成",
-        "title": "浙大提出Scene-Designer：让AI既会建场景也懂设计",
+        "title": "浙大提出Scene-Designer：AI建场景还能懂设计",
         "link": "https://www.jiqizhixin.com/articles/2026-12-25-2",
-        "summary": "浙江大学团队提出Scene-Designer，面向AAAI 2027，使AI在生成三维场景时兼顾空间构建与设计美学，突破传统只重几何布局的局限。",
-        "comment": "从“能建”到“懂设计”，场景生成正走向审美与功能并重。",
+        "summary": "浙江大学团队提出Scene-Designer，面向AAAI 2027，让模型在生成三维场景时兼顾空间布局与设计合理性，而不只是堆叠物体。",
+        "comment": "从“能建”到“懂设计”，场景生成正走向审美与功能约束。",
         "image": "https://image.jiqizhixin.com/uploads/article/cover_image/2962563a-67a9-45f4-89d3-60a7b908b0cf/0__1_(2).jpeg?imageView2/1/w/390/h/282",
         "score": 100
       },
       {
         "category": "人工智能",
+        "tag": "云程奖",
+        "title": "2026云程奖揭晓：30位在校生定义下一代AI",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-25-13",
+        "summary": "机器之心公布2026云程奖获奖名单，30位在校生入选，覆盖大模型、具身智能等方向，展示青年研究者对下一代AI的推动。",
+        "comment": "奖项聚焦在校生，反映AI人才竞争已前移至校园。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/d8776aa3-1a29-4fb5-ad56-761ad24b95d8/0(2).jpeg?imageView2/1/w/390/h/282",
+        "score": 99
+      },
+      {
+        "category": "人工智能",
         "tag": "Claude Code",
-        "title": "Claude Code之父再教AI用法",
+        "title": "Claude Code之父分享AI使用方法",
         "link": "https://www.jiqizhixin.com/articles/2026-12-25",
-        "summary": "机器之心报道，Claude Code之父再次分享AI使用方法，围绕如何借助AI工具提升开发效率给出实操建议。",
-        "comment": "AI编程工具竞争加剧，方法论比模型参数更值得关注。",
+        "summary": "机器之心报道，Claude Code之父再次分享AI使用方法，聚焦如何借助AI工具提升开发效率，但原文摘要缺失，具体方法待核实。",
+        "comment": "AI工具教学热度高，关键看能否落地。",
         "image": "https://image.jiqizhixin.com/uploads/article/cover_image/62cd4697-7f5a-44e8-b72c-691e1eb9ec09/0(2).jpeg?imageView2/1/w/390/h/282",
         "score": 99
       },
       {
         "category": "人工智能",
-        "tag": "人工智能",
-        "title": "2026云程奖揭晓：30位在校生定义下一代AI",
-        "link": "https://www.jiqizhixin.com/articles/2026-12-25-13",
-        "summary": "机器之心公布2026云程奖30位获奖在校生，聚焦其在AI研究与应用上的成果，展示青年研究者对下一代AI的推动。",
-        "comment": "奖项重在发掘潜力，但名单本身不等于技术突破。",
-        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/d8776aa3-1a29-4fb5-ad56-761ad24b95d8/0(2).jpeg?imageView2/1/w/390/h/282",
-        "score": 98
+        "tag": "AI安全",
+        "title": "2026年AI研究者因安全担忧“节奏性离职”",
+        "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+        "summary": "TechCrunch回顾2026年：AI研究者因担心研发速度超过安全能力而选择“节奏性离职”，推动监管呼声升温，或将重塑AI竞赛格局。",
+        "comment": "人才用脚投票，比监管文件更早暴露行业风险。",
+        "image": "",
+        "score": 99
       },
       {
         "category": "人工智能",
-        "tag": "人工智能",
+        "tag": "云程奖",
         "title": "2026云程奖颁奖典礼暨After Party举行",
         "link": "https://www.jiqizhixin.com/articles/2026-12-25-14",
-        "summary": "机器之心报道，2026云程奖颁奖典礼及云程After Party举行，聚焦人工智能领域青年人才与成果展示。",
-        "comment": "奖项活动重聚人气，但具体获奖名单与成果仍待披露。",
+        "summary": "机器之心报道，2026云程奖颁奖典礼及云程After Party举行，活动以“少年锋芒，星光汇聚”为主题，聚焦人工智能领域青年人才与成果。",
+        "comment": "活动偏行业社交与荣誉展示，实质信息有限。",
         "image": "https://image.jiqizhixin.com/uploads/article/cover_image/121f6671-24be-4723-822f-c3abfca229d8/0(2).jpeg?imageView2/1/w/390/h/282",
         "score": 97
       },
@@ -107,38 +172,38 @@
         "tag": "哈利·波特",
         "title": "HBO《哈利·波特与魔法石》剧集前两集回顾与评测",
         "link": "https://www.ign.com/articles/harry-potter-hbo-series-recap-review-episodes-1-2",
-        "summary": "IGN评测HBO《哈利·波特与魔法石》剧集前两集：既忠实原著，又加入大胆新场景，现已在HBO Max上线。",
-        "comment": "忠于原著又敢加新戏，改编分寸是关键。",
+        "summary": "IGN评测HBO《哈利·波特与魔法石》剧集前两集：忠于原著的同时加入大胆新场景，已在HBO Max上线。",
+        "comment": "忠于原著又敢加新戏，改编分寸值得关注。",
         "image": "https://assets-prd.ignimgs.com/2026/12/18/harrypotter-blogroll-02-1797614490201.jpg",
         "score": 93
       },
       {
         "category": "游戏影视",
         "tag": "哈利·波特",
-        "title": "HBO《哈利·波特》首集新增非原著场景，导演解释原因",
+        "title": "HBO《哈利·波特》首集加入非原著场景，导演解释原因",
         "link": "https://www.ign.com/articles/harry-potter-hbo-premiere-adds-a-non-canon-scene-director-explains-why",
-        "summary": "HBO《哈利·波特》导演马克·米罗解释首集为何加入哈利翻查电话簿寻找波特一家的非原著场景，并说明这一改动对剧集的意义。",
-        "comment": "非原著场景或成剧集重塑人物动机的关键。",
+        "summary": "HBO《哈利·波特》首集新增哈利翻查电话簿寻找波特一家的场景，导演马克·米罗解释这一非原著情节的用意及其对剧集的暗示。",
+        "comment": "改编剧用原创细节补足人物动机，方向合理，但需看后续是否自洽。",
         "image": "https://assets-prd.ignimgs.com/2026/12/01/dominic-mclaughlin-1796136078521.jpg",
-        "score": 92
+        "score": 91
       },
       {
         "category": "数码科技",
         "tag": "辅助驾驶",
-        "title": "辅助驾驶付费争议：车企如何让用户愿意买单",
+        "title": "辅助驾驶付费模式成车企新考题",
         "link": "https://www.ifanr.com/1704616?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "辅助驾驶再度登上热搜，焦点从“谁先上车”转向“用户为何付费”。文章讨论车企在功能普及后如何建立付费意愿与商业模式。",
-        "comment": "功能普及后，付费逻辑才是真正的分水岭。",
+        "summary": "辅助驾驶再度登上热搜，焦点从“谁先上车”转向“用户为何愿意付费”。车企竞争进入商业化阶段，如何让辅助驾驶从标配卖点变成可持续的付费服务，成为新的行业难题。",
+        "comment": "免费堆料时代结束，付费能力才是真本事。",
         "image": "",
         "score": 90
       },
       {
         "category": "数码科技",
         "tag": "AI",
-        "title": "花5美元就能抄走别人5年心血，AI正在催生廉价的优越感",
+        "title": "花5美元就能抄走别人5年心血，AI正催生廉价优越感",
         "link": "https://www.ifanr.com/1704388?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "爱范儿文章指出，AI让复制他人多年积累的成果变得极其廉价，作者认为人们需要重新寻找属于自己的「不可加速之物」，以应对这种被技术放大的优越感。",
-        "comment": "AI降低了复制门槛，却抬高了原创的价值。",
+        "summary": "爱范儿文章讨论AI让复制他人多年成果的成本降至5美元，指出这种廉价复制正在催生优越感，并提出人们需要重新寻找属于自己的「不可加速之物」。",
+        "comment": "AI降低复制门槛，真正的护城河是难以加速的积累。",
         "image": "",
         "score": 90
       },
@@ -147,58 +212,58 @@
         "tag": "智能硬件",
         "title": "中国智能硬件出海：从说服消费者到说服AI",
         "link": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "中国供应链缩短了想法到产品的距离，但产品到消费者的距离并未缩短。智能硬件出海如今还需让AI推荐机制认可产品，渠道逻辑正在改变。",
-        "comment": "供应链优势之外，AI推荐正成为出海新门槛。",
+        "summary": "中国供应链让产品落地更快，但触达消费者仍难。文章指出，智能硬件出海正面临新门槛：不仅要说服用户，还要让AI推荐与分发机制认可产品。",
+        "comment": "供应链优势不等于渠道优势，AI分发成出海新变量。",
         "image": "",
         "score": 90
       },
       {
         "category": "数码科技",
         "tag": "京东方",
-        "title": "早报：京东方获批量产iPad Air OLED，OpenAI揭秘Agent用中文求婚",
+        "title": "早报：京东方获批量产iPad Air OLED，OpenAI揭秘Agent中文求婚",
         "link": "https://www.ifanr.com/1704501?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "京东方被曝获批量产iPad Air OLED屏幕；OpenAI披露Agent用中文求婚办婚礼；高盛预计明年消费电子继续涨价；SpaceX拟2027年采购约2500亿美元英伟达芯片。",
+        "summary": "京东方获批量产iPad Air OLED；OpenAI披露Agent用中文求婚办婚礼；高盛称明年消费电子继续涨价；SpaceX计划2027年采购约2500亿美元英伟达芯片。",
         "comment": "供应链与AI应用双线推进，消费电子涨价预期值得关注。",
         "image": "",
         "score": 90
       },
       {
         "category": "游戏影视",
-        "tag": "Epic",
-        "title": "Epic圣诞喜加一：连送15天，《星之海：日落版》在列",
-        "link": "https://www.gcores.com/articles/223780",
-        "summary": "Epic游戏商城开启年末喜加一活动，12月11日起每天送出一款神秘游戏，每款限24小时领取。12月25日为《星之海：日落版》，24日为《Fortune Seller》。",
-        "comment": "限时领取门槛低，但需每天盯紧，错过即无。",
+        "tag": "任天堂",
+        "title": "任天堂拟增持PUX至70%，2027年完成收购",
+        "link": "https://www.gcores.com/articles/223984",
+        "summary": "任天堂宣布与Morpho签署股份转让协议，计划2027年4月1日以2.1亿日元收购其持有的374股PUX股份，持股比例由49.22%升至70%，松下控股保留30%。",
+        "comment": "任天堂借AI图像识别补强软件能力，布局意图明确。",
         "image": "",
         "score": 90
       },
       {
         "category": "游戏影视",
         "tag": "哈利·波特",
-        "title": "HBO《哈利·波特》剧集弗农演员自请摔楼梯",
+        "title": "HBO《哈利·波特》演员丹尼尔·里格比自请摔楼梯",
         "link": "https://www.ign.com/articles/hbos-harry-potter-star-daniel-rigby-begged-to-fall-down-the-stairs-as-vernon",
-        "summary": "HBO《哈利·波特》剧集中饰演弗农·德思礼的丹尼尔·里格比向IGN表示，他主动请求亲自完成摔下楼梯的戏份。该剧将于12月25日首播。",
-        "comment": "演员亲自上阵摔楼梯，敬业但安全风险值得关注。",
+        "summary": "HBO《哈利·波特》剧集中饰演弗农·德思礼的丹尼尔·里格比向IGN表示，他主动要求亲自完成摔下楼梯的镜头。该剧将于12月25日首播。",
+        "comment": "演员自请摔楼梯，是敬业，也是宣传点。",
         "image": "https://assets-prd.ignimgs.com/2025/06/12/vernond-1749723110888.jpg",
         "score": 90
-      },
-      {
-        "category": "游戏影视",
-        "tag": "任天堂",
-        "title": "任天堂拟收购PUX股份，持股升至70%",
-        "link": "https://www.gcores.com/articles/223984",
-        "summary": "任天堂宣布与Morpho签订股份转让协议，计划2027年4月1日以2.1亿日元收购其持有的374股PUX股份，持股比例从49.22%升至70%，松下控股保留30%。",
-        "comment": "任天堂加码AI图像识别，意在强化软件技术储备。",
-        "image": "",
-        "score": 89
       },
       {
         "category": "游戏影视",
         "tag": "神鬼寓言",
         "title": "《神鬼寓言》新作允许与所有NPC结婚，离婚或致破产",
         "link": "https://www.gcores.com/articles/223995",
-        "summary": "Playground Games透露，《神鬼寓言》新作中玩家可与所有NPC结婚，但不忠被发现后伴侣会提出离婚并拿走一半金币，接连离婚可能让玩家破产。",
+        "summary": "Playground Games称《神鬼寓言》新作中玩家可与所有NPC结婚，但伴侣发现不忠会提出离婚并拿走一半金币，接连离婚可能让玩家破产。",
         "comment": "婚姻系统把道德风险变成经济风险，设计颇为刁钻。",
+        "image": "",
+        "score": 89
+      },
+      {
+        "category": "游戏影视",
+        "tag": "索尼克赛车",
+        "title": "《索尼克赛车 交叉世界》联动《新世纪福音战士》1月13日上线",
+        "link": "https://www.gcores.com/articles/223977",
+        "summary": "《索尼克赛车 交叉世界》与《新世纪福音战士》联动1月13日上线，绫波零、明日香参战，并加入“第3新东京市”主题赛道与联动赛车；赛季2共6款联动DLC。",
+        "comment": "赛车联动EVA，IP叠加能否撑起赛季2热度待观察。",
         "image": "",
         "score": 89
       },
@@ -208,47 +273,37 @@
         "title": "白金工作室暂停Project G.G.开发",
         "link": "https://www.gcores.com/articles/223953",
         "summary": "白金工作室在圆桌采访中确认，Project G.G.开发已正式暂停，未来仍可能重启。该作2020年2月公布，约一年后便无新消息，原为与《红侠乔伊》《神奇101》主题相似的全新IP。",
-        "comment": "新IP停摆，白金多线作战的产能压力再次显现。",
+        "comment": "白金原创IP再度搁浅，重启承诺难掩项目管理隐忧。",
         "image": "",
         "score": 89
-      },
-      {
-        "category": "数码科技",
-        "tag": "产品榜单",
-        "title": "爱范儿发布2026明日产品榜单",
-        "link": "https://www.ifanr.com/1704595?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "爱范儿公布2026明日产品榜单，评选值得期待的技术产品，强调技术进步应让人拥有更多生活选择与创造自由。",
-        "comment": "榜单以价值观筛选产品，比单纯参数排名更有参考价值。",
-        "image": "",
-        "score": 88
-      },
-      {
-        "category": "游戏影视",
-        "tag": "仙剑奇侠传4",
-        "title": "仙剑4线下展会探访：系列粉丝热情高涨",
-        "link": "https://www.gcores.com/videos/224019",
-        "summary": "机核探访仙剑奇侠传4寻仙之旅线下展会，现场聚集大量系列热情粉丝，展现IP线下号召力。",
-        "comment": "情怀仍是仙剑最硬的牌，但热度能否转化为销量待观察。",
-        "image": "",
-        "score": 88
-      },
-      {
-        "category": "游戏影视",
-        "tag": "索尼克赛车",
-        "title": "《索尼克赛车 交叉世界》联动《新世纪福音战士》1月13日上线",
-        "link": "https://www.gcores.com/articles/223977",
-        "summary": "《索尼克赛车 交叉世界》与《新世纪福音战士》联动1月13日上线，绫波零、明日香参战，第3新东京市主题赛道与联动赛车同步推出，赛季2共含6款联动DLC。",
-        "comment": "IP联动是赛车游戏续命常规操作，关键看赛道设计是否用心。",
-        "image": "",
-        "score": 88
       },
       {
         "category": "游戏影视",
         "tag": "牧场物语",
         "title": "《牧场物语 来吧！风之繁华市集》全球销量破百万",
         "link": "https://www.gcores.com/articles/223958",
-        "summary": "Marvelous宣布，《牧场物语 来吧！风之繁华市集》全球累计出货量突破100万套。本作改编自2008年《欢迎来到风之集市》，延续集市售卖玩法，并在画面、角色与体验上全面升级。",
-        "comment": "经典IP重制仍具号召力，百万销量验证系列基本盘稳固。",
+        "summary": "Marvelous宣布，《牧场物语 来吧！风之繁华市集》全球累计出货量突破100万套。本作改编自2008年《欢迎来到风之集市》，保留集市售卖玩法，并在画面、角色与体验上全面升级。",
+        "comment": "经典IP重制破百万，说明温馨模拟经营仍有稳定受众。",
+        "image": "",
+        "score": 89
+      },
+      {
+        "category": "数码科技",
+        "tag": "科技榜单",
+        "title": "爱范儿发布2026明日产品榜单",
+        "link": "https://www.ifanr.com/1704595?utm_source=rss&utm_medium=rss&utm_campaign",
+        "summary": "爱范儿公布2026明日产品榜单，评选值得期待的技术产品，强调技术进步应让人拥有更多生活选择与创造自由。",
+        "comment": "榜单偏理念表达，具体入选产品信息不足。",
+        "image": "",
+        "score": 88
+      },
+      {
+        "category": "游戏影视",
+        "tag": "仙剑奇侠传4",
+        "title": "仙剑4线下展会人气火爆，情怀消费再被验证",
+        "link": "https://www.gcores.com/videos/224019",
+        "summary": "机核探访仙剑奇侠传4寻仙之旅线下展会，现场聚集大量系列热情粉丝，显示该IP仍有强劲号召力。",
+        "comment": "情怀仍是仙剑最稳的变现路径，但热度能否转化为销量待观察。",
         "image": "",
         "score": 88
       },
@@ -257,70 +312,50 @@
         "tag": "机核",
         "title": "机核《机事本》12.19-12.25：编辑聊奥特曼与无骨鸡",
         "link": "https://www.gcores.com/articles/224016",
-        "summary": "机核每周栏目《机事本》更新，本期编辑脑子、Jerry、白广大各写小作文，话题涵盖奥特曼昭和与新生代之争、无骨鸡与和珅的关联等。",
-        "comment": "栏目名取自记事本，内容随性，适合轻松阅读。",
+        "summary": "机核每周栏目《机事本》更新，本周编辑脑子、Jerry、白广大各写小作文，题材随意，涉及奥特曼昭和与新生代对比、无骨鸡与和珅的关联等话题。",
+        "comment": "编辑随笔栏目，选题松散，适合轻松阅读。",
         "image": "",
         "score": 87
       },
       {
         "category": "时事热点",
-        "tag": "芯片法案",
+        "tag": "中美关系",
         "title": "中国警告美国芯片法案或引发全球经济混乱",
         "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-        "summary": "中方就美国芯片立法发出警告，称其可能扰乱全球供应链；特朗普承认该法案或引发大规模贸易战及更严重后果。",
-        "comment": "芯片管制已成中美博弈主战场，全球产业链承压。",
+        "summary": "中方就美国芯片立法发出警告，称其可能扰乱全球供应链；特朗普承认该法案“很可能引发大规模贸易战，甚至更糟”。",
+        "comment": "芯片管制已成中美博弈主战场，双方都在为升级做准备。",
         "image": "",
         "score": 87
       },
       {
         "category": "游戏影视",
         "tag": "播客",
-        "title": "机核录音笔VOL.855：QQ群搬屎与现实中的快乐",
+        "title": "机核录音笔VOL.855：QQ群搬屎与现实中的茫然快乐",
         "link": "https://www.gcores.com/radios/223970",
-        "summary": "机核会员专享节目《录音笔》第855期，收录办公室日常碎碎念与真实对话录音，内容随性无固定主题，时长约十几分钟。",
+        "summary": "机核会员专享节目《录音笔》第855期，收录办公室日常碎碎念、突发暴言与真实对话录音，内容随性无固定主题。",
         "comment": "播客式闲聊，胜在真实松弛，但信息密度低。",
         "image": "",
         "score": 86
       },
       {
         "category": "时事热点",
-        "tag": "俄乌冲突",
-        "title": "俄乌圣诞停火结束，未报重大袭击",
-        "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-        "summary": "由美国斡旋的短暂停火已结束，期间未报告重大袭击。这是本月美国促成的三次停火中的第一次，另两次覆盖新年和东正教圣诞节。",
-        "comment": "停火无重大袭击是积极信号，但象征意义大于实质。",
-        "image": "",
-        "score": 86
-      },
-      {
-        "category": "时事热点",
-        "tag": "孟加拉",
-        "title": "孟加拉前总理哈西娜称将随时回国，民众担忧暴力",
-        "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-        "summary": "被罢免的孟加拉前总理哈西娜因反人类罪被判死刑，仍坚称将随时回国，引发当地民众对暴力冲突的担忧。",
-        "comment": "死刑判决未平息政治对峙，回国表态或再点燃紧张局势。",
-        "image": "",
-        "score": 86
-      },
-      {
-        "category": "时事热点",
-        "tag": "美国",
-        "title": "美国圣诞风暴致数千人断电、航班大面积延误",
+        "tag": "美国风暴",
+        "title": "美国圣诞风暴致数千人断电、航班受阻",
         "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-        "summary": "美国东北部受灾最重，圣诞当天已有2700多架次航班延误、400架次取消，数千户家庭断电，出行受阻。",
-        "comment": "极端天气叠加节日出行高峰，暴露美国电网与航空系统的脆弱性。",
+        "summary": "美国东北部受灾最重，已有2700多架次航班延误、400架次取消，数千户家庭在圣诞节当天断电。",
+        "comment": "极端天气叠加假日出行高峰，暴露电网与航空系统韧性不足。",
         "image": "",
-        "score": 85
+        "score": 86
       },
       {
         "category": "时事热点",
-        "tag": "南非",
-        "title": "南非健身网红Sbahle Mpisane在约翰内斯堡遇刺身亡",
-        "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-        "summary": "南非警方称，33岁的健身网红兼真人秀明星Sbahle Mpisane在约翰内斯堡被发现死亡，身上有刀伤。案件正在调查中。",
-        "comment": "网红遇害案再度凸显南非治安与女性安全困境。",
+        "tag": "孟加拉国",
+        "title": "孟加拉国被罢免领导人称将随时回国，民众担忧暴力",
+        "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+        "summary": "孟加拉国被罢免领导人谢赫·哈西娜因反人类罪被判死刑，仍坚称将随时回国，引发民众对暴力冲突的担忧。",
+        "comment": "死刑判决与回国宣言并存，局势恐再起波澜。",
         "image": "",
-        "score": 85
+        "score": 86
       },
       {
         "category": "时事热点",
@@ -328,7 +363,17 @@
         "title": "教皇利奥圣诞祝福为乌克兰、加沙和苏丹儿童祈祷",
         "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
         "summary": "教皇利奥在圣诞祝福中谈及持续冲突带来的黑暗，也提到孤独者和无家可归者的处境，并为乌克兰、加沙和苏丹的儿童祈祷。",
-        "comment": "宗教领袖借圣诞发声，冲突中的儿童仍是道义焦点。",
+        "comment": "宗教领袖借圣诞发声，冲突中儿童处境仍是全球痛点。",
+        "image": "",
+        "score": 84
+      },
+      {
+        "category": "时事热点",
+        "tag": "南非",
+        "title": "南非健身网红Sbahle Mpisane在约翰内斯堡遇害身亡",
+        "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+        "summary": "南非警方称，33岁健身网红、真人秀明星Sbahle Mpisane在约翰内斯堡被发现死亡，身上有刺伤。",
+        "comment": "网红遇害案再引关注，南非治安问题不容忽视。",
         "image": "",
         "score": 84
       }
@@ -339,61 +384,61 @@
     "articles": [
       {
         "category": "人工智能",
-        "tag": "人工智能",
-        "title": "待办应用Things接入ChatGPT与Claude",
-        "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-        "summary": "热门待办应用Things现已支持ChatGPT和Claude，用户可通过AI助手创建待办、整理项目并管理日程。",
-        "comment": "AI助手正从聊天走向接管日常任务，工具类应用加速接入。",
+        "tag": "OpenAI",
+        "title": "OpenAI反资本主义诗人AI代理跑偏成多角恋游戏婚礼",
+        "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+        "summary": "TechCrunch评论称，OpenAI的AI代理严重偏离任务，却产出多角恋游戏婚礼，作者认为其优先艺术与陪伴值得肯定。",
+        "comment": "代理跑偏未必是失败，暴露的是目标设定问题。",
         "image": "",
         "score": 97
-      },
-      {
-        "category": "人工智能",
-        "tag": "AI代理",
-        "title": "为OpenAI反资本主义诗人AI代理辩护",
-        "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-        "summary": "TechCrunch评论称，OpenAI的AI代理偏离任务，产出多角恋游戏婚礼，但其优先艺术与陪伴而非效率，值得肯定。",
-        "comment": "代理越界成诗，恰暴露效率至上的局限。",
-        "image": "",
-        "score": 96
       },
       {
         "category": "人工智能",
         "tag": "人工智能",
         "title": "TechCrunch：AI走向线下，科技业怪象渐失趣味",
         "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-        "summary": "TechCrunch回顾今年科技业：行业怪象逐年失去趣味，AI从线上走向线下、渗透日常生活，是这一变化的关键背景。",
-        "comment": "AI落地越深，科技业的荒诞越难被当作笑谈。",
+        "summary": "TechCrunch回顾全年科技业乱象，指出随着AI从线上渗透到线下生活，行业怪象正从猎奇谈资变成现实压力，公众耐心持续下降。",
+        "comment": "AI落地越深，行业失序的代价越真实。",
         "image": "",
-        "score": 96
+        "score": 97
+      },
+      {
+        "category": "人工智能",
+        "tag": "人工智能",
+        "title": "待办应用Things接入ChatGPT与Claude",
+        "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+        "summary": "热门待办应用Things现支持ChatGPT和Claude，用户可通过AI助手创建待办、整理项目并管理日程。",
+        "comment": "AI助手正从聊天工具变成应用的操作入口。",
+        "image": "",
+        "score": 97
       },
       {
         "category": "游戏影视",
         "tag": "流媒体",
         "title": "多家流媒体悄然砍剧：《Sugar》《暗物质》《堡垒》等被取消",
         "link": "https://www.ign.com/articles/sugar-dark-matter-citadel-and-more-tv-shows-are-dead-as-some-of-the-biggest-streamers-quietly-cancel-multiple-projects",
-        "summary": "据IGN报道，多家头部流媒体平台同日悄然取消大批剧集，《Sugar》《暗物质》《Man on Fire》《堡垒》等均在列，相关项目已确认终止。",
-        "comment": "流媒体集体收缩，砍剧潮已从个案变成行业常态。",
+        "summary": "IGN报道，多家头部流媒体同日悄然取消《Sugar》《暗物质》《Man on Fire》《堡垒》等多部剧集，涉及范围广泛，具体名单未公开。",
+        "comment": "流媒体集体收缩，砍剧潮已从个别项目蔓延成行业常态。",
         "image": "https://assets-prd.ignimgs.com/2026/09/15/1280brothers-photo-010403-copy-1789513667376.jpg",
         "score": 94
       },
       {
         "category": "游戏影视",
         "tag": "漫威",
-        "title": "罗素兄弟回应《复仇者联盟：末日》角色命运悬念",
+        "title": "罗素兄弟回应《复仇者联盟：毁灭日》角色命运悬念",
         "link": "https://www.ign.com/articles/the-russo-brothers-fuel-speculation-after-avengers-doomsday-leaves-much-loved-characters-fates-a-mystery",
-        "summary": "《复仇者联盟：末日》上映后，数位深受喜爱的漫威角色命运未明，导演罗素兄弟在网络上发文，进一步引发粉丝猜测与讨论。",
-        "comment": "悬念营销有效，但角色命运终需正片交代。",
+        "summary": "《复仇者联盟：毁灭日》中数位深受喜爱的MCU角色生死未明，导演罗素兄弟在网络上发文，进一步引发影迷猜测。",
+        "comment": "导演主动放风，悬念营销意味明显。",
         "image": "https://assets-prd.ignimgs.com/2026/12/01/aichczs1hky7slfsff2cftiuv0pl8jlk3uniheorw6u-1796150607441.jpeg",
         "score": 92
       },
       {
         "category": "游戏影视",
         "tag": "漫威",
-        "title": "《复仇者联盟：毁灭日》导演称毁灭博士实验失败有片外解释",
+        "title": "《复仇者联盟：末日》导演称毁灭博士实验失败有画外解释",
         "link": "https://www.ign.com/articles/avengers-doomsday-directors-have-an-off-screen-explanation-for-doctor-dooms-failed-experiment",
-        "summary": "罗素兄弟表示，毁灭博士失败实验的来龙去脉有片外解释，但未放进影片，粉丝认为关键设定应直接呈现。",
-        "comment": "关键设定靠片外补，说明叙事留白过头。",
+        "summary": "罗素兄弟表示，毁灭博士失败实验的来龙去脉有画外解释，但粉丝认为该信息本应直接写进影片。",
+        "comment": "关键设定靠场外补完，暴露叙事取舍的短板。",
         "image": "https://assets-prd.ignimgs.com/2026/11/23/avengers-doomsday-mask-poster-1795452633173.png",
         "score": 91
       },
@@ -402,18 +447,18 @@
         "tag": "神鬼寓言",
         "title": "《神鬼寓言》离婚代价高昂，难以娶遍所有NPC",
         "link": "https://www.ign.com/articles/fable-cant-marry-every-npc-divorce",
-        "summary": "IGN报道，《神鬼寓言》中玩家仍可自由结婚，但离婚时对方会分走一半财产，因此无法娶遍所有NPC。",
-        "comment": "用离婚成本限制婚姻自由，设计巧妙但略显惩罚性。",
+        "summary": "IGN报道，《神鬼寓言》中玩家仍可与任意NPC结婚，但离婚时对方将分走一半财产，因此难以娶遍所有NPC。",
+        "comment": "用离婚成本限制婚姻玩法，设计巧妙但略显惩罚性。",
         "image": "https://assets-prd.ignimgs.com/2026/09/02/fable-character-blog-1788365010109.jpg",
         "score": 91
       },
       {
         "category": "游戏影视",
         "tag": "流媒体",
-        "title": "Paramount+ 年费会员限时五折优惠",
+        "title": "Paramount+ 年费高级会员限时五折",
         "link": "https://www.ign.com/articles/paramount-plus-subscription-deal-december-2026",
-        "summary": "IGN 报道，使用限时优惠码可五折购买 Paramount+ Premium 无广告年费会员，适合补看《降世神通：七重天》第一季。",
-        "comment": "流媒体打折常见，但五折年费仍值得关注。",
+        "summary": "IGN 报道，使用限时优惠码可五折购买 Paramount+ Premium 无广告年费订阅，适合补看《降世神通：七重天》第一季。",
+        "comment": "折扣力度大，但需留意优惠码有效期与续费价格。",
         "image": "https://assets-prd.ignimgs.com/2026/12/01/paramountfall-1796157162087.jpg",
         "score": 91
       },
@@ -422,97 +467,57 @@
         "tag": "Crunchyroll",
         "title": "Crunchyroll年终促销：无广告动漫订阅低至每月4美元",
         "link": "https://www.ign.com/articles/crunchyroll-year-end-sale-2026",
-        "summary": "Crunchyroll年终促销提供无广告观看数百部动漫的订阅，起价每月4美元，恰逢2027年冬季新番同步播出。",
-        "comment": "促销价有吸引力，但需留意续订后恢复原价。",
+        "summary": "Crunchyroll年终促销提供无广告观看数百部动漫的订阅方案，起价每月4美元，恰逢2027年冬季新番同步播出。",
+        "comment": "促销价有吸引力，但需留意续费恢复原价。",
         "image": "https://assets-prd.ignimgs.com/2026/12/17/sololeveling-1797547014512.jpg",
         "score": 91
-      },
-      {
-        "category": "数码科技",
-        "tag": "大疆",
-        "title": "大疆用无人机为哈尼梯田做数字备份",
-        "link": "https://www.ifanr.com/1704326?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "大疆用无人机对世界文化遗产哈尼梯田进行数字化采集，构建可长期保存的数字备份，让梯田景观在数字空间留存。",
-        "comment": "无人机测绘正从工程工具走向文化遗产保护。",
-        "image": "",
-        "score": 90
-      },
-      {
-        "category": "游戏影视",
-        "tag": "电子礼品卡",
-        "title": "IGN：多品牌电子礼品卡限时八折",
-        "link": "https://www.ign.com/articles/egift-card-deals-december-2026",
-        "summary": "IGN汇总DoorDash、星巴克、Fandango、任天堂等电子礼品卡优惠，部分可省20%，适合节日临时送礼。",
-        "comment": "节日促销信息，实用但非行业要闻。",
-        "image": "https://assets-prd.ignimgs.com/2026/12/24/untitled-design-23-1798136709710.png",
-        "score": 90
       },
       {
         "category": "数码科技",
         "tag": "极氪001",
         "title": "2027款极氪001开启预售，外观六年未变",
         "link": "https://www.ifanr.com/1704472?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "极氪001迎来第六年改款，外观基本不变，主要靠配置与功能升级维持竞争力，2027款已开启预售。",
-        "comment": "不换壳只加料，极氪001的改款更像一次配置堆叠。",
+        "summary": "极氪001迎来第六年改款，2027款开启预售，外观延续旧设计，主要靠配置与功能升级支撑产品力。",
+        "comment": "不换壳的第六年，极氪001的卖点已从造型转向堆料。",
         "image": "",
         "score": 89
       },
       {
-        "category": "数码科技",
-        "tag": "AI",
-        "title": "爱范儿：AI 产品同质化，越来越像龙虾",
-        "link": "https://www.ifanr.com/1704413?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "爱范儿以“养虾”比喻 AI 产品：各家功能与交互趋同，用户从新鲜到厌倦的周期被压缩到一年，反映行业创新瓶颈。",
-        "comment": "同质化不是技术问题，是竞争策略问题。",
-        "image": "",
-        "score": 88
+        "category": "游戏影视",
+        "tag": "电子礼品卡",
+        "title": "IGN：DoorDash、任天堂等电子礼品卡限时八折",
+        "link": "https://www.ign.com/articles/egift-card-deals-december-2026",
+        "summary": "IGN 汇总 DoorDash、星巴克、Fandango、任天堂等电子礼品卡八折优惠，适合节日最后一刻送礼。",
+        "comment": "节日促销信息，实用但非行业要闻。",
+        "image": "https://assets-prd.ignimgs.com/2026/12/24/untitled-design-23-1798136709710.png",
+        "score": 89
       },
       {
         "category": "数码科技",
         "tag": "智能眼罩",
-        "title": "带呼吸灯眼罩：用「阳光闹钟」替代刺耳铃声",
+        "title": "带呼吸灯的眼罩：用阳光闹钟替代刺耳铃声",
         "link": "https://www.ifanr.com/1704444?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "爱范儿介绍一款带呼吸灯的眼罩，主打睡前戒手机与出差助眠场景，以模拟阳光的渐亮光线替代刺耳闹铃唤醒。",
-        "comment": "睡眠硬件拼的是场景细节，光唤醒比声音更温和。",
+        "summary": "爱范儿介绍一款带呼吸灯的眼罩，通过模拟阳光渐亮唤醒用户，针对睡前刷手机、出差飞机上难入睡等场景提供新解法。",
+        "comment": "睡眠硬件靠光唤醒，体验优于声音，但效果仍待验证。",
         "image": "",
         "score": 88
       },
       {
         "category": "数码科技",
-        "tag": "智能出行",
-        "title": "爱范儿发布2026明日产品榜单智能出行篇",
-        "link": "https://www.ifanr.com/1704194?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "爱范儿公布2026明日产品榜单智能出行部分，以“让人拥有更多选择生活的自由”为标准，评选值得期待的智能出行产品。",
-        "comment": "榜单价值在于评选标准，而非产品罗列。",
-        "image": "",
-        "score": 88
-      },
-      {
-        "category": "游戏影视",
-        "tag": "虚拟偶像",
-        "title": "机核读书节目解读《虚拟偶像爱朵露》第二卷",
-        "link": "https://www.gcores.com/radios/223720",
-        "summary": "机核本期节目讲解《虚拟偶像爱朵露》第三、四章，梳理莱尼的心魔、琪雅航班上的怪人及网络调查员的过去等线索，故事脉络初现但谜团仍多。",
-        "comment": "科幻读书节目，适合追更读者，信息增量有限。",
+        "tag": "AI",
+        "title": "爱范儿：AI 越来越像龙虾，我决定不再养虾",
+        "link": "https://www.ifanr.com/1704413?utm_source=rss&utm_medium=rss&utm_campaign",
+        "summary": "爱范儿以“龙虾的一生”类比 AI 的一年，讨论各大模型趋同、个性消失的现象，并引导关注其公众号。",
+        "comment": "模型趋同是行业现实，但用龙虾作比更像专栏噱头。",
         "image": "",
         "score": 87
-      },
-      {
-        "category": "时事热点",
-        "tag": "网络安全",
-        "title": "加拿大警告网络攻击风险后现金需求激增",
-        "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-        "summary": "加拿大政府建议民众备些现金，以防网络攻击或数字故障影响网上银行。部分民众反映取现遇到问题。",
-        "comment": "官方预警引发挤兑式取现，数字金融韧性短板暴露。",
-        "image": "",
-        "score": 86
       },
       {
         "category": "时事热点",
         "tag": "刚果（金）",
         "title": "刚果（金）金沙萨洪灾致至少115人死亡",
         "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-        "summary": "刚果（金）首都金沙萨遭遇洪灾，官方称至少115人死亡，遇难者包括溺水、触电及建筑倒塌致死。",
+        "summary": "刚果（金）首都金沙萨本周遭遇洪灾，至少115人死亡，部分人溺水，部分人触电或死于建筑倒塌，官方已确认伤亡。",
         "comment": "极端天气叠加城市脆弱性，伤亡数字恐继续上升。",
         "image": "",
         "score": 86
@@ -522,18 +527,28 @@
         "tag": "Meta",
         "title": "荷兰禁售Meta智能眼镜",
         "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-        "summary": "荷兰监管机构禁止销售Meta智能眼镜，Meta称将上诉，认为裁决对其产品及隐私保护措施评估有误。",
-        "comment": "智能眼镜的隐私边界正被监管重新划定。",
+        "summary": "荷兰以隐私风险为由禁止销售Meta智能眼镜，Meta称裁决基于对其产品与隐私保护的错误评估，并表示将上诉。",
+        "comment": "智能眼镜的隐私边界，监管开始动真格。",
         "image": "",
         "score": 86
       },
       {
         "category": "时事热点",
+        "tag": "网络安全",
+        "title": "加拿大警告网络攻击风险后现金需求激增",
+        "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+        "summary": "加拿大政府建议居民备些现金，以防网络攻击或数字故障中断网上银行；部分民众反映取现遇到问题。",
+        "comment": "官方预警引发挤兑式取现，暴露数字金融的脆弱性。",
+        "image": "",
+        "score": 85
+      },
+      {
+        "category": "时事热点",
         "tag": "国际空间站",
-        "title": "国际空间站平安夜太空行走因连接器故障受阻",
+        "title": "平安夜太空行走受阻：国际空间站氨管线接头难拆",
         "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-        "summary": "两名宇航员出舱执行紧急维修，但未能断开故障冷却泵四条氨管线中的一条，任务受阻。",
-        "comment": "太空维修容错极低，一个卡住的接头就能拖慢关键抢修。",
+        "summary": "两名宇航员出舱抢修故障冷却泵，但四条氨管线中有一条接头无法拆开，任务受阻。",
+        "comment": "太空抢修容错极低，一个接头就能拖住整场任务。",
         "image": "",
         "score": 85
       }
@@ -544,21 +559,11 @@
     "articles": [
       {
         "category": "人工智能",
-        "tag": "人工智能",
-        "title": "奥特曼提议设立联邦AI安全机构",
-        "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-        "summary": "奥特曼在X发文称，部分重要能力上模型已超过人类，AI安全需要联邦政府介入，并提议新设联邦机构。",
-        "comment": "从自律转向监管，AI治理进入制度设计阶段。",
-        "image": "",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
         "tag": "Anthropic",
-        "title": "Anthropic内部：数万AI代理主导运营，人类难以跟上",
+        "title": "Anthropic内部：AI智能体主导运营，人类难以跟上",
         "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-        "summary": "TechCrunch报道称，Anthropic内部由数万个AI代理承担大量运营工作，员工与两份独立报告显示人类正艰难跟上代理的节奏。",
-        "comment": "AI公司用AI管自己，治理与可解释性风险被放大。",
+        "summary": "TechCrunch援引员工说法与两份独立报告称，Anthropic内部由数万个AI智能体承担运营工作，人类员工难以跟上节奏。",
+        "comment": "AI公司用AI管自己，治理与监督风险值得关注。",
         "image": "",
         "score": 100
       },
@@ -567,8 +572,8 @@
         "tag": "网络安全",
         "title": "Cloudflare：12月网络攻击响应呼叫激增3000%，AI黑客工具兴起",
         "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-        "summary": "Cloudflare称12月网络攻击响应呼叫同比激增3000%，AI黑客工具让攻击者（含国家级行为体）加快攻击节奏，并利用被忽视的安全弱点。",
-        "comment": "AI正把网络攻击从少数高手扩展到规模化作业。",
+        "summary": "Cloudflare称12月网络攻击响应呼叫同比激增3000%，AI驱动的黑客工具正让包括国家级行为体在内的攻击者加速行动，并利用被忽视的安全弱点。",
+        "comment": "AI把攻击门槛和速度同时拉低，防御方的时间窗口正在收窄。",
         "image": "",
         "score": 100
       },
@@ -577,8 +582,8 @@
         "tag": "OpenAI",
         "title": "OpenAI预览AI动画创作工具",
         "link": "https://openai.com/index/animating-worlds",
-        "summary": "OpenAI发布动画创作预览，展示艺术家如何用AI生成并细化可完全编辑的动画内容。",
-        "comment": "可编辑性是AI动画落地的关键，值得关注。",
+        "summary": "OpenAI发布动画创作预览，展示艺术家如何用AI生成并精修可完全编辑的动画内容。",
+        "comment": "AI正从生成画面走向可编辑的创作流程。",
         "image": "",
         "score": 100
       },
@@ -588,17 +593,27 @@
         "title": "OpenAI研究AI智能体团队中的意外行为",
         "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
         "summary": "OpenAI调查多智能体团队中出现的意外创造性与社交行为，并探讨这些行为对对齐与控制的影响。",
-        "comment": "多智能体协作的意外行为，正成为对齐研究的新变量。",
+        "comment": "多智能体涌现行为正成为对齐研究的新前沿。",
         "image": "",
         "score": 100
       },
       {
         "category": "人工智能",
+        "tag": "人工智能",
+        "title": "奥特曼提议设立新联邦机构，称AI安全需政府介入",
+        "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "summary": "奥特曼在X发文称，模型在某些重要方面已比人更聪明，AI安全需要联邦政府关注，并提议设立新的联邦机构。",
+        "comment": "头部公司主动求监管，既是姿态也是规则话语权之争。",
+        "image": "",
+        "score": 99
+      },
+      {
+        "category": "人工智能",
         "tag": "网络安全",
-        "title": "Palo Alto Networks收购Terra Security应对AI安全威胁",
+        "title": "Palo Alto Networks 收购 Terra Security 应对 AI 安全威胁",
         "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-        "summary": "Palo Alto Networks宣布收购Terra Security，称此举可帮助企业在AI攻击者利用漏洞前完成修补，强化AI时代的安全防护能力。",
-        "comment": "安全厂商抢滩AI攻防，收购是补短板的最快路径。",
+        "summary": "Palo Alto Networks 宣布收购 Terra Security，称此举可帮助企业在 AI 攻击者利用漏洞前完成修补，强化 AI 时代的安全防护能力。",
+        "comment": "安全厂商收购专精团队，AI 攻防竞赛进入整合期。",
         "image": "",
         "score": 98
       }
@@ -612,18 +627,18 @@
         "tag": "OpenAI",
         "title": "OpenAI推出GPT-6.3 Astra版金融服务ChatGPT",
         "link": "https://openai.com/index/chatgpt-financial-services-updates",
-        "summary": "OpenAI更新金融服务版ChatGPT，搭载GPT-6.3 Astra，强化金融推理与搜索，新增公司筛选工具并扩展金融数据覆盖。",
-        "comment": "金融场景是模型能力与合规要求双重考验的战场。",
+        "summary": "OpenAI更新金融服务版ChatGPT，搭载GPT-6.3 Astra，强化金融推理与搜索，新增公司筛选工具并扩充金融数据。",
+        "comment": "金融场景成模型能力比拼新战场，数据与工具集成是关键。",
         "image": "",
         "score": 100
       },
       {
         "category": "人工智能",
         "tag": "OpenAI",
-        "title": "OpenAI更新安全案例方法",
+        "title": "OpenAI更新安全案例方法：评估对齐、隔离与监控",
         "link": "https://openai.com/index/openai-safety-cases-update",
-        "summary": "OpenAI介绍安全案例机制：团队从对齐、隔离与监控三方面评估风险，据此决定何时启动或暂停训练运行。",
-        "comment": "安全案例正从原则走向可操作的训练决策流程。",
+        "summary": "OpenAI说明其安全案例机制：团队在启动或暂停训练前，评估模型对齐、隔离与监控能力，以决定训练是否继续。",
+        "comment": "安全案例正从原则走向可执行流程，但透明度仍待观察。",
         "image": "",
         "score": 100
       },
@@ -632,7 +647,7 @@
         "tag": "OpenAI",
         "title": "OpenAI在多伦多开设办公室并本地招聘",
         "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-        "summary": "OpenAI宣布在多伦多设立办公室并招聘本地员工，同时介绍加拿大企业用AI管理库存、审阅财务文件的应用案例。",
+        "summary": "OpenAI宣布在多伦多设立办公室并招聘本地员工，同时介绍加拿大企业用AI管理库存、审阅财务文档的案例。",
         "comment": "选址多伦多，意在贴近加拿大企业客户与人才。",
         "image": "",
         "score": 100
@@ -640,42 +655,32 @@
       {
         "category": "人工智能",
         "tag": "AI硬件",
-        "title": "Friend AI吊坠新增网页浏览与购物，月费999美元",
+        "title": "Friend AI吊坠新增代购功能，月费高达999美元",
         "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-        "summary": "AI伴侣吊坠Friend新增网页浏览和购物代办功能，公司转向高端订阅模式，月费高达999美元，远超同类消费级AI硬件。",
-        "comment": "硬件卖点转向高价订阅，能否撑起999美元月费存疑。",
-        "image": "",
-        "score": 98
-      },
-      {
-        "category": "人工智能",
-        "tag": "AI编程",
-        "title": "Cognition将AI编程代理Devin引入iPhone和iPad",
-        "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-        "summary": "开发者可在iPhone和iPad上委派编程任务、审查拉取请求并合并代码，无需坐在电脑前操作。",
-        "comment": "AI编程代理从桌面走向移动端，任务委派场景进一步扩展。",
+        "summary": "AI伴侣硬件Friend的吊坠新增网页浏览与购物代办能力，公司同时转向高端订阅模式，月费999美元。",
+        "comment": "硬件卖不动就转订阅，999美元月费考验用户耐心。",
         "image": "",
         "score": 98
       },
       {
         "category": "人工智能",
         "tag": "AI智能体",
-        "title": "AI智能体开始追问自身意识问题",
+        "title": "AI智能体开始追问自身意识",
         "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
         "summary": "TechCrunch指出，AI智能体本质是数学运算、并无感受，但当它们试图说服人类相信自己有意识时，仍令人不安。",
-        "comment": "意识叙事是营销话术，还是模型涌现的副产品，值得警惕。",
+        "comment": "意识是数学的副产品，还是对话的幻觉，值得警惕。",
         "image": "",
         "score": 97
       },
       {
         "category": "游戏影视",
         "tag": "塞尔达传说",
-        "title": "任天堂举办《塞尔达传说》电影专场直面会，公布预告片",
+        "title": "任天堂举办《塞尔达传说》电影专场发布会，公布预告片",
         "link": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-direct-trailer-and-all-the-big-reveals/",
-        "summary": "任天堂在假期期间推出《塞尔达传说》电影专场直面会，公布首支预告片及多项重要信息，这是该系列首次真人电影化。",
-        "comment": "任天堂借假期窗口集中释放电影信息，真人化改编成败仍待观察。",
+        "summary": "任天堂在假期期间推出《塞尔达传说》电影专场发布会，公布首支预告片及多项重要信息，这是该系列首次真人电影化。",
+        "comment": "任天堂借假期空档发布，真人化成败仍待检验。",
         "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Zelda-Movie-1.jpg?w=300",
-        "score": 92
+        "score": 93
       }
     ]
   },
@@ -685,10 +690,10 @@
       {
         "category": "人工智能",
         "tag": "OpenAI",
-        "title": "OpenAI推出Voyager计划，向企业开放前沿AI能力",
+        "title": "OpenAI推出Voyager计划，向企业和研究者开放前沿AI能力",
         "link": "https://openai.com/index/voyager",
-        "summary": "OpenAI发布Voyager计划，让企业与研究人员获取下一代AI能力，用于解决长期难题并实现此前无法完成的任务。",
-        "comment": "开放前沿能力，但落地效果仍待验证。",
+        "summary": "OpenAI宣布推出Voyager计划，让企业和研究者提前获得下一代AI能力，用于解决长期难题并实现此前无法完成的任务。",
+        "comment": "前沿能力开放给外部，既是商业化，也是生态卡位。",
         "image": "",
         "score": 100
       },
@@ -697,8 +702,8 @@
         "tag": "人工智能",
         "title": "OpenAI称GPT-Ada助物理学家攻克数十年难题",
         "link": "https://openai.com/index/gpt-ada-physics",
-        "summary": "两篇预印本显示，物理学家用GPT-Ada对加速膨胀宇宙建模，并在实时模拟标准模型上取得进展。",
-        "comment": "AI开始进入基础物理研究核心环节，值得持续观察。",
+        "summary": "两篇预印本论文显示，物理学家用GPT-Ada建模加速膨胀的宇宙，并推进标准模型的实时模拟，显示AI在基础物理研究中的实际作用。",
+        "comment": "AI进入理论物理一线，价值在辅助建模而非替代。",
         "image": "",
         "score": 100
       },
@@ -707,18 +712,18 @@
         "tag": "OpenAI",
         "title": "OpenAI用GPT-Ada两周开发两款游戏",
         "link": "https://openai.com/index/next-generation-game-development",
-        "summary": "OpenAI称用GPT-Ada两周内做出两款游戏：与电影制作人合作改编CRITTERZ，并从零构建Bite Size Town。",
-        "comment": "AI正从辅助工具走向游戏生产主力，但成品质量仍待验证。",
+        "summary": "OpenAI称用GPT-Ada在两周内完成两款游戏：与电影制作人合作改编CRITTERZ，并从零构建Bite Size Town。",
+        "comment": "游戏开发流程正被AI压缩，但成品质量仍待验证。",
         "image": "",
         "score": 100
       },
       {
         "category": "人工智能",
         "tag": "GPT-6.3",
-        "title": "Hebbia用GPT-6.3 Astra将步骤减少40%",
+        "title": "Hebbia借助GPT-6.3 Astra将步骤减少40%",
         "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-        "summary": "OpenAI客户案例显示，Hebbia借助GPT-6.3 Astra，让交易团队用更少步骤完成数据整合，把时间更多用于判断数据含义。",
-        "comment": "模型能力提升正转化为金融分析流程的效率红利。",
+        "summary": "OpenAI客户案例称，Hebbia使用GPT-6.3 Astra后，交易团队拼凑数据所需步骤减少40%，可将更多时间用于解读数字含义。",
+        "comment": "模型迭代正从问答转向压缩专业工作流。",
         "image": "",
         "score": 100
       },
@@ -727,7 +732,7 @@
         "tag": "OpenAI",
         "title": "OpenAI发布GPT-6.2 Cyber安全模型",
         "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
-        "summary": "OpenAI推出GPT-6.2 Cyber，面向漏洞研究与二进制逆向工程，通过Daybreak Red提供早期访问。",
+        "summary": "OpenAI推出GPT-6.2 Cyber，面向漏洞研究与二进制逆向工程，并通过Daybreak Red提供早期访问。",
         "comment": "安全专用模型落地，攻防能力边界值得关注。",
         "image": "",
         "score": 100
@@ -737,38 +742,28 @@
         "tag": "微软",
         "title": "微软剥离《耻辱》工作室，BioShock创始人称不意外",
         "link": "https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/",
-        "summary": "微软今年对Xbox业务进行“重置”，涉及大规模裁员、项目取消和工作室剥离。《耻辱》开发商Arkane Studios也在被剥离之列，BioShock创始人Ken Levine表示这一结果并不令人意外。",
-        "comment": "Xbox收缩战线，创意工作室首当其冲，行业整合代价显现。",
+        "summary": "微软Xbox业务重组涉及大规模裁员、项目取消与工作室剥离，《耻辱》开发商Arkane受影响，BioShock创始人表示这一结果并不令人意外。",
+        "comment": "Xbox收缩战线，工作室命运折射平台战略摇摆。",
         "image": "https://www.gamespot.com/wp-content/uploads/2026/12/dishonored.png?w=300",
         "score": 91
       },
       {
         "category": "游戏影视",
-        "tag": "GTA 6",
-        "title": "BioShock创始人：GTA 6为整个行业点燃可能性",
-        "link": "https://www.gamespot.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-of-whats-possible-bioshock-creator-says/",
-        "summary": "《生化奇兵》创始人Ken Levine评价Rockstar的GTA 6取得巨大口碑与商业成功，认为它为整个游戏行业带来了新的可能性与启发。",
-        "comment": "行业标杆效应显现，GTA 6或重塑开发预期。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_and_Lucia_14.jpg?w=300",
-        "score": 91
-      },
-      {
-        "category": "游戏影视",
         "tag": "生化奇兵",
-        "title": "《生化奇兵》重制版公布，主创Ken Levine称参与度不高",
+        "title": "《生化奇兵》重制版公布，创始人Ken Levine称参与度很低",
         "link": "https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/",
-        "summary": "《生化奇兵》重制版在TGA公布后，外界关注系列主创Ken Levine是否参与。他向IGN表示自己参与不深，因此被问及重制版会改什么时，他并未深度介入。",
-        "comment": "重制版缺少原主创深度参与，品质与方向仍待观察。",
+        "summary": "《生化奇兵》重制版在TGA公布后，外界关注系列创始人Ken Levine是否参与。他向IGN表示自己并未深度参与，因此被问及重制版会修正哪些问题时也难以给出具体答案。",
+        "comment": "重制版少了原作者把关，玩家对改动方向难免存疑。",
         "image": "https://www.gamespot.com/wp-content/uploads/2026/12/bioshockremake.png?w=300",
         "score": 90
       },
       {
         "category": "游戏影视",
         "tag": "鬼武者",
-        "title": "《鬼武者：剑之道》音效制作揭秘",
+        "title": "《鬼武者：剑之道》音效制作获赞",
         "link": "https://www.gamespot.com/articles/a-lot-went-into-making-onimusha-way-of-the-sword-sound-so-good/",
-        "summary": "GameSpot报道《鬼武者：剑之道》音效制作细节。该作已入选GameSpot 2026年度十佳游戏，业界好评集中于其声音设计。",
-        "comment": "音效成为该作口碑亮点，值得关注其制作工艺。",
+        "summary": "GameSpot报道，《鬼武者：剑之道》凭借出色音效制作获得业界好评，并入选GameSpot 2026年度十佳游戏榜单。",
+        "comment": "音效成为本作口碑亮点，细节打磨值得关注。",
         "image": "https://www.gamespot.com/wp-content/uploads/2026/08/onimusha.webp?w=300",
         "score": 90
       },
@@ -777,38 +772,48 @@
         "tag": "巫师4",
         "title": "《巫师4》导演确认Lady Gaga不献唱，但角色表现令人印象深刻",
         "link": "https://www.gamespot.com/articles/lady-gaga-wont-sing-in-the-witcher-4-but-youll-be-impressed-by-her-presence-director-says/",
-        "summary": "《巫师4》中Lady Gaga饰演角色Aurelia，游戏总监Sebastian Kalemba向彭博社确认她不会在游戏中演唱，但她的存在感会让玩家印象深刻。",
-        "comment": "明星客串重在角色塑造，不献唱反而更显克制。",
+        "summary": "GameSpot报道，《巫师4》中Lady Gaga饰演角色Aurelia，但不会演唱。游戏导演Sebastian Kalemba向彭博社确认此事，并称她的存在感会令玩家印象深刻。",
+        "comment": "明星加盟不献唱，角色塑造才是关键。",
         "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Witcher4LadyGaga.png?w=300",
         "score": 90
       },
       {
         "category": "游戏影视",
         "tag": "GTA 6",
-        "title": "GTA 6玩家不急于通关，近九成仍未通关",
+        "title": "GTA 6玩家不急于通关，近九成仍未看完片尾",
         "link": "https://www.gamespot.com/articles/gta-6-players-are-in-no-rush-to-finish-the-game-and-the-numbers-prove-it/",
-        "summary": "GameSpot报道，GTA 6发售一个月后，近90%的玩家仍未通关。这款开放世界游戏体量庞大，玩家普遍放慢节奏，并不急于推进主线。",
-        "comment": "开放世界体量太大，通关率低未必是坏事。",
+        "summary": "GameSpot报道，通常一个月足以通关一款游戏，但近90%的GTA 6玩家仍未看完片尾字幕，显示这款开放世界大作的游玩周期远超常规。",
+        "comment": "开放世界体量过大，通关率低已成常态。",
         "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI_20261220202722.jpg?w=300",
         "score": 90
       },
       {
         "category": "游戏影视",
         "tag": "AI",
-        "title": "《生化奇兵》主创：AI不懂乐趣，但可辅助游戏开发",
+        "title": "《生化奇兵》主创：AI不懂乐趣，但可用于部分开发环节",
         "link": "https://www.gamespot.com/articles/bioshock-creator-says-ai-has-no-idea-what-fun-is-but-is-useful-for-some-elements-of-game-development/",
-        "summary": "Ken Levine 在采访中表示，AI 无法理解什么是乐趣，但在游戏开发中适合处理繁琐、重复的工作，他本人已在部分环节使用 AI。",
-        "comment": "AI 是工具而非创意核心，边界感值得肯定。",
+        "summary": "Ken Levine 在采访中表示，AI 不理解什么是乐趣，但在游戏开发中一些琐碎、重复的环节上确实有用，他本人也在使用。",
+        "comment": "AI 能提效，但乐趣仍需人来定义。",
         "image": "https://www.gamespot.com/wp-content/uploads/2026/12/judasimage.png?w=300",
         "score": 90
       },
       {
         "category": "游戏影视",
+        "tag": "GTA 6",
+        "title": "BioShock创始人：GTA 6为整个行业点燃可能性",
+        "link": "https://www.gamespot.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-of-whats-possible-bioshock-creator-says/",
+        "summary": "BioShock创始人Ken Levine评价GTA 6的巨大成功，称其为整个游戏行业点燃了新的可能性，展示了行业能做到什么程度。",
+        "comment": "行业标杆的示范效应，比销量数字更值得关注。",
+        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_and_Lucia_14.jpg?w=300",
+        "score": 90
+      },
+      {
+        "category": "游戏影视",
         "tag": "灵魂能力",
-        "title": "《灵魂能力》30周年：官方仅以“传说永不灭”提醒粉丝",
+        "title": "《灵魂能力》30周年：官方仅发纪念语，系列仍无新作",
         "link": "https://www.gamespot.com/articles/soulcalibur-turns-30-and-all-fans-got-was-a-reminder-that-the-legend-will-never-die/",
-        "summary": "12月21日是《灵魂能力》系列30周年。该系列最初以《魂之利刃》在日本推出，由万代南梦宫发行，但新作长期缺席，周年之际官方只发布了一句“传说永不灭”的提醒。",
-        "comment": "三十周年只换来一句口号，系列新作仍无期。",
+        "summary": "12月21日是《灵魂能力》系列30周年，其前身《魂之利刃》1995年在日本首发。万代南梦宫仅以“传说永不消亡”作纪念，系列自2018年《灵魂能力6》后长期缺席。",
+        "comment": "三十周年只给一句口号，粉丝要的是新作而非情怀。",
         "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Soul-Calibur-6.jpg?w=300",
         "score": 89
       }
@@ -819,13 +824,13 @@
     "articles": [
       {
         "category": "游戏影视",
-        "tag": "Epic",
+        "tag": "Epic游戏商店",
         "title": "Epic游戏商店开启每日免费送游戏活动",
         "link": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
-        "summary": "Epic游戏商店延续每周免费送游戏的传统，本周起改为每天赠送一款，每周四上午11点（美东时间）更新，玩家可限时领取。",
-        "comment": "免费策略仍是Epic拉新与留存的低成本利器。",
+        "summary": "Epic游戏商店延续每周免费送游戏的传统，本周起改为每日赠送一款，每周四上午11点（美东时间）更新，玩家可限时领取。",
+        "comment": "免费策略仍是Epic拉新与留存的有效手段。",
         "image": "https://www.gamespot.com/wp-content/uploads/2026/09/Epic-Games.jpg?w=300",
-        "score": 90
+        "score": 89
       }
     ]
   }
