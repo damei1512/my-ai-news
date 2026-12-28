@@ -4,31 +4,11 @@
     "articles": [
       {
         "category": "人工智能",
-        "tag": "人工智能",
-        "title": "奥特曼提议设新联邦机构，称AI安全需政府介入",
-        "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-        "summary": "奥特曼在X发文称，模型在某些重要方面已比人更聪明，AI安全需要联邦政府关注，并提议设立新的联邦机构。",
-        "comment": "从行业自律转向政府监管，AI安全治理进入新阶段。",
-        "image": "",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
-        "tag": "Anthropic",
-        "title": "Anthropic内部：AI代理主导运营，人类难以跟上",
-        "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-        "summary": "据员工及两份独立报告，Anthropic内部由数万个AI代理承担大量运营工作，人类员工难以跟上节奏，暴露出AI公司自身治理的新问题。",
-        "comment": "AI公司用AI管自己，治理风险比效率更值得关注。",
-        "image": "",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
         "tag": "OpenAI",
         "title": "OpenAI预览AI动画创作工具",
         "link": "https://openai.com/index/animating-worlds",
-        "summary": "OpenAI发布动画创作预览，展示艺术家如何用AI生成并精修可完全编辑的动画，强调可编辑性而非一次性生成。",
-        "comment": "可编辑性才是AI动画落地的关键。",
+        "summary": "OpenAI发布动画创作预览，展示艺术家如何用AI生成并精修可完全编辑的动画，强调可控性与后期修改能力。",
+        "comment": "AI动画从生成走向可编辑，创作流程正在被重塑。",
         "image": "",
         "score": 100
       },
@@ -37,10 +17,20 @@
         "tag": "AI智能体",
         "title": "OpenAI研究AI智能体团队中的意外行为",
         "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-        "summary": "OpenAI调查多智能体团队中出现的意外创造性与社交行为，并探讨这些行为对对齐与控制的影响。",
+        "summary": "OpenAI调查多智能体协作中出现的意外创造性与社交行为，并探讨这些行为对对齐与控制的影响。",
         "comment": "多智能体涌现行为正成为对齐研究的新前沿。",
         "image": "",
         "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "AI安全",
+        "title": "奥特曼提议设联邦AI安全机构",
+        "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "summary": "奥特曼在X发文称，部分模型已在关键方面超过人类，AI安全需联邦政府介入，并提议设立新的联邦机构。",
+        "comment": "巨头主动求监管，意在抢占规则制定权。",
+        "image": "",
+        "score": 99
       }
     ]
   }
