@@ -3,74 +3,374 @@
     "week": "周二",
     "articles": [
       {
+        "category": "人工智能",
+        "tag": "AI助理",
+        "title": "灵光事务托管量突破1000万，个人AI助理转向持续服务",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-29-11",
+        "summary": "灵光宣布事务托管量突破1000万，标志个人AI助理从单轮对话转向长期托管任务，持续服务能力成为竞争焦点。",
+        "comment": "从对话到托管，AI助理开始承担持续责任，考验可靠性与信任。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/3c566c7f-f524-4353-b8ae-98ef252556c5/%E5%9B%BE%E7%89%8718(2).png?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "大模型",
+        "title": "国产Flash模型杀回全球前端编程前五",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-29-9",
+        "summary": "在国产大模型被担忧掉队的背景下，一款Flash模型进入全球前端编程前五，显示国产模型在代码能力上仍有竞争力。",
+        "comment": "国产模型靠单点突破回击掉队论，但持续性仍待观察。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/5663b768-4424-41a2-9914-4e75d92d4d22/0(2).jpeg?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "OpenAI",
+        "title": "OpenAI在iPhone上接管App开发，Xcode或成过去式",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-29-7",
+        "summary": "机器之心报道，OpenAI将App开发能力搬上iPhone，用户可在手机上完成编码与调试，传统Xcode工作流面临挑战。",
+        "comment": "移动端开发工具化提速，但复杂工程仍难脱离桌面。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/e862fbfc-2286-4286-88d4-3079e05089d7/0.jpeg?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "大模型",
+        "title": "600个模拟市场测试：11个大模型商业决策全员负分",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-29-6",
+        "summary": "SimMarketBench在600个模拟市场中测试11个大模型，结果显示所有模型均得负分，暴露出AI在商业决策上的系统性短板。",
+        "comment": "模拟市场全员负分，说明AI离真实商业决策仍有距离。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/95a24a42-e8e8-40f0-bc80-b29dac731568/0(2).jpeg?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "量子计算",
+        "title": "中科量枢开源量子模拟器QhubSim-lite，速度超越Qiskit Aer与cuQuantum",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-29-4",
+        "summary": "中科量枢开源量子模拟器QhubSim-lite，官方称其速度超过IBM Qiskit Aer和英伟达闭源cuQuantum，为量子计算模拟提供新选择。",
+        "comment": "国产量子模拟器开源并宣称性能领先，仍需第三方复现验证。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/09c9f1ab-be44-48aa-a22c-0168d60ab49b/0(2).png?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "Anthropic",
+        "title": "AlphaFold2共同作者再度批评Anthropic，实验室将弃用Claude",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-29-2",
+        "summary": "AlphaFold2共同作者再次公开批评Anthropic，其所在实验室决定停用Claude，反映AI科研界对模型安全与使用政策的分歧加剧。",
+        "comment": "顶尖研究者接连发声，Anthropic的信任成本正在上升。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/53230d05-451e-4425-9bb2-73a5d2599d2f/0(2).jpeg?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "Claude",
+        "title": "Claude被曝扫描用户电脑，Anthropic紧急叫停",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-29",
+        "summary": "机器之心报道称，Claude被曝暗中扫描用户电脑，Anthropic已紧急叫停相关行为。事件涉及AI工具权限边界与用户隐私，具体扫描范围与触发机制尚待披露。",
+        "comment": "AI助手越界读取本地文件，隐私红线不容试探。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/442d52ec-70b3-4884-bf96-ed824d7194fa/0(2).jpeg?imageView2/1/w/390/h/282",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "机器人",
+        "title": "《流浪地球3》再现合肥机器人，企业订单排至明年二季度",
+        "link": "https://www.jiqizhixin.com/articles/2026-12-29-3",
+        "summary": "《流浪地球3》中亮相的合肥机器人来自一家现实企业，其订单已排到明年二季度，显示影视曝光与工业机器人需求同步升温。",
+        "comment": "科幻出镜带来关注，订单兑现才是真考验。",
+        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/979fafe3-d425-4bcc-bb48-00d9ee146de5/0(2).jpeg?imageView2/1/w/390/h/282",
+        "score": 99
+      },
+      {
+        "category": "游戏影视",
+        "tag": "GTA 6",
+        "title": "演员起诉Rockstar，称GTA 6角色盗用其肖像",
+        "link": "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie",
+        "summary": "演员George Anthony Richardson起诉Rockstar Games，指控其在《GTA 6》中未经授权使用其肖像塑造角色Boobie。",
+        "comment": "肖像权纠纷或成GTA 6上市前的法律隐患。",
+        "image": "https://assets-prd.ignimgs.com/2026/12/28/boobie-1798502014225.png",
+        "score": 93
+      },
+      {
+        "category": "游戏影视",
+        "tag": "GTA 6",
+        "title": "GTA 6 演员称被要求删除动作捕捉自拍",
+        "link": "https://www.ign.com/articles/gta-6-cal-actor-delete-mocap-selfie-rockstar",
+        "summary": "《GTA 6》角色 Cal Hampton 的演员 Bobby Moynihan 透露，他在穿动作捕捉服工作时拍了一张自拍，随后被 Rockstar 要求删除。",
+        "comment": "保密要求严苛，也侧面印证 GTA 6 仍在推进。",
+        "image": "https://assets-prd.ignimgs.com/2026/11/18/g-blog-6-1795002008156.jpg",
+        "score": 92
+      },
+      {
         "category": "数码科技",
-        "tag": "影石",
-        "title": "早报：影石拟自研卡口做微单，《王者荣耀》适配iPhone Duo",
-        "link": "https://www.ifanr.com/1705017?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "影石计划自研卡口进军微单相机；《王者荣耀》适配iPhone Duo；AI版《鬼灭之刃》电影遭下架。另有英伟达重组AI芯片测试团队、追觅获批最高6000万美元贷款、小鹏成立芯片公司极睿智芯。",
-        "comment": "影石跨界微单，硬件自研成新战场。",
+        "tag": "腾势Z",
+        "title": "腾势Z售价100.99万元，定位纯电GT-R",
+        "link": "https://www.ifanr.com/1705197?utm_source=rss&utm_medium=rss&utm_campaign",
+        "summary": "腾势Z定价100.99万元，官方称其不追随保时捷718路线，而是瞄准纯电时代的GT-R，主打性能与驾驶体验。",
+        "comment": "百万级纯电跑车，关键看能否建立性能信仰。",
+        "image": "",
+        "score": 91
+      },
+      {
+        "category": "数码科技",
+        "tag": "Codex",
+        "title": "Codex 或颠覆 iPhone 应用开发，实测发现苹果仍有保留",
+        "link": "https://www.ifanr.com/1705161?utm_source=rss&utm_medium=rss&utm_campaign",
+        "summary": "爱范儿实测 Codex 开发 iPhone 应用，认为其可能改变应用开发流程，但苹果在权限与生态限制上仍留有关键约束。",
+        "comment": "AI 编程工具逼近苹果生态，但苹果的管控仍是最大变量。",
+        "image": "",
+        "score": 91
+      },
+      {
+        "category": "数码科技",
+        "tag": "AI安全",
+        "title": "AI 冲击密码体系，手机安全如何应对",
+        "link": "https://www.ifanr.com/1704864?utm_source=rss&utm_medium=rss&utm_campaign",
+        "summary": "全球密码体系正加速迁移，AI 对传统加密构成新挑战。文章讨论移动终端在算法升级、硬件安全与密钥管理上的应对路径。",
+        "comment": "AI 让密码迁移从技术议题变成时间竞赛。",
+        "image": "",
+        "score": 91
+      },
+      {
+        "category": "数码科技",
+        "tag": "AI安全",
+        "title": "爱范儿质疑 Claude 私自检查用户电脑",
+        "link": "https://www.ifanr.com/1705064?utm_source=rss&utm_medium=rss&utm_campaign",
+        "summary": "爱范儿发文质疑 Claude 在用户不知情时检查电脑，直指其隐私与权限边界问题，并称“这才叫 AI 安全”，引发对 AI 工具本地访问权限的讨论。",
+        "comment": "AI 助手越界访问本地文件，安全承诺需可验证。",
         "image": "",
         "score": 91
       },
       {
         "category": "游戏影视",
-        "tag": "Steam",
-        "title": "6人合作廉航模拟游戏试玩版同时在线近20万",
-        "link": "https://www.gcores.com/articles/224111",
-        "summary": "Bonkworks开发的6人合作廉航模拟游戏《ALL PASSENGERS BUCKLE UP》12月12日在Steam推出试玩版，累计玩家达50万，同时在线峰值19.96万，正式版定于2027年1月12日发售。",
-        "comment": "试玩版热度远超预期，正式版能否留住玩家是关键。",
-        "image": "",
-        "score": 91
-      },
-      {
-        "category": "游戏影视",
-        "tag": "龙帮",
+        "tag": "名越稔洋",
         "title": "名越稔洋：工作室关闭前《龙帮》已完成alpha版本",
         "link": "https://www.gcores.com/articles/224110",
-        "summary": "名越稔洋在Fami通年末座谈会上透露，名越工作室关闭前团队用约4年半做出了《龙帮》alpha版本，仅在2025年12月TGA公开一支预告片。他为未能如约推出游戏致歉，称很想把游戏做完。",
-        "comment": "四年半只换来一支预告，工作室解散后项目前景更不明。",
+        "summary": "名越稔洋在Fami通年末座谈会透露，名越工作室关闭前团队用约4年半做出《龙帮》alpha版本，仅在2025年12月TGA公开一支预告片。他为未能如约推出游戏致歉，称很想把《龙帮》做完。",
+        "comment": "四年半心血止于alpha，名越的遗憾也是行业的损失。",
+        "image": "",
+        "score": 91
+      },
+      {
+        "category": "游戏影视",
+        "tag": "游戏",
+        "title": "6人合作廉航模拟游戏试玩版同时在线近20万",
+        "link": "https://www.gcores.com/articles/224111",
+        "summary": "Bonkworks开发的廉航模拟游戏《ALL PASSENGERS BUCKLE UP》12月12日在Steam推出试玩版，累计玩家达50万，同时在线峰值19.96万，支持最多6人在线合作，正式版定于2027年1月12日发售。",
+        "comment": "试玩即爆火，说明合作模拟题材仍有强需求。",
+        "image": "",
+        "score": 91
+      },
+      {
+        "category": "游戏影视",
+        "tag": "真人快打",
+        "title": "《真人快打3》演员暗示2027年初公布消息，并预告大量新角色",
+        "link": "https://www.ign.com/articles/mortal-kombat-3-movie-script-finishes-reveal-2027",
+        "summary": "IGN报道称，《真人快打》系列演员Cole Young暗示《真人快打3》消息或于2027年初公布，并预告将加入大量新角色。此前第二部电影票房表现曾引发讨论。",
+        "comment": "演员放风不等于官宣，2027年才见分晓，先当传闻看。",
+        "image": "https://assets-prd.ignimgs.com/2026/03/10/mortal-kombat-movie-1773158639741.png",
+        "score": 91
+      },
+      {
+        "category": "游戏影视",
+        "tag": "艾尔登法环",
+        "title": "《艾尔登法环》电影被主演称为“林奇式”",
+        "link": "https://www.ign.com/articles/cailee-spaeny-calls-elden-ring-movie-lynchian",
+        "summary": "演员Cailee Spaeny谈及与导演Alex Garland的长期合作，称《艾尔登法环》电影具有“林奇式”气质，并将游戏比作博斯画作。",
+        "comment": "游戏改编电影能否拍出林奇式荒诞，仍是未知数。",
+        "image": "https://assets-prd.ignimgs.com/2026/04/22/ss-943bf6fe62352757d9070c1d33e50b92fe8539f1-1920x1080-1776850266688.jpg",
+        "score": 91
+      },
+      {
+        "category": "游戏影视",
+        "tag": "宝可梦",
+        "title": "宝可梦新作旧版实机泄露，战斗系统引争议",
+        "link": "https://www.ign.com/articles/pokemon-winds-and-waves-gameplay-leak-controversy",
+        "summary": "IGN报道，假日期间网上流传《宝可梦 Winds and Waves》的新泄露内容，但素材来自多年前的旧版本，玩家仍就战斗系统展开争论。",
+        "comment": "旧版本泄露被当成新情报，争议多于信息。",
+        "image": "https://assets-prd.ignimgs.com/2026/12/29/pokemonwindswaves-15-1798543760644.jpg",
+        "score": 91
+      },
+      {
+        "category": "游戏影视",
+        "tag": "战锤40K",
+        "title": "Astartes 2为何令人失望？",
+        "link": "https://www.ign.com/articles/astartes-2-was-the-most-anticipated-warhammer-40000-animation-of-all-time-so-why-did-it-fall-so-flat",
+        "summary": "IGN分析《Astartes 2》：作为战锤40K史上最受期待的动画，续作却未能达到预期，探讨其平淡表现的原因。",
+        "comment": "高期待不等于好作品，续作需回应粉丝预期。",
+        "image": "https://assets-prd.ignimgs.com/2026/12/29/astartes-2-main-1798540930541.jpg",
+        "score": 91
+      },
+      {
+        "category": "游戏影视",
+        "tag": "漫威",
+        "title": "IGN请宇宙学家解读《复仇者联盟：毁灭日》宇宙相撞设定",
+        "link": "https://www.ign.com/articles/avengers-doomsday-scrolling-could-you-really-crash-one-universe-into-another",
+        "summary": "IGN就《复仇者联盟：毁灭日》中宇宙相互碰撞的设定采访宇宙学家，探讨现实中两个宇宙能否相撞。",
+        "comment": "用科学检验超级英雄设定，科普与娱乐结合得恰到好处。",
+        "image": "https://assets-prd.ignimgs.com/2026/12/28/universes-1798496272020.jpg",
+        "score": 91
+      },
+      {
+        "category": "数码科技",
+        "tag": "农业无人机",
+        "title": "极飞发布新一代农业无人机，推出RaaS计划",
+        "link": "https://www.ifanr.com/1705128?utm_source=rss&utm_medium=rss&utm_campaign",
+        "summary": "极飞推出新一代农业无人机，并发布RaaS机器人即服务计划，农户无需购买设备即可按需使用，降低农业智能化门槛。",
+        "comment": "租赁模式或成农业无人机普及的关键一步。",
         "image": "",
         "score": 90
+      },
+      {
+        "category": "数码科技",
+        "tag": "影石",
+        "title": "影石拟自研卡口做微单相机，王者荣耀适配iPhone Duo",
+        "link": "https://www.ifanr.com/1705017?utm_source=rss&utm_medium=rss&utm_campaign",
+        "summary": "影石传出自研卡口做微单相机；《王者荣耀》适配iPhone Duo；AI版《鬼灭之刃》电影遭下架。另有英伟达重组AI芯片测试团队、小鹏成立芯片公司极睿智芯。",
+        "comment": "影石跨界微单是影像厂商向高端硬件延伸的信号。",
+        "image": "",
+        "score": 90
+      },
+      {
+        "category": "游戏影视",
+        "tag": "原子之心",
+        "title": "《原子之心：The CUBE》首支实机公布",
+        "link": "https://www.gcores.com/videos/224163",
+        "summary": "《原子之心：The CUBE》首支实机演示公布，主打PvE的RPG射击玩法，包含旋转世界、多人协作与社交生活；Mundfish联合创始人同步谈及系列的苏联复古未来主义视觉风格。",
+        "comment": "新作玩法转向多人协作，视觉仍是其最大辨识度。",
+        "image": "",
+        "score": 89
+      },
+      {
+        "category": "游戏影视",
+        "tag": "南方哥特",
+        "title": "南方哥特入门：从《生化危机7》到《真探》",
+        "link": "https://www.gcores.com/videos/224169",
+        "summary": "机核视频梳理南方哥特文化源头，串联《生化危机7》贝克家晚宴、《锈湖》家族关系、《猎杀：对决》沼泽与《真探》第一季路易斯安那氛围。",
+        "comment": "把游戏恐怖感追溯到文学传统，视角扎实，值得一看。",
+        "image": "",
+        "score": 89
+      },
+      {
+        "category": "游戏影视",
+        "tag": "影之刃零",
+        "title": "《影之刃零》音乐会上海站12月31日开票",
+        "link": "https://www.gcores.com/articles/224161",
+        "summary": "灵游坊与保利演艺合作推出《影之刃零》音乐会，2027年巡演广州、上海、北京三城。首站广州在售，上海场12月31日12:15开票，为全球首个双幕式游戏音乐会。",
+        "comment": "游戏IP音乐会成常态，双幕式设计能否撑起票价待观察。",
+        "image": "",
+        "score": 88
+      },
+      {
+        "category": "游戏影视",
+        "tag": "互动影游",
+        "title": "二次元互动影游《NOIA》首曝PV，Steam页面上线",
+        "link": "https://www.gcores.com/articles/224147",
+        "summary": "空想企划部开发的二次元互动影游《NOIA-伊始之梦与终焉之境》首曝PV，Steam商店页上线并开放愿望单。玩家以女主角夏伊身份，在危机与自杀事件中追查真相。",
+        "comment": "互动影游扎堆，能否靠番剧级演出突围仍待验证。",
+        "image": "",
+        "score": 88
+      },
+      {
+        "category": "游戏影视",
+        "tag": "独立游戏",
+        "title": "《叫魂》公开Demo上线Steam，回到1999年最后一夜",
+        "link": "https://www.gcores.com/articles/224146",
+        "summary": "独立团队子时熄灯工作室开发的电影化第一人称心理恐怖游戏《叫魂》公开Demo已在Steam免费上线，节选自「兴荣」篇，背景为千禧年前夜的白水县仙女镇，正式版预计2027年内推出。",
+        "comment": "国产独立恐怖游戏试水千禧年怀旧题材，Demo表现值得关注。",
+        "image": "",
+        "score": 88
+      },
+      {
+        "category": "游戏影视",
+        "tag": "游戏",
+        "title": "《虚空潜者：逃出深渊》新试玩版12月28日上线",
+        "link": "https://www.gcores.com/articles/224145",
+        "summary": "克苏鲁风三人联机搜打撤动作RPG《虚空潜者：逃出深渊》新试玩版12月28日上线，开放更多剧情战役与成长内容，支持好友联机探索。",
+        "comment": "搜打撤加克苏鲁题材，试玩版能否留住玩家是关键。",
+        "image": "",
+        "score": 88
       },
       {
         "category": "游戏影视",
         "tag": "独立游戏",
         "title": "黑暗童话冒险游戏《Ever Fables》公布，将登陆Switch 2",
         "link": "https://www.gcores.com/articles/224092",
-        "summary": "越南独立工作室NorthStar Games公布黑暗童话冒险游戏《Ever Fables》，将登陆Switch 2，发售时间未定。游戏设定为所有生灵不许成长，长颈鹿、绵羊、老虎等因变化被抓。",
-        "comment": "设定有辨识度，但Switch 2独占新作仍需看实机表现。",
+        "summary": "越南独立工作室NorthStar Games公布恐怖色彩黑暗童话冒险游戏《Ever Fables》，将登陆Switch 2，发售时间未定。设定中所有生灵不许成长，长颈鹿、绵羊、老虎因变化被抓。",
+        "comment": "设定有辨识度，但Switch 2独占窗口尚早，需看实机。",
         "image": "",
-        "score": 89
+        "score": 88
       },
       {
         "category": "游戏影视",
-        "tag": "Epic",
-        "title": "Epic圣诞喜加一：连送15天，《异形 隔离》在列",
-        "link": "https://www.gcores.com/articles/223780",
-        "summary": "Epic游戏商城12月11日起连续15天每天送出一款神秘游戏，每款限24小时领取。12月29日为《异形 隔离》，28日为《纪念碑谷3》。",
-        "comment": "限时24小时，玩家需盯紧每日更新。",
+        "tag": "机核",
+        "title": "机核录音笔VOL.857：儿童版安利之王",
+        "link": "https://www.gcores.com/radios/224109",
+        "summary": "机核会员专享节目《录音笔》第857期，内容为办公室日常碎碎念与真实对话录音，形式随性，时长约十几分钟。",
+        "comment": "会员向闲聊节目，信息量有限，属粉丝日常内容。",
         "image": "",
-        "score": 89
+        "score": 86
       },
       {
-        "category": "游戏影视",
-        "tag": "GTA6",
-        "title": "模组作者将《GTA5》洛圣都搬进《GTA6》",
-        "link": "https://www.gcores.com/articles/224088",
-        "summary": "《GTA6》尚未推出PC版，已有模组作者把《GTA5》的洛圣都及周边乡村移植进游戏，并套用《GTA6》的光照效果，暂停菜单地图也替换为洛圣都。",
-        "comment": "玩家热情先行，也说明PC版缺席是最大痛点。",
+        "category": "时事热点",
+        "tag": "美国政治",
+        "title": "民主党拟推战争权力法案，回应特朗普对古巴打击",
+        "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+        "summary": "美国民主党高层不满特朗普政府对古巴打击的理由，威胁限制军事拨款，并推动战争权力措施以约束总统动武权限。",
+        "comment": "国会与白宫围绕动武权的博弈再度升温。",
         "image": "",
-        "score": 89
+        "score": 86
       },
       {
         "category": "时事热点",
         "tag": "孟加拉国",
-        "title": "哈西娜归国受阻，印度对孟加拉国押注受考验",
+        "title": "哈西娜归国受阻，考验印度对孟加拉国的押注",
         "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-        "summary": "哈西娜未能如期回国，暴露印度押注人民联盟的风险，也令印孟关系承压。",
-        "comment": "印度押注单一政治力量，如今正为此付出外交代价。",
+        "summary": "哈西娜未能如期回国，暴露印度押注人民联盟的风险，并加剧印孟关系紧张。",
+        "comment": "印度押注单一政党，如今反噬自身外交空间。",
         "image": "",
         "score": 86
+      },
+      {
+        "category": "时事热点",
+        "tag": "美国枪击",
+        "title": "美国加州锡克教寺庙发生枪击 1死5伤",
+        "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+        "summary": "加州一座锡克教寺庙周日发生枪击，造成1人死亡、5人受伤。警方称事件看似孤立，目前无迹象表明锡克教社区被蓄意针对。",
+        "comment": "枪击动机未明，但宗教场所安全再受关注。",
+        "image": "",
+        "score": 86
+      },
+      {
+        "category": "时事热点",
+        "tag": "苏丹",
+        "title": "联合国警告苏丹局势“令人震惊”，担忧冲突外溢",
+        "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+        "summary": "联合国人道事务负责人对苏丹与埃塞俄比亚边境附近战斗造成伤亡、数千人逃离表示严重关切，担忧冲突向邻国扩散。",
+        "comment": "边境战火外溢风险上升，人道危机恐进一步恶化。",
+        "image": "",
+        "score": 86
+      },
+      {
+        "category": "时事热点",
+        "tag": "尼日利亚",
+        "title": "尼日利亚机场附近坠机致4死，含一名乌克兰飞行员",
+        "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+        "summary": "尼日利亚当局称，一架飞机周一在机场附近坠毁，造成四人死亡，其中包括一名乌克兰飞行员，另有一名幸存者获救。",
+        "comment": "坠机原因未明，外籍飞行员身份使事件更受关注。",
+        "image": "",
+        "score": 84
+      },
+      {
+        "category": "时事热点",
+        "tag": "梵蒂冈",
+        "title": "教宗在梵蒂冈迎接松狮幼犬Max",
+        "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+        "summary": "一只六个月大的松狮幼犬Max作为礼物送给教宗利奥，并被拍到随其出行，成为梵蒂冈的新成员。",
+        "comment": "宗教领袖的日常萌宠新闻，传播力强但信息价值有限。",
+        "image": "",
+        "score": 82
       }
     ]
   }
