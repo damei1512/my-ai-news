@@ -4,30 +4,20 @@
     "articles": [
       {
         "category": "人工智能",
-        "tag": "大语言模型",
+        "tag": "表格预测",
         "title": "零标注零训练：TabXLLM让大模型直接预测新表格",
         "link": "https://www.jiqizhixin.com/articles/2026-12-28-13",
-        "summary": "机器之心报道，TabXLLM无需标注、训练或微调，即可让大语言模型直接对新表格做预测，平均性能超过部分32-shot专业模型。",
-        "comment": "免训练表格预测若可复现，将降低落地门槛。",
+        "summary": "TabXLLM无需标注、训练或微调，即可让大语言模型直接对未见表格做预测，平均性能超过部分32-shot专业表格模型，降低表格任务落地门槛。",
+        "comment": "若结果可复现，表格建模的标注与微调成本将被显著压缩。",
         "image": "https://image.jiqizhixin.com/uploads/article/cover_image/1af86d23-ae13-4141-a6d9-a283e6c57c76/0.jpeg?imageView2/1/w/390/h/282",
         "score": 100
       },
       {
         "category": "人工智能",
-        "tag": "具身智能",
-        "title": "中国公司开源5B具身模型，挑战Astra实时作业能力",
-        "link": "https://www.jiqizhixin.com/articles/2026-12-28-12",
-        "summary": "机器之心报道，中国公司开源5B参数具身模型，主打实时作业能力，直面Astra竞争，回应大模型能否吞掉具身智能的疑问。",
-        "comment": "具身智能的胜负手在实时性，不在参数规模。",
-        "image": "https://image.jiqizhixin.com/uploads/article/cover_image/8794f7d6-f658-47e1-8316-dfb2a284a470/0(2).jpeg?imageView2/1/w/390/h/282",
-        "score": 100
-      },
-      {
-        "category": "人工智能",
         "tag": "人工智能",
-        "title": "AI 2027年给员工的礼物：更多安全漏洞待修补",
+        "title": "AI对2027年劳动者的“礼物”：更多待修补的安全漏洞",
         "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-        "summary": "AI尚未引发失业潮，但正挤压初级程序员岗位，同时创造修补漏洞的工作，并可能增加网络安全防御人员的需求。",
+        "summary": "AI尚未引发就业灾难，但正挤压初级程序员岗位，同时制造大量修补工作，并可能推高网络安全防御人才需求。",
         "comment": "AI替代初级岗位，却把安全债留给人类。",
         "image": "",
         "score": 98
@@ -35,50 +25,30 @@
       {
         "category": "人工智能",
         "tag": "AI评测",
-        "title": "Perplexity猜词游戏或成AI能力测速工具",
+        "title": "猜词游戏能否成为AI能力评估新工具",
         "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-        "summary": "Perplexity提出用猜词游戏精确衡量前沿AI模型能力，OpenAI认为这可为AI研究设限，但研究者指出该方法存在盲区。",
-        "comment": "用游戏测AI能力有新意，但盲区未解，难成监管依据。",
+        "summary": "Perplexity提出用猜词游戏精确衡量前沿AI模型能力，OpenAI认为或可为AI研究设限，但研究者指出该方法存在盲区。",
+        "comment": "游戏化评测有新意，但盲区未解，难成监管依据。",
         "image": "",
         "score": 98
       },
       {
         "category": "人工智能",
-        "tag": "人工智能",
-        "title": "OpenAI 抢先落地你的路线图：2027年AI创业者的5条生存法则",
+        "tag": "AI创业",
+        "title": "OpenAI 抢先发布你的路线图：2027年AI创业者的五条教训",
         "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-        "summary": "随着OpenAI与Anthropic不断扩张新市场，一位风投和两位科技高管总结出5条经验，帮助AI创业公司在巨头挤压下保持竞争力并取得成功。",
-        "comment": "巨头扩张即创业公司路线图被截胡，差异化与速度成唯一护城河。",
+        "summary": "TechCrunch 采访一位风投和两位科技高管，总结AI创业者在OpenAI、Anthropic持续扩张下保持竞争力的五条经验。",
+        "comment": "大模型巨头正把创业公司的路线图变成自己的功能清单。",
         "image": "",
-        "score": 98
-      },
-      {
-        "category": "游戏影视",
-        "tag": "AI生成",
-        "title": "索尼下架AI生成《鬼灭之刃》电影，创作者回应",
-        "link": "https://www.ign.com/articles/sony-takes-down-ai-generated-demon-slayer-movie-creator-responds",
-        "summary": "索尼影业介入后，一部103分钟的AI生成《鬼灭之刃》电影被下架，创作者对此作出回应。",
-        "comment": "版权方出手，AI二创的边界再次被划清。",
-        "image": "https://assets-prd.ignimgs.com/2026/12/28/demon-slayer-ai-movie-1798498023011.png",
-        "score": 94
-      },
-      {
-        "category": "游戏影视",
-        "tag": "哈利·波特",
-        "title": "哈利·波特剧集首播三天吸引4680万观众，刷新HBO纪录",
-        "link": "https://www.ign.com/articles/harry-potter-series-premiere-conjures-468-million-viewers-in-first-3-days-destroying-hbo-records",
-        "summary": "HBO《哈利·波特》剧集首播三天吸引4680万观众，创下该平台新纪录，远超此前成绩。",
-        "comment": "IP号召力仍在，但高开能否持续要看后续口碑。",
-        "image": "https://assets-prd.ignimgs.com/2026/12/28/harry-potter-series-1798492565951.png",
-        "score": 94
+        "score": 97
       },
       {
         "category": "数码科技",
         "tag": "比亚迪",
-        "title": "比亚迪史上最大规模OTA，覆盖300万辆老车",
+        "title": "比亚迪300万辆老车大规模OTA升级",
         "link": "https://www.ifanr.com/1705099?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "比亚迪启动史上最大规模OTA升级，涉及约300万辆存量车，规模接近全行业11个月新车销量，被视为对老车主体验的集中补课。",
-        "comment": "老车大规模升级，是补课也是竞争新门槛。",
+        "summary": "比亚迪对约300万辆存量车型推送OTA升级，规模接近全行业11个月新车销量，被视为对早期车主体验的补偿。",
+        "comment": "存量车OTA规模罕见，考验的是持续投入与兑现能力。",
         "image": "",
         "score": 92
       },
@@ -87,70 +57,30 @@
         "tag": "宝马M3",
         "title": "四电机纯电宝马M3下周首发，号称全面超越燃油版",
         "link": "https://www.ifanr.com/1704934?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "宝马M部门将发布四电机纯电M3，官方称性能全面超越燃油版，下周首发。纯电化能否延续M的驾驶质感成为焦点。",
-        "comment": "四电机是性能答案，但M的灵魂在底盘调校。",
+        "summary": "宝马M部门将发布史上最强M车型：四电机纯电M3，下周首发，官方称性能全面超越燃油版M3，纯电M能否延续M的驾驶质感成为焦点。",
+        "comment": "四电机纯电M3是宝马M的电动化大考，性能易超，驾驶质感难保。",
         "image": "",
-        "score": 91
-      },
-      {
-        "category": "游戏影视",
-        "tag": "游戏改编",
-        "title": "罗伯特·艾格斯无意执导《黑暗之魂》或《血源》电影",
-        "link": "https://www.ign.com/articles/robert-eggers-has-no-interest-in-a-dark-souls-or-bloodborne-movie-despite-fans-wanting-him-to-direct-one",
-        "summary": "导演罗伯特·艾格斯表示，尽管粉丝希望他执导《黑暗之魂》或《血源》改编电影，但他本人对此并无兴趣。",
-        "comment": "粉丝一厢情愿，导演态度明确，改编仍无着落。",
-        "image": "https://assets-prd.ignimgs.com/2021/07/08/1280x720-6e3-1441008848228jpg-9b3dfc-1625749927174.jpg",
         "score": 91
       },
       {
         "category": "数码科技",
         "tag": "Claude",
-        "title": "实测 Claude Opus 5.6：让它拍出最浓「AI 味」视频",
+        "title": "实测 Claude Opus 5.6：让它拍出最「AI 味」的视频",
         "link": "https://www.ifanr.com/1704965?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "爱范儿实测 Claude Opus 5.6 的视频生成能力，让它拍一条刻意追求「AI 味」的视频，模型选了一把十二块钱的红色塑料凳作为主角。",
-        "comment": "测「AI 味」比测画质更能暴露模型审美惯性。",
+        "summary": "爱范儿实测 Claude Opus 5.6 的视频生成能力，让它拍一条「AI 味」最冲的视频，模型选了一把十二块钱的红色塑料凳作为主角。",
+        "comment": "模型选材的「土味」直觉，反而暴露了 AI 对真实感的理解偏差。",
         "image": "",
-        "score": 90
-      },
-      {
-        "category": "数码科技",
-        "tag": "ChatGPT",
-        "title": "爱范儿推荐开启 ChatGPT 某功能，称可提前感受 AGI",
-        "link": "https://www.ifanr.com/1704900?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "爱范儿发文推荐用户开启 ChatGPT 的一项功能，称其对话体验更懂用户，可提前感受 AGI 雏形，但原文未具体说明功能名称与实现细节。",
-        "comment": "标题党式推荐，缺少功能细节，参考价值有限。",
-        "image": "",
-        "score": 87
+        "score": 89
       },
       {
         "category": "时事热点",
         "tag": "塞尔维亚",
         "title": "塞尔维亚学生运动宣布总统选举获胜",
         "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-        "summary": "据民调机构CRTA初步数据，学生名单候选人拉多米尔·赛契奇以83.7%得票率赢得塞尔维亚总统选举，学生主导的运动宣布胜利。",
-        "comment": "学生运动拿下总统选举，塞尔维亚政治版图正在改写。",
+        "summary": "据民调机构CRTA初步数据，学生名单候选人拉多米尔·赛契奇以83.7%得票率赢得塞尔维亚总统选举。",
+        "comment": "学生运动以压倒性得票率胜选，塞尔维亚政治格局或将重塑。",
         "image": "",
         "score": 87
-      },
-      {
-        "category": "时事热点",
-        "tag": "喀麦隆",
-        "title": "喀麦隆Tiakola演唱会踩踏致21死，主办方被拘留",
-        "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-        "summary": "喀麦隆Ngoa-Ekelle军用体育场举办的Tiakola演唱会到场人数远超场地容量，引发踩踏致21人死亡，政府部长称主办方已被拘留。",
-        "comment": "超员是主因，主办方责任难逃，大型活动审批与限流须严查。",
-        "image": "",
-        "score": 87
-      },
-      {
-        "category": "时事热点",
-        "tag": "俄芬关系",
-        "title": "普京承认俄巡航导弹进入芬兰领空",
-        "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-        "summary": "普京在与芬兰总统斯图布通话后承认，一枚俄罗斯巡航导弹进入芬兰领空，并称原因是技术故障。",
-        "comment": "承认误入却归咎技术故障，俄方姿态微妙。",
-        "image": "",
-        "score": 86
       }
     ]
   }
