@@ -7,18 +7,28 @@
         "tag": "机器人",
         "title": "365字节代码！OpenAI翁家翌用6.3 Astra搞定机器人转笔",
         "link": "https://www.jiqizhixin.com/articles/2026-12-29-12",
-        "summary": "机器之心报道，OpenAI研究员翁家翌用仅365字节代码，在6.3 Astra上实现机器人转笔，展示极简代码驱动精细操控的潜力。",
-        "comment": "字节数噱头之外，更值得看的是极简策略能否泛化。",
+        "summary": "机器之心报道，OpenAI研究员翁家翌用仅365字节代码，基于6.3 Astra实现机器人转笔，展示极简代码驱动复杂机器人控制的能力。",
+        "comment": "代码极简，但机器人控制的门槛并未因此降低。",
         "image": "https://image.jiqizhixin.com/uploads/article/cover_image/049bb1cd-9277-4b8c-8e9f-af42d7ecd935/0(2).jpeg?imageView2/1/w/390/h/282",
         "score": 100
       },
       {
         "category": "人工智能",
         "tag": "小鹏",
-        "title": "小鹏CEO：人形机器人三四年内利润或超汽车",
+        "title": "小鹏CEO：人形机器人利润或超汽车业务",
         "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-        "summary": "小鹏创始人何小鹏对TechCrunch表示，预计公司人形机器人业务将在三到四年内实现比汽车业务更高的利润，显示其押注机器人商业化的信心。",
-        "comment": "车企押注机器人，盈利预期仍待验证。",
+        "summary": "小鹏创始人何小鹏向TechCrunch表示，预计三到四年内，公司人形机器人业务的利润将超过汽车业务。",
+        "comment": "车企押注机器人，盈利预期尚需量产验证。",
+        "image": "",
+        "score": 99
+      },
+      {
+        "category": "人工智能",
+        "tag": "人工智能",
+        "title": "2027年AI使用更便宜，建设更昂贵",
+        "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+        "summary": "AI投资人与创始人预测，2027年智能成本下降、基础设施整合加速，前沿实验室定价权承压，AI公司竞争方式将被重塑。",
+        "comment": "推理降价、基建涨价，行业利润向算力端转移。",
         "image": "",
         "score": 99
       },
@@ -27,57 +37,27 @@
         "tag": "英伟达",
         "title": "英伟达2023年以来最大初创投资：从AI实验室到机器人",
         "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-        "summary": "英伟达凭借暴涨的财富，已投资100多家AI初创公司，覆盖AI实验室、机器人等领域。TechCrunch梳理了其最大几笔投资。",
-        "comment": "芯片巨头正用资本锁定AI生态，投资版图本身就是行业风向标。",
+        "summary": "英伟达凭借暴涨的财富，已投资100多家AI初创公司，TechCrunch梳理了这家半导体巨头金额最大的几笔投资。",
+        "comment": "芯片巨头正用资本锁定AI生态，投资版图即其护城河。",
         "image": "",
-        "score": 99
+        "score": 98
       },
       {
         "category": "人工智能",
-        "tag": "人工智能",
-        "title": "AI使用成本将降，建设成本将升",
-        "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-        "summary": "AI投资人与创始人预测，2027年智能使用价格下降、基础设施整合加速，前沿实验室定价权承压，AI公司竞争方式将重塑。",
-        "comment": "推理降价与算力涨价并行，行业利润向基础设施端集中。",
-        "image": "",
-        "score": 99
-      },
-      {
-        "category": "人工智能",
-        "tag": "科技媒体",
-        "title": "TechCrunch回顾2026年最值得关注的独家报道",
+        "tag": "TechCrunch",
+        "title": "TechCrunch回顾2026年最爱的独家报道",
         "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-        "summary": "TechCrunch盘点2026年最喜欢的独家报道，覆盖网络安全与国防、人工智能、电动车与自动驾驶、风险投资及气候科技等领域。",
-        "comment": "年度盘点，信息增量有限，但可作选题参考。",
+        "summary": "TechCrunch盘点2026年最爱的独家报道，覆盖网络安全与国防、人工智能、电动车与自动驾驶、风险投资及气候科技等领域。",
+        "comment": "年度独家盘点，选题覆盖面广，但信息增量有限。",
         "image": "",
         "score": 95
-      },
-      {
-        "category": "游戏影视",
-        "tag": "GTA 6",
-        "title": "GTA 6诉讼文件曝光Rockstar与演员往来邮件",
-        "link": "https://www.ign.com/articles/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness",
-        "summary": "法院文件披露演员George Anthony Richardson起诉Rockstar的细节，其称GTA 6角色Boobie Ike盗用其形象，并公开了双方往来邮件。",
-        "comment": "角色形象纠纷或影响GTA 6宣发节奏。",
-        "image": "https://assets-prd.ignimgs.com/2026/12/29/officialscreenshots-gtavi-promotionalwebsite-boobieike-ss2-1798583538406.jpg",
-        "score": 93
-      },
-      {
-        "category": "游戏影视",
-        "tag": "漫威",
-        "title": "漫威为《复仇者联盟：毁灭日》推出影院导演评论音轨",
-        "link": "https://www.ign.com/articles/marvel-is-encouraging-repeat-viewings-of-avengers-doomsday-thanks-to-new-directors-commentary",
-        "summary": "漫威宣布《复仇者联盟：毁灭日》将在影院提供导演评论音轨，观众可边看边听，借此吸引粉丝二刷三刷。",
-        "comment": "用评论音轨拉动复看，是影院留住观众的巧招。",
-        "image": "https://assets-prd.ignimgs.com/2026/12/18/avengersdoomsday-blogroll-04-1797629431665.jpg",
-        "score": 92
       },
       {
         "category": "数码科技",
         "tag": "腾势Z",
         "title": "腾势Z售价100.99万元，定位纯电GT-R而非保时捷718",
         "link": "https://www.ifanr.com/1705197?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "腾势Z定价100.99万元，官方称其不模仿保时捷718，而是瞄准纯电时代的GT-R，强调性能与驾驶体验。",
+        "summary": "腾势Z定价100.99万元，官方称其不走保时捷718路线，而是瞄准纯电时代的GT-R，强调性能与驾驶体验。",
         "comment": "百万级纯电跑车，腾势想用GT-R叙事绕开保时捷对标。",
         "image": "",
         "score": 91
@@ -85,41 +65,21 @@
       {
         "category": "数码科技",
         "tag": "Codex",
-        "title": "Codex 冲击 iPhone 应用开发，实测苹果仍有限制",
+        "title": "Codex 冲击 iPhone 应用开发，实测发现苹果仍有限制",
         "link": "https://www.ifanr.com/1705161?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "爱范儿实测 Codex 辅助开发 iPhone 应用，发现其能显著提升编码效率，但苹果平台仍存在限制，开发流程未能完全自动化。",
-        "comment": "AI 编程工具逼近苹果生态，但平台限制仍是关键变量。",
+        "summary": "爱范儿实测 Codex 辅助开发 iPhone 应用，发现其能显著提速，但苹果平台规则与工具链仍构成限制，无法完全绕过。",
+        "comment": "AI 写代码已可用，但苹果生态的规则限制仍是关键。",
         "image": "",
         "score": 91
       },
       {
         "category": "数码科技",
         "tag": "摩尔线程",
-        "title": "摩尔线程发布96GB显存新游戏显卡，主攻AI",
+        "title": "摩尔线程发布96GB显存新游戏显卡，主打AI算力",
         "link": "https://www.ifanr.com/1705261?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "摩尔线程推出配备96GB显存的新款游戏显卡，但产品定位明显偏向AI算力场景，反映国产GPU厂商正借游戏产品线切入AI市场。",
-        "comment": "显存堆到96GB，游戏只是幌子，AI才是真目标。",
+        "summary": "摩尔线程推出配备96GB显存的新款游戏显卡，但产品定位仍偏向AI算力场景，反映国产GPU厂商在游戏与AI之间的取舍。",
+        "comment": "显存堆到96GB，游戏只是幌子，AI才是真战场。",
         "image": "",
-        "score": 91
-      },
-      {
-        "category": "游戏影视",
-        "tag": "嗜血法医",
-        "title": "迈克尔·C·霍尔因“怪异”停看《嗜血法医：原罪》",
-        "link": "https://www.ign.com/articles/michael-c-hall-had-to-stop-watching-dexter-original-sin-because-it-was-weird-to-see-someone-imitating-him",
-        "summary": "《嗜血法医》主演迈克尔·C·霍尔透露，他停止观看前传剧《嗜血法医：原罪》，因为看到别人模仿自己让他感到“怪异”。",
-        "comment": "原主演对前传的疏离感，折射出角色接棒的尴尬。",
-        "image": "https://assets-prd.ignimgs.com/2024/12/10/g5sv25jfupxg-1733862042450.jpg",
-        "score": 91
-      },
-      {
-        "category": "游戏影视",
-        "tag": "星球大战",
-        "title": "费洛尼回应星战靠旧角色吃老本质疑",
-        "link": "https://www.ign.com/articles/dave-filoni-insists-returning-to-clone-wars-and-rebels-characters-doesnt-mean-star-wars-is-playing-it-safe",
-        "summary": "星战负责人戴夫·费洛尼回应批评，称回归《克隆人战争》和《义军崛起》角色并非保守求稳，而是延续既有故事线。",
-        "comment": "复用旧角色不等于安全牌，关键看是否推进叙事。",
-        "image": "https://assets-prd.ignimgs.com/2023/10/13/ahsokafinale-blogroll-1697155213632.jpg",
         "score": 91
       },
       {
@@ -127,50 +87,20 @@
         "tag": "国补",
         "title": "2027国补解读：手机家电将退场，买车可再等",
         "link": "https://www.ifanr.com/1705229?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "爱范儿解读2027年国补走向：手机、家电补贴即将退场，想买要趁早；汽车补贴仍有空间，建议再等等。",
-        "comment": "补贴退坡节奏不同，消费决策要分品类看。",
+        "summary": "爱范儿解读2027年国补走向：手机、家电补贴即将退场，想买需趁早；汽车补贴节奏不同，建议再等等。",
+        "comment": "补贴退坡是明确信号，消费决策要看时间窗口。",
         "image": "",
         "score": 90
       },
       {
         "category": "数码科技",
         "tag": "农业无人机",
-        "title": "极飞发布新一代农业无人机并推出RaaS计划",
+        "title": "极飞发布新一代农业无人机，推出RaaS计划",
         "link": "https://www.ifanr.com/1705128?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "极飞推出新一代农业无人机，同时发布RaaS计划，农户可按服务付费使用机器人，无需直接购买设备。",
-        "comment": "农业机器人从卖硬件转向卖服务，降低农户门槛。",
+        "summary": "极飞推出新一代农业无人机，并发布RaaS计划，农户无需购买设备即可使用机器人服务，推动农业机械化与智能化。",
+        "comment": "从卖硬件转向卖服务，降低农户使用门槛。",
         "image": "",
         "score": 90
-      },
-      {
-        "category": "数码科技",
-        "tag": "AI",
-        "title": "AI冲击密码体系，手机安全如何应对",
-        "link": "https://www.ifanr.com/1704864?utm_source=rss&utm_medium=rss&utm_campaign",
-        "summary": "全球密码体系加速迁移，AI成为密码学“破壁人”，移动终端面临安全升级压力，文章探讨手机安全的应对底牌。",
-        "comment": "AI让密码攻防升级，终端安全需提前布局。",
-        "image": "",
-        "score": 90
-      },
-      {
-        "category": "游戏影视",
-        "tag": "塞尔达传说",
-        "title": "《塞尔达传说：时之笛》重制版地图与攻略更新：你真的达成100%了吗？",
-        "link": "https://www.ign.com/articles/zelda-ocarina-of-time-remake-map-and-guide-update-have-you-really-reached-100",
-        "summary": "IGN更新《塞尔达传说：时之笛》重制版互动地图与攻略，帮助玩家核对收集进度，确认是否真正达成100%完成度。",
-        "comment": "攻略更新实用，但“重制版”表述仍需官方确认。",
-        "image": "https://assets-prd.ignimgs.com/2026/11/12/tlg-vod5-oo-1794514532896.png",
-        "score": 86
-      },
-      {
-        "category": "时事热点",
-        "tag": "古巴",
-        "title": "古巴民众对美国打击后的局势感到焦虑",
-        "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-        "summary": "美国对哈瓦那船厂发动打击后，古巴民众对后续局势走向感到不确定，普遍存在焦虑与担忧情绪。",
-        "comment": "外部打击加剧古巴社会不安，后续走向仍难预料。",
-        "image": "",
-        "score": 86
       }
     ]
   }
