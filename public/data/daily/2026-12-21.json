@@ -5,10 +5,10 @@
       {
         "category": "人工智能",
         "tag": "OpenAI",
-        "title": "OpenAI推出Voyager计划，开放前沿AI能力",
+        "title": "OpenAI推出Voyager计划，向企业和研究者开放前沿AI能力",
         "link": "https://openai.com/index/voyager",
-        "summary": "OpenAI宣布推出Voyager计划，向企业和研究人员开放下一代AI能力，用于解决长期难题并实现此前无法完成的目标。",
-        "comment": "能力开放是好事，但具体权限与门槛仍待说明。",
+        "summary": "OpenAI发布Voyager计划，让企业和研究者提前使用下一代AI能力，以解决长期难题并实现此前无法完成的任务。",
+        "comment": "前沿能力开放给外部，既是商业化，也是生态卡位。",
         "image": "",
         "score": 100
       },
@@ -17,18 +17,18 @@
         "tag": "人工智能",
         "title": "OpenAI称GPT-Ada助物理学家攻克数十年难题",
         "link": "https://openai.com/index/gpt-ada-physics",
-        "summary": "两篇预印本论文显示，物理学家用GPT-Ada对加速膨胀宇宙建模，并在实时模拟标准模型方面取得进展。",
-        "comment": "AI开始进入基础物理建模，但预印本结论仍需同行验证。",
+        "summary": "两篇预印本论文显示，物理学家用GPT-Ada建模加速膨胀的宇宙，并推进标准模型的实时模拟。",
+        "comment": "AI开始进入基础物理建模环节，值得关注其可复现性。",
         "image": "",
         "score": 100
       },
       {
         "category": "人工智能",
         "tag": "OpenAI",
-        "title": "OpenAI用GPT-Ada两周开发两款游戏",
+        "title": "OpenAI用GPT-Ada两周做出两款游戏",
         "link": "https://openai.com/index/next-generation-game-development",
-        "summary": "OpenAI称用GPT-Ada在两周内做出两款游戏：与电影制作人合作改编CRITTERZ，并从零构建Bite Size Town。",
-        "comment": "AI辅助游戏开发提速明显，但成品质量仍待验证。",
+        "summary": "OpenAI称用GPT-Ada在两周内完成两款游戏：与电影制作人合作改编CRITTERZ，并从零构建Bite Size Town。",
+        "comment": "AI正从辅助工具走向游戏生产主力，但成品质量仍待验证。",
         "image": "",
         "score": 100
       },
@@ -37,90 +37,80 @@
         "tag": "GPT-6.3",
         "title": "Hebbia用GPT-6.3 Astra将步骤减少40%",
         "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-        "summary": "OpenAI客户案例显示，Hebbia借助GPT-6.3 Astra，让交易团队用少40%的步骤得出正确答案，把更多时间用于解读数据而非拼接数字。",
-        "comment": "模型迭代正从拼参数转向拼工作流效率，企业落地更看重步骤压缩。",
+        "summary": "OpenAI客户案例显示，Hebbia借助GPT-6.3 Astra，让交易团队用更少步骤完成数据整合，把时间更多用于解读数字含义。",
+        "comment": "模型效率提升正转化为金融分析工作流的实际提速。",
         "image": "",
         "score": 100
       },
       {
         "category": "人工智能",
         "tag": "OpenAI",
-        "title": "OpenAI发布GPT-6.2 Cyber网络安全模型",
+        "title": "OpenAI发布GPT-6.2 Cyber安全模型",
         "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
         "summary": "OpenAI推出GPT-6.2 Cyber，面向漏洞研究与二进制逆向工程，通过Daybreak Red提供早期访问。",
-        "comment": "模型能力向安全攻防延伸，双刃剑效应值得关注。",
+        "comment": "安全专用模型落地，攻防能力边界值得关注。",
         "image": "",
         "score": 100
       },
       {
         "category": "游戏影视",
+        "tag": "微软",
+        "title": "微软剥离《耻辱》工作室，BioShock 创作者称不意外",
+        "link": "https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/",
+        "summary": "微软今年对 Xbox 业务进行“重置”，包括大规模裁员、取消游戏项目和出售工作室。《耻辱》开发商 Arkane 也在剥离之列，BioShock 创作者表示这一结果并不令人意外。",
+        "comment": "大厂收缩期，工作室命运更多取决于财报而非口碑。",
+        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/dishonored.png?w=300",
+        "score": 91
+      },
+      {
+        "category": "游戏影视",
+        "tag": "GTA 6",
+        "title": "GTA 6 玩家不急着通关，近九成仍未看完片尾",
+        "link": "https://www.gamespot.com/articles/gta-6-players-are-in-no-rush-to-finish-the-game-and-the-numbers-prove-it/",
+        "summary": "GameSpot 报道，通常一个月足以通关一款游戏，但近九成 GTA 6 玩家仍未看完片尾字幕，显示这款开放世界游戏体量巨大、玩家游玩节奏偏慢。",
+        "comment": "开放世界越做越大，通关率反而成了体量的注脚。",
+        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI_20261220202722.jpg?w=300",
+        "score": 91
+      },
+      {
+        "category": "游戏影视",
         "tag": "生化奇兵",
-        "title": "《生化奇兵》重制版公布，创始人Ken Levine称未深度参与",
+        "title": "《生化奇兵》重制版公布，创始人莱文称参与有限",
         "link": "https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/",
-        "summary": "《生化奇兵》重制版在TGA公布，外界关注系列创始人Ken Levine是否参与。他向IGN表示自己并未深度参与，因此被问及重制版会修正哪些问题时，他难以给出具体答案。",
-        "comment": "重制版少了原作者把关，玩家期待与风险并存。",
+        "summary": "《生化奇兵》重制版在TGA公布后，玩家关心系列创始人Ken Levine是否参与。他告诉IGN自己参与不多，因此被问及重制版会修什么时，他并未深度介入。",
+        "comment": "重制版少了灵魂人物，玩家期待与担忧并存。",
         "image": "https://www.gamespot.com/wp-content/uploads/2026/12/bioshockremake.png?w=300",
         "score": 90
       },
       {
         "category": "游戏影视",
         "tag": "鬼武者",
-        "title": "《鬼武者：剑之道》音效制作获好评",
+        "title": "《鬼武者：剑之道》音效制作揭秘",
         "link": "https://www.gamespot.com/articles/a-lot-went-into-making-onimusha-way-of-the-sword-sound-so-good/",
-        "summary": "GameSpot称《鬼武者：剑之道》音效出色，游戏入选其2026年十佳榜单，业界反响热烈，音效制作投入大量心血。",
-        "comment": "音效成为这款动作游戏口碑的重要加分项。",
+        "summary": "GameSpot 报道《鬼武者：剑之道》音效制作细节。该作入选 GameSpot 2026 年度十佳游戏，业界评价颇高，音效是受赞誉的重要部分。",
+        "comment": "音效是这款动作游戏口碑的重要支撑。",
         "image": "https://www.gamespot.com/wp-content/uploads/2026/08/onimusha.webp?w=300",
         "score": 90
       },
       {
         "category": "游戏影视",
-        "tag": "微软",
-        "title": "微软剥离《耻辱》工作室，BioShock创作者称不意外",
-        "link": "https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/",
-        "summary": "微软Xbox业务重组涉及大规模裁员、项目取消与工作室剥离，《耻辱》开发商Arkane被出售。BioShock创作者Ken Levine表示，这一结果并不令他意外。",
-        "comment": "大厂收缩期，创意工作室最先被摆上货架。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/dishonored.png?w=300",
-        "score": 90
-      },
-      {
-        "category": "游戏影视",
         "tag": "巫师4",
-        "title": "Lady Gaga加盟《巫师4》不献唱，导演称其存在感令人印象深刻",
+        "title": "《巫师4》导演确认Lady Gaga不献唱，但角色表现令人印象深刻",
         "link": "https://www.gamespot.com/articles/lady-gaga-wont-sing-in-the-witcher-4-but-youll-be-impressed-by-her-presence-director-says/",
-        "summary": "《巫师4》导演Sebastian Kalemba向彭博社确认，Lady Gaga在游戏中饰演Aurelia，但不会献唱，其表演存在感仍令人印象深刻。",
-        "comment": "明星客串不靠歌声，靠表演撑场，噱头之外更看角色塑造。",
+        "summary": "《巫师4》中Lady Gaga饰演角色Aurelia，但游戏总监Sebastian Kalemba向彭博社确认她不会在游戏中演唱，其存在感仍将令人印象深刻。",
+        "comment": "明星客串不唱歌，反而更考验角色塑造。",
         "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Witcher4LadyGaga.png?w=300",
         "score": 90
       },
       {
         "category": "游戏影视",
-        "tag": "GTA 6",
-        "title": "GTA 6 玩家通关率不足一成，开放世界拖慢进度",
-        "link": "https://www.gamespot.com/articles/gta-6-players-are-in-no-rush-to-finish-the-game-and-the-numbers-prove-it/",
-        "summary": "GameSpot 报道，GTA 6 发售约一个月后，近九成玩家仍未通关。这款开放世界游戏体量庞大，玩家更倾向慢节奏探索，而非快速推进主线。",
-        "comment": "通关率低未必是缺点，反而说明内容密度足够留住玩家。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI_20261220202722.jpg?w=300",
-        "score": 90
-      },
-      {
-        "category": "游戏影视",
-        "tag": "AI",
-        "title": "《生化奇兵》创作者：AI不懂乐趣，但可用于游戏开发部分环节",
+        "tag": "游戏开发",
+        "title": "《生化奇兵》主创：AI不懂乐趣，但可用于部分开发环节",
         "link": "https://www.gamespot.com/articles/bioshock-creator-says-ai-has-no-idea-what-fun-is-but-is-useful-for-some-elements-of-game-development/",
-        "summary": "《生化奇兵》创作者Ken Levine在采访中表示，AI并不理解什么是乐趣，但在游戏开发中可用于处理琐碎、重复的工作。",
-        "comment": "AI是工具而非创意核心，乐趣仍靠人来定义。",
+        "summary": "《生化奇兵》主创Ken Levine表示，AI并不理解什么是乐趣，但在游戏开发中一些琐碎、重复的环节上确实有用。",
+        "comment": "AI是工具而非创意核心，开发者判断力仍不可替代。",
         "image": "https://www.gamespot.com/wp-content/uploads/2026/12/judasimage.png?w=300",
-        "score": 89
-      },
-      {
-        "category": "游戏影视",
-        "tag": "灵魂能力",
-        "title": "《灵魂能力》30周年：粉丝只等来一句“传说永不灭”",
-        "link": "https://www.gamespot.com/articles/soulcalibur-turns-30-and-all-fans-got-was-a-reminder-that-the-legend-will-never-die/",
-        "summary": "12月21日是《灵魂能力》系列30周年。该系列最初以《魂之利刃》在日本发行，如今已多年没有新作，官方仅以“传说永不灭”作纪念，未公布新作计划。",
-        "comment": "三十周年只有口号没有新作，系列复兴仍无期。",
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Soul-Calibur-6.jpg?w=300",
-        "score": 89
+        "score": 90
       }
     ]
   }
