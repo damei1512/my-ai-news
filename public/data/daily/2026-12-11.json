@@ -1,0 +1,27 @@
+{
+  "2026-12-11": {
+    "week": "周五",
+    "articles": [
+      {
+        "category": "人工智能",
+        "tag": "OpenAI",
+        "title": "OpenAI发布GPT-6.3 Astra旗舰模型",
+        "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "summary": "OpenAI推出新旗舰模型GPT-6.3 Astra，定位面向最复杂、最困难的工作任务，官方称其为迄今最强模型。",
+        "comment": "旗舰迭代节奏加快，实际能力提升仍待第三方评测验证。",
+        "image": "",
+        "score": 100
+      },
+      {
+        "category": "人工智能",
+        "tag": "AI安全",
+        "title": "Mozilla用GPT-6 Cyber三周发现146个Firefox漏洞",
+        "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+        "summary": "Mozilla称，借助GPT-6 Cyber测试约三周，发现146个Firefox漏洞；浏览器工程师逐项评估并审核修复，之后才交付用户。",
+        "comment": "AI漏洞挖掘进入实战，但人工审核仍是安全底线。",
+        "image": "",
+        "score": 100
+      }
+    ]
+  }
+}
